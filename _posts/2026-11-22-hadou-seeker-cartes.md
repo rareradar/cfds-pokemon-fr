@@ -1,9 +1,9 @@
 ---
 layout: post
 title: "Hadou Seeker (Aura Seeker, M7) : les cartes, et ce qu'on sait de Poings Fluides"
-description: "Hadou Seeker, aussi appelée Aura Seeker, sort au Japon le 27 novembre 2026 : trois Méga « Z » ex menées par Méga-Lucario, une SAR signée Tetsuo Hara, et Poings Fluides annoncé en France pour février 2027."
+description: "Hadou Seeker, aussi appelée Aura Seeker, est sortie au Japon le 27 novembre 2026 : 114 cartes dont 36 secrètes, trois Méga « Z » ex menées par Méga-Lucario, une SAR signée Tetsuo Hara, et Poings Fluides annoncé en France pour février 2027."
 date: 2026-11-22 07:30:00 +0100
-last_modified_at: 2026-11-24 12:30:00 +0100
+last_modified_at: 2026-11-30 15:30:00 +0100
 n: 13
 slug: hadou-seeker-cartes
 rarity: alt
@@ -29,12 +29,15 @@ _cfds:
     - "https://www.pokecardex.com/forums/viewtopic.php?t=50481"
     - "https://www.pokecardex.com/forums/viewtopic.php?t=50509"
     - "https://www.pokepedia.fr/"
+    - "https://www.pokemon-card.com/card-search/"
+    - "https://gamebase.jp/pokeka/53679/"
+    - "https://pokemon-infomation.com/cardlist-hadou/"
 byline_kind: data
 ---
 
-**ポケモンカードゲーム MEGA 拡張パック「ハドウシーカー」** (*Hadou Seeker*, qu'on voit aussi traduite *Aura Seeker*) est la nouvelle extension japonaise de la gamme MEGA. Sa page officielle fixe la sortie au Japon au **vendredi 27 novembre 2026**.
+**ポケモンカードゲーム MEGA 拡張パック「ハドウシーカー」** (*Hadou Seeker*, qu'on voit aussi traduite *Aura Seeker*) est la nouvelle extension japonaise de la gamme MEGA. Elle est **sortie au Japon le vendredi 27 novembre 2026**.
 
-Trois Méga « Z » ex en tête d'affiche, Méga-Lucario en vedette, une SAR dessinée par Tetsuo Hara. Voici ce que montre la page officielle, carte par carte, et ce qu'elle ne dit pas.
+Trois Méga « Z » ex en tête d'affiche, Méga-Lucario en vedette, une SAR dessinée par Tetsuo Hara. Voici ce que montre la page officielle, carte par carte, puis les 36 cartes secrètes apparues à la sortie.
 
 Côté France, pokemon.com/fr a annoncé le 19 novembre 2026 l'extension **Méga-Évolution – Poings Fluides**, attendue le **6 février 2027**, avec les mêmes Méga en vedette. Ce qu'on en sait est détaillé [plus bas](#et-pour-la-france-).
 
@@ -94,7 +97,7 @@ La page présente le set comme celui des Méga-Évolutions dont le nom porte un 
 
 Méga-Lucario Z-ex est la carte vedette. Son talent s'appelle « ハドウシーカー », comme l'extension : une fois pendant son tour, s'il est le Pokémon Actif, il permet de chercher une carte Supporter dans son deck, de la montrer à l'adversaire et de l'ajouter à sa main.
 
-La liste complète publiée sur la page compte une quatrième Méga, sans Z et sans mise en avant : **Méga-Floréclat-ex** (メガキラフロルex, n° 054). Cette liste s'arrête à 78 cartes numérotées, plus la SAR n° 113. D'autres cartes au-delà de 078 restent donc à dévoiler.
+La liste complète publiée sur la page compte une quatrième Méga, sans Z et sans mise en avant : **Méga-Floréclat-ex** (メガキラフロルex, n° 054). Les cartes au-delà de 078 sont détaillées [plus bas](#les-36-cartes-secrètes-079-à-114).
 
 ## Les autres Pokémon montrés par la page
 
@@ -291,6 +294,31 @@ La carte de Lovis renvoie dans le deck un Pokémon Eau en jeu, avec toutes les c
 
 Elle existe aussi en version **SAR**, numérotée **113/078** et dessinée par le mangaka **Tetsuo Hara** (原哲夫). La page officielle lui consacre une rubrique entière. La place d'une SAR parmi les raretés du bloc est expliquée dans le [guide des raretés Méga](/2026/guide-raretes-pokemon-mega-2026-reverse-full-art-alt-art-sar/).
 
+## Les 36 cartes secrètes (079 à 114)
+
+La base de cartes officielle japonaise liste les 78 cartes de 001 à 078. Au-delà, elle ne montre que la SAR n° 113, dévoilée avant la sortie. Les autres cartes secrètes ont été relevées à l'ouverture des boosters, et deux sites japonais spécialisés, [GameBase](https://gamebase.jp/pokeka/53679/) et [Pokéget](https://pokemon-infomation.com/cardlist-hadou/), donnent le même décompte : **36 cartes de 079 à 114**, soit **114 cartes** au total.
+
+| Rareté (sigle japonais) | Nombre | Numéros |
+|---|---|---|
+| Illustration rare (AR) | 12 | 079 à 090 |
+| Ultra rare (SR) | 17 | 091 à 107 |
+| Illustration spéciale rare (SAR) | 6 | 108 à 113 |
+| Méga hyper rare (MUR) | 1 | 114 |
+
+Les six SAR et la MUR, identiques dans les deux relevés :
+
+| N° | Carte | Rareté |
+|---|---|---|
+| 108/078 | Méga-Absol Z-ex | SAR |
+| 109/078 | Cryptéro-ex | SAR |
+| 110/078 | Méga-Lucario Z-ex | SAR |
+| 111/078 | Méga-Carchacrok Z-ex | SAR |
+| 112/078 | コルニの本気 (Cornélia) | SAR |
+| 113/078 | マキシの熱血 (Lovis), par Tetsuo Hara | SAR |
+| 114/078 | Méga-Lucario Z-ex, version dorée | MUR |
+
+Méga-Lucario Z-ex existe donc en quatre versions : normale (057), Ultra rare (096), SAR (110) et dorée (114). Les deux relevés placent aussi Tortank en Illustration rare au n° 081. Le détail de chaque sigle est dans le [guide des raretés Méga](/2026/guide-raretes-pokemon-mega-2026-reverse-full-art-alt-art-sar/).
+
 ## Ce que le set ne contient pas
 
 La page l'écrit en toutes lettres : **l'extension ne contient aucune carte Énergie de base**.
@@ -311,7 +339,10 @@ Jusqu'au 6 février, ces cartes n'existent qu'en japonais. Les précautions à p
 ## FAQ
 
 **Q : Quand sort Hadou Seeker ?**
-R : La page officielle japonaise indique le vendredi 27 novembre 2026, au Japon.
+R : Elle est sortie au Japon le vendredi 27 novembre 2026, date fixée par la page officielle japonaise.
+
+**Q : Combien de cartes compte Hadou Seeker ?**
+R : 114 : 78 cartes de 001 à 078, et 36 cartes secrètes de 079 à 114 (12 AR, 17 SR, 6 SAR, 1 MUR). Le décompte des cartes secrètes vient des relevés faits à la sortie, la base officielle ne les liste pas encore.
 
 **Q : Hadou Seeker et Aura Seeker, c'est la même extension ?**
 R : Oui. Hadou Seeker transcrit le nom japonais officiel, ハドウシーカー ; Aura Seeker en est une traduction qui circule en ligne. Les deux désignent le set M7.
@@ -332,10 +363,10 @@ R : Le mangaka Tetsuo Hara (原哲夫). Il s'agit de la version SAR du Supporter
 R : C'est le code du set. Il figure dans l'adresse de la page officielle, `/ex/m7/`, et il est imprimé sur les cartes.
 
 **Q : Poings Fluides, c'est la version française de Hadou Seeker ?**
-R : L'annonce du 19 novembre 2026 ne le dit pas. Poings Fluides, prévu le 6 février 2027, met en avant les quatre mêmes Méga : Méga-Lucario Z-ex, Méga-Absol Z-ex, Méga-Carchacrok Z-ex et Méga-Floréclat-ex. Il annonce aussi plus de 110 cartes, alors que la liste japonaise publiée à ce jour en compte 79.
+R : L'annonce du 19 novembre 2026 ne le dit pas. Poings Fluides, prévu le 6 février 2027, met en avant les quatre mêmes Méga : Méga-Lucario Z-ex, Méga-Absol Z-ex, Méga-Carchacrok Z-ex et Méga-Floréclat-ex. Il annonce aussi plus de 110 cartes ; Hadou Seeker en compte 114, cartes secrètes comprises.
 
 ---
 
-*Informations relevées le 20 novembre 2026 sur la [page officielle japonaise](https://www.pokemon-card.com/ex/m7/). Noms français des Pokémon et des personnages : [Poképédia](https://www.pokepedia.fr/) et [Pokécardex](https://www.pokecardex.com/forums/viewtopic.php?t=50481). Extension française : [annonce de pokemon.com/fr du 19 novembre 2026](https://www.pokemon.com/fr/actualites/lextension-mega-evolution-poings-fluides-du-jcc-pokemon-arrive-le-6-fevrier-2027). Les titres français des cartes Supporter seront ajoutés à la traduction du set.*
+*Informations relevées le 20 novembre 2026 sur la [page officielle japonaise](https://www.pokemon-card.com/ex/m7/), mises à jour le 30 novembre 2026 : sortie, base de cartes officielle (001 à 078) et cartes secrètes recoupées entre [GameBase](https://gamebase.jp/pokeka/53679/) et [Pokéget](https://pokemon-infomation.com/cardlist-hadou/). Noms français des Pokémon et des personnages : [Poképédia](https://www.pokepedia.fr/) et [Pokécardex](https://www.pokecardex.com/forums/viewtopic.php?t=50481). Extension française : [annonce de pokemon.com/fr du 19 novembre 2026](https://www.pokemon.com/fr/actualites/lextension-mega-evolution-poings-fluides-du-jcc-pokemon-arrive-le-6-fevrier-2027). Les titres français des cartes Supporter seront ajoutés à la traduction du set.*
 
 *Visuels des cartes : © The Pokémon Company / Creatures / Nintendo, tirés de la page officielle japonaise. Reproduits à des fins d'illustration éditoriale.*
