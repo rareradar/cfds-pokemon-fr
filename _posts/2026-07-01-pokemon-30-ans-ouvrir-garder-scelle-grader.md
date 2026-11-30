@@ -212,7 +212,8 @@ PSA reste la référence de liquidité sur le secondaire FR et international. BG
 ## À lire aussi
 
 - {% post_url 2026-07-01-set-pokemon-30-ans-2026-produits-dates-cartes %} — tous les produits et dates du set
-- {% post_url 2026-05-21-verifier-authenticite-carte-pokemon-sans-loupe-uv %} — acheter raw en sécurité avant de grader
+{% assign noel = site.posts | where: "slug", "cadeaux-noel-pokemon-jcc-2026" | first %}{% if noel %}- [Cadeaux de Noël Pokémon 2026]({{ noel.url | relative_url }}) — quel coffret offrir selon le budget
+{% endif %}- {% post_url 2026-05-21-verifier-authenticite-carte-pokemon-sans-loupe-uv %} — acheter raw en sécurité avant de grader
 - Protéger avant le grading : double-sleeving Pokémon TCG
 - Stockage scellé long terme : conserver ses cartes Pokémon
 - Comprendre les Futuristic Rare : guide raretés Pokémon 2026

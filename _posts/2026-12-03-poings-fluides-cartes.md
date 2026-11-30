@@ -4,7 +4,7 @@ title: "Poings Fluides : date de sortie, cartes montrées et ce qui reste à ann
 description: "Poings Fluides sort le samedi 6 février 2027 : avant-premières, chiffres officiels du set, les quatre Méga-ex montrées en français et ce qui reste à annoncer."
 date: 2026-12-03 07:30:00 +0100
 last_modified_at: 2026-12-03 07:30:00 +0100
-n: 16
+n: 17
 slug: poings-fluides-cartes
 rarity: fa
 read_time: 4

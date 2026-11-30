@@ -2,8 +2,8 @@
 layout: post
 title: "Cadeaux de Noël Pokémon JCC 2026 : quoi offrir selon le budget et la personne"
 description: "Cadeaux de Noël Pokémon JCC 2026 : le bon coffret pour un enfant, un joueur ou un collectionneur, de 6 à 230 €, avec le contenu officiel et le prix conseillé."
-date: 2026-12-05 07:30:00 +0100
-n: 17
+date: 2026-12-01 07:30:00 +0100
+n: 16
 slug: cadeaux-noel-pokemon-jcc-2026
 rarity: ar
 read_time: 5
@@ -126,7 +126,7 @@ R : Le prix conseillé d'un booster Règne Delta est de 5,99 €. Les prix en bo
 R : La seconde carte promo. Journée associe Pikachu-ex à Mentali-ex, Soirée à Noctali-ex. Le reste du contenu est le même : 29 boosters 30ᵉ Anniversaire et un booster Collection Classique de 3 cartes.
 
 **Q : Une nouvelle extension sort-elle avant Noël ?**
-R : Non. La dernière extension sortie est Règne Delta, le 6 novembre 2026. La suivante, [Méga-Évolution – Poings Fluides](/2026/poings-fluides-cartes/), est annoncée pour le 6 février 2027.
+R : Non. La dernière extension sortie est Règne Delta, le 6 novembre 2026. La suivante, {% assign pf = site.posts | where: "slug", "poings-fluides-cartes" | first %}{% if pf %}[Méga-Évolution – Poings Fluides]({{ pf.url | relative_url }}){% else %}Méga-Évolution – Poings Fluides{% endif %}, est annoncée pour le 6 février 2027.
 
 **Q : Un Deck Combat contient-il des boosters ?**
 R : Non. Il contient 60 cartes fixes, prêtes à jouer, un étui, une pièce et un tapis de jeu.

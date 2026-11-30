@@ -146,7 +146,7 @@ Pour comprendre la hiérarchie des raretés du JCC Pokémon, voir notre guide de
 
 Les produits ne sont pas tous sortis le même jour. pokemon.com les répartit sur [septembre](https://www.pokemon.com/fr/actualites/decouvrez-tous-les-produits-du-jcc-pokemon-qui-sortiront-en-septembre-2026), [octobre](https://www.pokemon.com/fr/actualites/decouvrez-tous-les-produits-du-jcc-pokemon-qui-sortiront-en-octobre-2026) et [novembre](https://www.pokemon.com/fr/actualites/decouvrez-tous-les-produits-du-jcc-pokemon-qui-sortiront-en-novembre-2026) 2026, sans préciser le jour. Les dates au jour près ci-dessous viennent du [calendrier des sorties de Pokécardex](https://www.pokecardex.com/forums/viewtopic.php?t=49894), mis à jour le 7 novembre.
 
-Au 13 novembre, il reste une échéance : le **27 novembre**, avec la Collection Ultra-Premium Journée et la Collection avec figurine Mewtwo.
+Au 13 novembre, il reste une échéance : le **27 novembre**, avec la Collection Ultra-Premium Journée et la Collection avec figurine Mewtwo.{% assign noel = site.posts | where: "slug", "cadeaux-noel-pokemon-jcc-2026" | first %}{% if noel %} Pour choisir lequel offrir selon le budget : [les cadeaux de Noël Pokémon 2026]({{ noel.url | relative_url }}).{% endif %}
 
 <figure class="illustration">
   <svg viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Frise des sorties en France du set Pokémon 30 ans : 16 septembre, octobre (2 et 23), 6 novembre, puis 13 et 27 novembre 2026.">
