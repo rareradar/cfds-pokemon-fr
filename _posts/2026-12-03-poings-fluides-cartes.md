@@ -211,7 +211,7 @@ Ces visuels livrent aussi trois détails d'impression. Le code de l'extension es
 
 ## Les mêmes illustrations que Hadou Seeker
 
-Ces quatre cartes existent déjà en japonais. Elles figurent dans [Hadou Seeker (M7)](/2026/hadou-seeker-cartes/), l'extension dont la sortie japonaise est fixée au 27 novembre 2026. Comparées aux visuels de la recherche de cartes officielle japonaise, les versions françaises portent la même illustration, signée du même illustrateur.
+Ces quatre cartes existent déjà en japonais. Elles figurent dans [Hadou Seeker (M7)](/2026/hadou-seeker-cartes/), l'extension sortie au Japon le 27 novembre 2026. Comparées aux visuels de la recherche de cartes officielle japonaise, les versions françaises portent la même illustration, signée du même illustrateur.
 
 | Carte | N° français | N° japonais | Illustrateur |
 |---|---|---|---|
