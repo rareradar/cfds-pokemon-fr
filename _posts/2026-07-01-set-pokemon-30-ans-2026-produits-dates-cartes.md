@@ -1,9 +1,9 @@
 ---
 layout: post
 title: "Pokémon 30 ans : ETB, UPC, coffrets, dates et où les trouver"
-description: "Set Pokémon 30ᵉ Anniversaire : contenu de l'ETB, de l'UPC, du bundle et des coffrets, dates de sortie en France jusqu'au 27/11 et où les trouver."
+description: "Set Pokémon 30ᵉ Anniversaire : toute la gamme est sortie en France depuis le 27/11. Contenu de l'ETB, de l'UPC et des coffrets, dates et où chercher maintenant."
 date: 2026-07-01 09:00:00 +0200
-last_modified_at: 2026-11-13 09:00:00 +0100
+last_modified_at: 2026-12-02 09:00:00 +0100
 n: 6
 slug: set-pokemon-30-ans-2026-produits-dates-cartes
 rarity: secret_rare
@@ -31,19 +31,29 @@ _cfds:
     - "https://www.pokemon.com/fr/actualites/decouvrez-tous-les-produits-du-jcc-pokemon-qui-sortiront-en-novembre-2026"
     - "https://tcg.pokemon.com/fr-fr/expansions/30th-celebration/"
     - "https://www.pokecardex.com/forums/viewtopic.php?t=49894"
+    - "https://www.pokecardex.com/forums/viewtopic.php?t=50316"
+    - "https://www.pokecardex.com/forums/viewtopic.php?t=50555"
+    - "https://support.pokemon.com/hc/fr/articles/360056644571"
+    - "https://tcg.pokemon.com/fr-fr/where-to-buy/"
     - "https://www.philibertnet.com/fr/pokemon/184748-pokemon-30-ans-coffret-ultra-premium-noctali-descelle-196214155398.html"
-    - "https://www.philibertnet.com/fr/pokemon/184752-pokemon-30-ans-coffret-ultra-premium-mentali-descelle-2100001434595.html"
 byline_kind: data
 ---
 
 Sortie le 16 septembre 2026, **30ᵉ Anniversaire** (*30th Celebration* en anglais) est l'extension du JCC Pokémon qui fête les 30 ans du jeu, lancée le même jour dans le monde entier. Toutes les cartes des boosters sont brillantes, une nouvelle rareté apparaît, et chaque booster contient l'un des 30 Pikachu rares.
 
-**Mise à jour du 13 novembre 2026** : contenu de l'ETB, de l'UPC et des coffrets, dates de sortie en France (les dernières tombent le 27 novembre) et [où trouver les produits](#ou-trouver).
+**Mise à jour du 2 décembre 2026** : toute la gamme est sortie en France, les deux dernières références le 27 novembre. Contenu de l'ETB, de l'UPC et des coffrets, dates de sortie et [où chercher maintenant](#ou-trouver).
 
 <figure class="illustration">
   <img src="/assets/images/posts/set-pokemon-30-ans/banner-produits-30th.webp" alt="Gamme complète des produits Pokémon 30th Celebration 2026 : coffrets, boosters et collections anniversaire" width="1200" height="675" loading="lazy" decoding="async">
   <figcaption class="illustration__caption">© The Pokémon Company International</figcaption>
 </figure>
+
+## Où en est la gamme au 2 décembre
+
+- **Tout est sorti.** Les deux dernières références, la Collection Ultra-Premium Journée et la Collection avec figurine Mewtwo, datent du 27 novembre ([Pokécardex](https://www.pokecardex.com/forums/viewtopic.php?t=50555)). Le [calendrier Pokécardex](https://www.pokecardex.com/forums/viewtopic.php?t=49894), mis à jour le 29 novembre, coche toute la gamme.
+- **Stocks et réassort : aucune information officielle.** pokemon.com ne publie ni état des stocks ni date. Dans une [note générale sur la disponibilité du JCC](https://support.pokemon.com/hc/fr/articles/360056644571), qui ne cite pas le 30ᵉ Anniversaire, le service client Pokémon écrit que « les produits réimprimés seront disponibles dans les magasins participants aussi vite que possible ».
+
+---
 
 ## Ne pas confondre : le Coffret Journée Pokémon n'est PAS le set 30 ans
 
@@ -54,8 +64,6 @@ Il existe **deux produits distincts** portant tous les deux le thème "30 ans" :
 | Sortie | Début 2026 | 16 septembre 2026 |
 | Contenu | 3 boosters d'extensions variées + promo Pikachu + pièce | Boosters 30ᵉ Anniversaire |
 | Lien avec le set | Aucun | C'est le set lui-même |
-
-**Le Coffret Journée Pokémon** est un produit promotionnel indépendant, sorti en début d'année dans le cadre des 30 ans de la franchise. Il ne contient **aucun booster 30ᵉ Anniversaire**.
 
 ---
 
@@ -144,9 +152,9 @@ Pour comprendre la hiérarchie des raretés du JCC Pokémon, voir notre guide de
 
 ## Le calendrier des sorties en France
 
-Les produits ne sont pas tous sortis le même jour. pokemon.com les répartit sur [septembre](https://www.pokemon.com/fr/actualites/decouvrez-tous-les-produits-du-jcc-pokemon-qui-sortiront-en-septembre-2026), [octobre](https://www.pokemon.com/fr/actualites/decouvrez-tous-les-produits-du-jcc-pokemon-qui-sortiront-en-octobre-2026) et [novembre](https://www.pokemon.com/fr/actualites/decouvrez-tous-les-produits-du-jcc-pokemon-qui-sortiront-en-novembre-2026) 2026, sans préciser le jour. Les dates au jour près ci-dessous viennent du [calendrier des sorties de Pokécardex](https://www.pokecardex.com/forums/viewtopic.php?t=49894), mis à jour le 7 novembre.
+Les produits ne sont pas tous sortis le même jour. pokemon.com les répartit sur [septembre](https://www.pokemon.com/fr/actualites/decouvrez-tous-les-produits-du-jcc-pokemon-qui-sortiront-en-septembre-2026), [octobre](https://www.pokemon.com/fr/actualites/decouvrez-tous-les-produits-du-jcc-pokemon-qui-sortiront-en-octobre-2026) et [novembre](https://www.pokemon.com/fr/actualites/decouvrez-tous-les-produits-du-jcc-pokemon-qui-sortiront-en-novembre-2026) 2026, sans préciser le jour. Les dates au jour près ci-dessous viennent du [calendrier des sorties de Pokécardex](https://www.pokecardex.com/forums/viewtopic.php?t=49894), mis à jour le 29 novembre.
 
-Au 13 novembre, il reste une échéance : le **27 novembre**, avec la Collection Ultra-Premium Journée et la Collection avec figurine Mewtwo.{% assign noel = site.posts | where: "slug", "cadeaux-noel-pokemon-jcc-2026" | first %}{% if noel %} Pour choisir lequel offrir selon le budget : [les cadeaux de Noël Pokémon 2026]({{ noel.url | relative_url }}).{% endif %}
+La dernière échéance est passée : le **27 novembre**, avec la Collection Ultra-Premium Journée et la Collection avec figurine Mewtwo.{% assign noel = site.posts | where: "slug", "cadeaux-noel-pokemon-jcc-2026" | first %}{% if noel %} Pour choisir lequel offrir selon le budget : [les cadeaux de Noël Pokémon 2026]({{ noel.url | relative_url }}).{% endif %}
 
 <figure class="illustration">
   <svg viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Frise des sorties en France du set Pokémon 30 ans : 16 septembre, octobre (2 et 23), 6 novembre, puis 13 et 27 novembre 2026.">
@@ -197,8 +205,6 @@ Au 13 novembre, il reste une échéance : le **27 novembre**, avec la Collection
 | **Blister de 2 boosters** | 2 boosters + Évoli brillant + pièce | 16 sept. |
 | **Collection K.O.** | 2 boosters + Évoli brillant + pièce | 24 sept. |
 
-Le **Coffret Dresseur d'élite** est le produit central du lancement. Il contient 9 boosters.
-
 <figure class="illustration">
   <img src="/assets/images/posts/set-pokemon-30-ans/etb-30th.webp" alt="Coffret Dresseur d'élite 30th Celebration avec 9 boosters, protège-cartes et promo Nidorina full-art" width="1200" height="675" loading="lazy" decoding="async">
   <figcaption class="illustration__caption">© The Pokémon Company International</figcaption>
@@ -246,14 +252,16 @@ La Collection Ultra-Premium contient un **booster Collection Classique** de 3 ca
 
 ## Où trouver les produits 30 ans {#ou-trouver}
 
-pokemon.com indique seulement que la gamme se trouve « dans les points de vente habituels des produits du JCC Pokémon », sans citer d'enseigne ni de limite d'achat. En pratique :
+pokemon.com indique seulement que la gamme se trouve « dans les points de vente habituels des produits du JCC Pokémon », sans limite d'achat. Sa [page des points de vente](https://tcg.pokemon.com/fr-fr/where-to-buy/) liste les enseignes en France, dont Cultura, la Fnac, Philibert, Micromania, Smyths Toys et Amazon. Y figurer ne garantit aucun stock.
 
-- **Grandes enseignes culturelles et boutiques spécialisées** : c'est le circuit habituel pour l'ETB, le Lot de boosters, les coffrets et l'UPC. Les modalités de vente (quantité par client, réservation) se décident enseigne par enseigne : seule la fiche produit de l'enseigne fait foi.
+- **Grandes enseignes culturelles et boutiques spécialisées** : c'est le circuit habituel pour l'ETB, le Lot de boosters, les coffrets et l'UPC. Stock, quantité par client et réservation se décident enseigne par enseigne : seule la fiche produit fait foi, avec la disponibilité par magasin quand l'enseigne l'affiche.
 - **Bureaux de tabac et presse** : la Collection K.O. leur est réservée, d'après le calendrier Pokécardex.
 
-### UPC : limite d'achat
+### UPC : limite d'achat et tirage au sort
 
-Les deux Collections Ultra-Premium sortent à trois semaines d'écart : Soirée le 6 novembre, Journée le 27 novembre. Sur les fiches Philibert consultées le 13/11/2026 ([Soirée](https://www.philibertnet.com/fr/pokemon/184748-pokemon-30-ans-coffret-ultra-premium-noctali-descelle-196214155398.html), [Journée](https://www.philibertnet.com/fr/pokemon/184752-pokemon-30-ans-coffret-ultra-premium-mentali-descelle-2100001434595.html)), l'achat est limité à **1 exemplaire par foyer** et la boîte est vendue « descellée » : le film plastique est incisé pour décourager la revente, le contenu restant inchangé.
+Les deux Collections Ultra-Premium sont sorties à trois semaines d'écart : Soirée le 6 novembre, Journée le 27. Sur la [fiche Philibert de l'UPC Soirée](https://www.philibertnet.com/fr/pokemon/184748-pokemon-30-ans-coffret-ultra-premium-noctali-descelle-196214155398.html), consultée le 2/12/2026, l'achat est limité à **1 exemplaire par foyer** et la boîte est vendue « descellée » : le film plastique est incisé pour décourager la revente, le contenu restant inchangé. La fiche Journée, qui affichait les mêmes conditions le 13/11, n'est plus en ligne.
+
+pokemon.com n'annonce aucun tirage au sort : s'il y en a un, il relève de l'enseigne, et seule son annonce (fiche produit, affichage en magasin) fait foi.
 
 ### Prix conseillés
 
@@ -273,11 +281,15 @@ pokemon.com ne publie aucun prix. Le calendrier Pokécardex indique **55,99 €*
 
 **Q : Quand est sorti le set Pokémon 30 ans ?**
 
-R : Le 16 septembre 2026, simultanément dans le monde entier. Les produits de la gamme s'échelonnent ensuite jusqu'au 27 novembre 2026.
+R : Le 16 septembre 2026, simultanément dans le monde entier. Les autres produits de la gamme sont sortis par étapes jusqu'au 27 novembre 2026.
 
 **Q : Où trouver l'ETB et l'UPC 30 ans ?**
 
-R : Dans les points de vente habituels du JCC Pokémon : grandes enseignes culturelles et boutiques spécialisées. L'ETB est sorti le 16 septembre, l'UPC Soirée le 6 novembre, l'UPC Journée sort le 27 novembre. Détail dans la section [Où trouver les produits 30 ans](#ou-trouver).
+R : Dans les points de vente habituels du JCC Pokémon : grandes enseignes culturelles et boutiques spécialisées. L'ETB est sorti le 16 septembre, l'UPC Soirée le 6 novembre, l'UPC Journée le 27 novembre. Détail dans la section [Où trouver les produits 30 ans](#ou-trouver).
+
+**Q : Y aura-t-il un réassort de l'UPC 30 ans ?**
+
+R : Aucune date n'est annoncée. Le service client Pokémon indique seulement, pour le JCC en général, que les produits réimprimés reviennent « aussi vite que possible » ([source](https://support.pokemon.com/hc/fr/articles/360056644571)).
 
 **Q : Est-ce que toutes les cartes sont vraiment brillantes ?**
 
@@ -301,8 +313,9 @@ R : Aucune display ne figure dans la gamme présentée par pokemon.com ni au cal
 
 ---
 
-## Ce que les sources ne précisent pas (au 13 novembre 2026)
+## Ce que les sources ne précisent pas (au 2 décembre 2026)
 
+- L'état des stocks et les dates de réassort
 - Les prix conseillés officiels : pokemon.com n'en affiche pas
 - Le taux d'apparition de la futuriste rare
 - Les noms des artistes des 30 Pikachu
@@ -317,13 +330,13 @@ R : Aucune display ne figure dans la gamme présentée par pokemon.com ni au cal
 
 ---
 
----
-
 ## Sources
 
 - [JCC Pokémon : produits 30ᵉ Anniversaire (pokemon.com)](https://www.pokemon.com/fr/actualites/jcc-pokemon-produits-30-anniversaire)
 - [L'extension 30ᵉ Anniversaire est disponible (pokemon.com)](https://www.pokemon.com/fr/actualites/lextension-30-anniversaire-du-jcc-pokemon-est-disponible)
 - Sorties du mois sur pokemon.com : [septembre](https://www.pokemon.com/fr/actualites/decouvrez-tous-les-produits-du-jcc-pokemon-qui-sortiront-en-septembre-2026), [octobre](https://www.pokemon.com/fr/actualites/decouvrez-tous-les-produits-du-jcc-pokemon-qui-sortiront-en-octobre-2026), [novembre](https://www.pokemon.com/fr/actualites/decouvrez-tous-les-produits-du-jcc-pokemon-qui-sortiront-en-novembre-2026) 2026
 - [Page de l'extension 30ᵉ Anniversaire (tcg.pokemon.com)](https://tcg.pokemon.com/fr-fr/expansions/30th-celebration/)
-- [Calendrier des sorties JCC Pokémon 2026 (Pokécardex)](https://www.pokecardex.com/forums/viewtopic.php?t=49894)
-- Fiches Philibert : [UPC Soirée](https://www.philibertnet.com/fr/pokemon/184748-pokemon-30-ans-coffret-ultra-premium-noctali-descelle-196214155398.html), [UPC Journée](https://www.philibertnet.com/fr/pokemon/184752-pokemon-30-ans-coffret-ultra-premium-mentali-descelle-2100001434595.html)
+- Pokécardex : [calendrier des sorties 2026](https://www.pokecardex.com/forums/viewtopic.php?t=49894), [gamme 30ᵉ Anniversaire](https://www.pokecardex.com/forums/viewtopic.php?t=50316), [sorties du 27 novembre](https://www.pokecardex.com/forums/viewtopic.php?t=50555)
+- [Disponibilité des produits du JCC Pokémon (service client Pokémon)](https://support.pokemon.com/hc/fr/articles/360056644571)
+- [Points de vente du JCC Pokémon (tcg.pokemon.com)](https://tcg.pokemon.com/fr-fr/where-to-buy/)
+- [Fiche Philibert de l'UPC Soirée](https://www.philibertnet.com/fr/pokemon/184748-pokemon-30-ans-coffret-ultra-premium-noctali-descelle-196214155398.html)
