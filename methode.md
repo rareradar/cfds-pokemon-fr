@@ -11,7 +11,7 @@ permalink: /methode/
 
 ## Comment on travaille
 
-Chaque article rareradar s'appuie sur des sources publiques vérifiables (TCGdex, Pokécardex, sites officiels), et lorsque le sujet le permet, sur des manipulations physiques (ouverture, tenue, comparaison en main) du produit concerné.
+Chaque article rareradar s'appuie sur des sources publiques vérifiables : sites et communiqués de The Pokémon Company, base de cartes officielle japonaise, Pokécardex, TCGdex. Aucun article ne repose sur un produit testé en main. Ce qui n'est confirmé par aucune source n'est pas écrit.
 
 ## Cotes et prix
 
@@ -26,10 +26,10 @@ Cinq niveaux retenus, alignés sur la nomenclature Pokémon Company actuelle (è
 
 ## Accessoires recommandés (Gear)
 
-Tous les produits cités dans la rubrique **Gear** sont des références achetées et utilisées par RareRadar Lab. Les liens vers Amazon France sont des liens partenaires (programme Amazon Partenaires) ; le verdict reste **indépendant du programme**. Aucun produit n'est ajouté pour le seul motif d'un meilleur taux de commission. Voir la page [Transparence](/disclosure/) pour le détail.
+Les accessoires cités dans la rubrique **Gear** sont choisis d'après les fiches fabricant et les consignes officielles (celles de PSA pour l'envoi au grading, par exemple), pas d'après un test en main. Les liens Amazon ne sont pas rémunérés ; seuls les liens eBay sont des liens partenaires (eBay Partner Network). Aucun produit n'est ajouté pour une commission. Voir la page [Transparence](/disclosure/) pour le détail.
 
 ## Contact
 
-Une erreur de cote, une carte oubliée, un test à proposer ? Écrivez-nous via la page [Contact](/contact/).
+Une erreur de cote, une carte oubliée, un sujet à proposer ? Écrivez-nous via la page [Contact](/contact/).
 
 </div>

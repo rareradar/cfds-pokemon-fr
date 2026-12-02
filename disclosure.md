@@ -41,9 +41,9 @@ permalink: /disclosure/
           Aucune marque ne paie pour figurer dans un comparatif ou un guide.
         </li>
         <li>
-          <strong>Aucun produit offert pour rédaction.</strong> Les cartes, displays et
-          accessoires testés sont achetés sur fonds propres. Si un produit nous est envoyé par
-          un lecteur pour analyse, la source est mentionnée dans l'article.
+          <strong>Aucun produit offert pour rédaction.</strong> Aucune marque n'envoie de produit
+          à RareRadar. Si un lecteur nous en confie un pour analyse, la source est mentionnée
+          dans l'article.
         </li>
         <li>
           <strong>Aucune publicité native déguisée.</strong> Pas de "sponsorisé" sans étiquette.

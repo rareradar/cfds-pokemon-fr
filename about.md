@@ -31,50 +31,30 @@ permalink: /about/
 
 <h2>La ligne éditoriale</h2>
 
-<p>RareRadar publie des guides et des dossiers éditoriaux sur les cartes
-Pokémon TCG&nbsp;: accessoires de conservation, classeurs, sleeves,
-toploaders, méthodes de grading, analyse des sets de l'ère Méga et
-au-delà. Le ton est posé, factuel, et destiné aux collectionneurs adultes
-qui veulent autre chose que des unboxings vidéo et du contenu sponsorisé
-déguisé.</p>
+<p>RareRadar suit les sorties du JCC Pokémon en France&nbsp;: ce qui sort
+et quand, ce que contient chaque produit, et ce que la version japonaise
+d'une extension laisse prévoir pour la nôtre. Autour de ce suivi, des
+guides pour décider quoi faire de ses cartes (les estimer, juger leur
+état, les faire grader ou non) et pour les ranger sans les abîmer. Le site
+s'adresse aux collectionneurs adultes.</p>
 
-<p>Chaque article suit une grille simple&nbsp;: un sujet précis, des
-sources recoupées, des recommandations testées ou justifiées, un parti
-pris assumé quand il y en a un. Si on ne sait pas, on le dit. Si une
-catégorie a un mauvais rapport qualité/prix, c'est écrit aussi. Pas de
-hype d'unboxing, pas de rip-and-flip, pas de «&nbsp;10 cartes les plus
-chères 2026&nbsp;» recyclées d'une vidéo YouTube.</p>
+<p>La règle de base&nbsp;: on n'écrit que ce qu'une source vérifiable
+confirme, en priorité l'éditeur lui-même (pokemon.com/fr, et
+pokemon-card.com pour le Japon). Une rumeur ne devient pas une date. Un
+prix de marché est donné comme un relevé, avec sa date et sa source,
+jamais comme la valeur d'une carte. Les tarifs de grading ne sont pas
+recopiés, ils changent trop souvent&nbsp;: on renvoie à la page officielle.
+Pas de «&nbsp;10 cartes les plus chères&nbsp;» reprises d'une vidéo, pas
+de pronostic de cote.</p>
 
 <h2>Comment les articles sont produits</h2>
 
-<p>RareRadar Lab s'appuie sur un pipeline éditorial interne&nbsp;: chaque
-article est trié, vérifié sur les points à périssabilité rapide (prix,
-cotes, taux d'apparition, distinctions entre sets) et retravaillé si
-les sources primaires contredisent la version initiale. Les sources
-primaires (sites officiels, bases de données comme TCGdex, listes
-Pokécardex) priment sur tout résumé secondaire.</p>
-
-<p>Les articles publiés sous l'alias <strong>RareRadar Lab</strong>
-suivent l'une de ces deux méthodes, signalée explicitement en tête
-d'article&nbsp;:</p>
-
-<ul>
-<li><strong>Testé en main</strong>&nbsp;: le produit a été acheté, ouvert
-et manipulé avant rédaction. Les remarques d'usage sont de première
-main. Byline&nbsp;: «&nbsp;par RareRadar Lab&nbsp;».</li>
-<li><strong>Compilation de sources publiques</strong>&nbsp;: l'article
-s'appuie exclusivement sur des données publiques — Pokécardex, TCGdex,
-communiqués officiels The Pokémon Company, listings marchands. Aucun
-produit n'est manipulé. Byline&nbsp;: «&nbsp;par RareRadar Lab —
-Rédaction&nbsp;», avec chapô source en tête.</li>
-</ul>
-
-<p>Cette distinction existe pour deux raisons. D'une part respecter
-l'obligation du programme Amazon Partenaires de ne formuler d'avis
-personnel que sur des produits réellement utilisés. D'autre part
-permettre au lecteur de pondérer la valeur de chaque article&nbsp;: un
-comparatif de marché et un déballage en main n'ont pas le même poids
-de preuve.</p>
+<p>Les articles compilent des sources publiques&nbsp;: annonces et
+communiqués de The Pokémon Company, base de cartes officielle japonaise,
+Pokécardex, TCGdex et, pour les prix, les ventes terminées des places de
+marché. Aucun article ne repose sur un produit testé en main, et aucun ne
+le prétend. Chaque fiche de sortie indique la date de son dernier relevé
+et est mise à jour quand l'éditeur publie quelque chose de nouveau.</p>
 
 <p>Si vous trouvez une erreur factuelle, c'est qu'elle est passée à
 travers les mailles. L'adresse <a href="mailto:contact@rareradar.fr">contact@rareradar.fr</a>
@@ -82,45 +62,23 @@ sert à les remonter — c'est explicitement souhaité.</p>
 
 <h2>Comment le site est financé</h2>
 
-<p>Quand un article recommande un produit, le bouton «&nbsp;Voir sur
-Amazon&nbsp;» (ou «&nbsp;Voir sur eBay&nbsp;») associé est un lien
-partenaire&nbsp;: si vous l'utilisez et que vous achetez quelque chose,
-RareRadar touche une commission. Aucun surcoût pour vous, le prix
-marchand affiché est identique.</p>
+<p>Le site participe au programme <strong>eBay Partner Network</strong>
+(campagne <code>5339154295</code>). Les boutons «&nbsp;Voir sur
+eBay&nbsp;» sont des liens partenaires&nbsp;: si vous achetez après un
+clic, RareRadar touche une commission, sans surcoût pour vous. Les liens
+Amazon encore présents ne rapportent rien au site.</p>
 
-<p>C'est ce mécanisme qui finance le site&nbsp;: couvrir l'hébergement,
-acheter du matériel à tester, écrire des articles longs, garder l'espace
-sans pub intrusive ni newsletter forcée. En échange, la règle est
-simple&nbsp;: si une référence est moins bonne qu'une autre, c'est écrit,
-qu'elle rapporte une commission ou non. On n'invente pas une
-recommandation pour 80&nbsp;centimes.</p>
+<p>Cette commission couvre l'hébergement et le temps passé à vérifier.
+Elle ne décide pas du contenu&nbsp;: quand un produit ou une boutique sert
+mieux le lecteur sans rien rapporter (Cardmarket, l'éditeur, une boutique
+spécialisée), c'est là qu'on renvoie.</p>
 
-<p>Quand une catégorie est mieux servie ailleurs (Cardmarket, eBay,
-boutiques spécialisées), on dirige vers ces sources sans bénéfice pour
-le site. C'est la condition pour que les recommandations restent
-utiles.</p>
+<h2>Le badge de «&nbsp;rareté&nbsp;»</h2>
 
-<p>rareradar.fr participe au programme <strong>eBay Partner Network</strong>
-(campagne <code>5339154295</code>). Les liens «&nbsp;Voir sur eBay&nbsp;»
-présents dans les articles sont des liens partenaires qui peuvent générer
-une commission sans surcoût pour vous. Les liens Amazon ne sont pas
-rémunérés.</p>
-
-<h2>Système de «&nbsp;rareté&nbsp;» éditoriale</h2>
-
-<p>Chaque article affiche un badge de rareté inspiré du jeu, qui indique
-la profondeur et l'effort investis&nbsp;:</p>
-
-<ul>
-<li><strong>Common</strong>&nbsp;: note rapide, ≤&nbsp;600&nbsp;mots, sujet ponctuel ou mémo.</li>
-<li><strong>Uncommon</strong>&nbsp;: guide court ou comparatif limité, 600–1200&nbsp;mots.</li>
-<li><strong>Holo Rare</strong>&nbsp;: dossier, 1200–2000&nbsp;mots, recoupement de plusieurs sources.</li>
-<li><strong>Secret Rare</strong>&nbsp;: article exceptionnel signé «&nbsp;lab&nbsp;», recoupement renforcé et test long terme.</li>
-</ul>
-
-<p>Plus la rareté est haute, plus l'article a passé de filtres avant
-publication. Ça permet aussi de choisir entre une lecture rapide en
-diagonale et un dossier de fond.</p>
+<p>Chaque article porte un badge inspiré des raretés du jeu&nbsp;: Commun,
+Unco, AR, FA, ALT. C'est un clin d'œil et un repère visuel dans la liste.
+Il ne classe pas les articles par importance&nbsp;: tous passent la même
+vérification.</p>
 
 <h2>Indépendance</h2>
 
