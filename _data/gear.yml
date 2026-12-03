@@ -23,11 +23,11 @@ picks:
     ascsubtag: gear-home-classeur
 
   - slot: investment
-    badge: "Investissement"
-    category: "Conservation · toplo."
+    badge: "Protection"
+    category: "Conservation · toploader"
     asin: B0812Z3RPY
     title: "Toploaders rigides Ultra Pro"
-    verdict: "Le rangement long terme des Mega ex graded et SAR. 35pt épaisseur, transparent total."
+    verdict: "Pour protéger une carte sleevée qui compte, au rangement comme à l'envoi. Format standard 35pt."
     price_eur: 12.50
     image: /assets/images/gear/ultra-pro-toploaders.jpg
     ascsubtag: gear-home-toploaders

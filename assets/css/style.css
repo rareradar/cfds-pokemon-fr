@@ -41,9 +41,9 @@
   --electric:     var(--brass);
   --grass:        #4d6b3d;
 
-  /* typographie — Bricolage Grotesque (display, variable opsz wdth wght)
+  /* typographie — Space Grotesk (display, depuis le 03/12/2026 ; wdth/opsz ignorés)
      + Plus Jakarta Sans (body) + JetBrains Mono (stats/mono) */
-  --font-display: "Bricolage Grotesque", "Anton", system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Helvetica Neue", system-ui, sans-serif;
   --font-body:    "Plus Jakarta Sans", "Helvetica Neue", system-ui, sans-serif;
   --font-mono:    "JetBrains Mono", "SFMono-Regular", "Consolas", monospace;
 
@@ -2847,7 +2847,7 @@ a {
   margin-bottom: 1.2rem;
 }
 .home-v6 .hero__title {
-  font-family: var(--font-display, "Bricolage Grotesque");
+  font-family: var(--font-display, "Space Grotesk");
   font-size: clamp(2rem, 4.6vw, 3.4rem);
   line-height: 1.05;
   letter-spacing: -0.025em;
@@ -3061,7 +3061,7 @@ a {
   color: var(--accent, #d97246);
 }
 .home-v6 .gear-item__name {
-  font-family: var(--font-display, "Bricolage Grotesque");
+  font-family: var(--font-display, "Space Grotesk");
   font-weight: 500;
   font-size: 1.05rem;
   line-height: 1.25;
