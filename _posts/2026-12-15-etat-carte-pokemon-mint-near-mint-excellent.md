@@ -4,7 +4,7 @@ title: "État d'une carte Pokémon : Mint, Near Mint ou Excellent ?"
 description: "Near Mint, Excellent, Good : les sept états de l'échelle Cardmarket appliqués à une carte Pokémon, la frontière NM/EX et l'écart avec l'échelle américaine."
 date: 2026-12-15 07:30:00 +0100
 last_modified_at: 2026-12-15 07:30:00 +0100
-n: 21
+n: 23
 slug: etat-carte-pokemon-mint-near-mint-excellent
 rarity: alt
 read_time: 7

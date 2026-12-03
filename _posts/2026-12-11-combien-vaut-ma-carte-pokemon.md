@@ -2,9 +2,9 @@
 layout: post
 title: "Combien vaut ma carte Pokémon ? La méthode en quatre étapes"
 description: "Combien vaut une carte Pokémon ? Quatre étapes pour l'estimer : identifier la carte, noter son état, lire un prix vendu et non un prix affiché, puis décider."
-date: 2026-12-12 07:30:00 +0100
-last_modified_at: 2026-12-12 07:30:00 +0100
-n: 20
+date: 2026-12-11 07:30:00 +0100
+last_modified_at: 2026-12-11 07:30:00 +0100
+n: 21
 slug: combien-vaut-ma-carte-pokemon
 rarity: fa
 read_time: 5

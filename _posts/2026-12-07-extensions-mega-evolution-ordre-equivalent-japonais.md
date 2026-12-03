@@ -2,9 +2,9 @@
 layout: post
 title: "Extensions Méga-Évolution : la liste dans l'ordre, avec leur équivalent japonais"
 description: "Les extensions Pokémon Méga-Évolution dans l'ordre, de ME01 à Poings Fluides : date de sortie en France, set japonais correspondant et écart en jours."
-date: 2026-12-08 07:30:00 +0100
-last_modified_at: 2026-12-08 07:30:00 +0100
-n: 18
+date: 2026-12-07 07:30:00 +0100
+last_modified_at: 2026-12-07 07:30:00 +0100
+n: 19
 slug: extensions-mega-evolution-ordre-equivalent-japonais
 rarity: unco
 read_time: 4

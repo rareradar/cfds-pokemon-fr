@@ -2,9 +2,9 @@
 layout: post
 title: "Vocabulaire du collectionneur Pokémon : le glossaire de l'ère Méga"
 description: "ETB, display, slab, raw, pop report, pull rate, SAR : 61 mots du collectionneur Pokémon définis en une à trois phrases, avec un index alphabétique."
-date: 2026-12-10 07:30:00 +0100
-last_modified_at: 2026-12-10 07:30:00 +0100
-n: 19
+date: 2026-12-09 07:30:00 +0100
+last_modified_at: 2026-12-09 07:30:00 +0100
+n: 20
 slug: glossaire-pokemon-vocabulaire-collectionneur
 rarity: commun
 read_time: 6

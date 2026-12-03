@@ -4,7 +4,7 @@ title: "Pokémon 30ᵉ Anniversaire : y aura-t-il une réimpression ? Ce que l'�
 description: "Réimpression du set Pokémon 30ᵉ Anniversaire : ce que dit la page du service client, ce qu'elle ne promet pas, et comment repérer un prix gonflé en attendant."
 date: 2026-12-19 07:30:00 +0100
 last_modified_at: 2026-12-19 07:30:00 +0100
-n: 23
+n: 25
 slug: reimpression-pokemon-30-ans-rupture
 rarity: ar
 read_time: 5
