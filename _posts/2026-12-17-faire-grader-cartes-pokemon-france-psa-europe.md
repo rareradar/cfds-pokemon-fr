@@ -33,6 +33,7 @@ _cfds:
     - "https://www.psacard.com/en-DE/termsandconditions"
     - "https://www.psacard.com/info/shipguide"
     - "https://resources.psacard.com/PSA-International-Shipping-Guidelines.pdf"
+    - "https://www.psacard.com/en-DE/support/faq"
     - "https://www.cgccards.com/submit/services-fees/cgc-grading/"
 byline_kind: data
 ---
@@ -125,6 +126,17 @@ Trois questions, dans l'ordre. Un seul « non » arrête tout.
 
 Les frais tout compris additionnent le service, le port aller et retour, l'assurance et les protections d'envoi.
 
+### Les qualificatifs : deux lettres à côté de la note
+
+PSA peut ajouter un qualificatif à une note. Sa [FAQ](https://www.psacard.com/en-DE/support/faq) le définit ainsi : la carte remplit tous les critères de la note, mais garde un défaut important. Il en existe six.
+
+Deux sont obligatoires :
+
+- **MK** (*Marks*, marques) : écriture, trace d'encre ou de crayon, ou empreinte laissée par l'écriture.
+- **MC** (*Miscut*, mal coupée) : coupe inhabituelle pour la série, qui ampute la carte ou laisse voir une partie d'une autre.
+
+Les quatre autres sont facultatifs : **OC** (*Off Center*, décentrée), **ST** (*Staining*, taches), **PD** (*Print Defect*, défaut d'impression) et **OF** (*Out of Focus*, impression floue ou mal repérée). Pour ces défauts, PSA inscrit soit le qualificatif, soit une note chiffrée qui en tient compte.
+
 Une carte gardée en collection se grade pour le boîtier et le certificat. Ce n'est pas un placement. Le cas des cartes du 30ᵉ anniversaire est traité dans [ouvrir, garder scellé ou grader]({% post_url 2026-07-01-pokemon-30-ans-ouvrir-garder-scelle-grader %}).
 
 ## Préparer l'envoi
@@ -164,6 +176,6 @@ R : Non. PSA parle de délais estimés et précise qu'ils ne sont pas garantis.
 
 ---
 
-*Annonces et consignes de PSA relevées le 3 décembre 2026 : [services de février 2026](https://www.psacard.com/articles/articleview/15663/grading-services-update-february-2026), [pause des niveaux Value](https://www.psacard.com/articles/articleview/15210/service-level-update-may-2026), [niveau Standard et notation en Europe](https://www.psacard.com/articles/articleview/15763/psa-new-standard-service-level), [réouverture de Value](https://www.psacard.com/articles/articleview/15779/psa-reopens-value-service-level), [retour du Bulk](https://www.psacard.com/articles/articleview/15785/bulk-grading-returns), [guide d'expédition](https://www.psacard.com/info/shipguide). Page CGC Cards lue le même jour. Le lien vers eBay est un lien affilié.*
+*Annonces et consignes de PSA relevées le 3 décembre 2026 : [services de février 2026](https://www.psacard.com/articles/articleview/15663/grading-services-update-february-2026), [pause des niveaux Value](https://www.psacard.com/articles/articleview/15210/service-level-update-may-2026), [niveau Standard et notation en Europe](https://www.psacard.com/articles/articleview/15763/psa-new-standard-service-level), [réouverture de Value](https://www.psacard.com/articles/articleview/15779/psa-reopens-value-service-level), [retour du Bulk](https://www.psacard.com/articles/articleview/15785/bulk-grading-returns), [guide d'expédition](https://www.psacard.com/info/shipguide), [FAQ sur les qualificatifs](https://www.psacard.com/en-DE/support/faq). Page CGC Cards lue le même jour. Le lien vers eBay est un lien affilié.*
 
 *En couverture : Groudon (084, illustration rare) et Flambusard ex (096), cartes du set japonais Storm Emeralda · © The Pokémon Company / Creatures / Nintendo.*
