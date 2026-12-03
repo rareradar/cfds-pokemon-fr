@@ -1,5 +1,10 @@
 # Bloc GEAR home — 3 picks affiliés (2026-06-08)
 # Source ASINs : page /poke-latic/. Liens SANS tag depuis le 24/11/2026 (compte Amazon Partenaires fermé).
+# Textes réduits le 03/12/2026 à ce que disent les fabricants (règle « rien de non confirmé ») :
+#   sleeves : ultrapro.com (Standard Deck Protector 100ct, format standard, cartes Pokémon et Magic)
+#   classeur : ultimateguard.com/en/flexxfolio/flexxfolio-360-18-pocket-xenoskin (chargement latéral, double sleeve, XenoSkin, sangle élastique)
+#   toploaders : ultrapro.com (3" x 4" Clear Regular, cartes standard jusqu'à 35 pt ; sleeve souple + toploader)
+#   ASIN non revérifiés (Amazon non lisible) : le produit lié peut différer du texte.
 
 picks:
   - slot: editorial
@@ -7,17 +12,17 @@ picks:
     category: "Sleeves · 100u"
     asin: B085DSTKWG
     title: "Ultra Pro Sleeves standard"
-    verdict: "Le standard pro stable depuis 10 ans. Pour Mega ex en double sleeve avec inner perfect fit."
+    verdict: "Format standard, adapté aux cartes Pokémon selon Ultra Pro. Vendues par paquets de 100."
     price_eur: 9.90
     image: /assets/images/gear/ultra-pro-sleeves.jpg
     ascsubtag: gear-home-sleeves
 
   - slot: value
-    badge: "Meilleur rapport"
-    category: "Classeur · 360 cartes"
+    badge: "Rangement"
+    category: "Classeur · souple"
     asin: B009VEI2T2
-    title: "Ultimate Guard FlexXfolio 9-pocket"
-    verdict: "9-pocket souple Allemand. Cartes maintenues sans pression, side-loading, finitions cuir."
+    title: "Ultimate Guard FlexXfolio"
+    verdict: "Pochettes à chargement latéral, prévues pour des cartes en double sleeve. Couverture souple fermée par une sangle élastique."
     price_eur: 24.90
     image: /assets/images/gear/ultimate-guard-flexxfolio.jpg
     ascsubtag: gear-home-classeur
@@ -27,7 +32,7 @@ picks:
     category: "Conservation · toploader"
     asin: B0812Z3RPY
     title: "Toploaders rigides Ultra Pro"
-    verdict: "Pour protéger une carte sleevée qui compte, au rangement comme à l'envoi. Format standard 35pt."
+    verdict: "Étui rigide pour cartes au format standard, jusqu'à 35 pt d'épaisseur selon Ultra Pro. Se glisse par-dessus une sleeve souple."
     price_eur: 12.50
     image: /assets/images/gear/ultra-pro-toploaders.jpg
     ascsubtag: gear-home-toploaders
