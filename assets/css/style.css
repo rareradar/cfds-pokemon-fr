@@ -3727,3 +3727,28 @@ a {
   .read-next__desc { -webkit-line-clamp: 3; line-clamp: 3; }
   .read-next__all { margin-top: 1.8rem; }
 }
+
+/* 22.5 — Tableaux desktop (07/12) : en-têtes en nowrap + capitales espacées → la ligne
+   d'en-tête seule dépassait la colonne (879 px pour 782) et la dernière colonne sortait
+   du cadre. Les en-têtes passent à la ligne à toutes les largeurs, plus seulement < 720 px. */
+.prose table thead th { white-space: normal; }
+
+/* Grille de logos d'extensions (logos officiels, fond transparent) */
+.prose .set-logos { margin: 2rem 0; }
+.prose .set-logos ul {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;
+}
+.prose .set-logos li {
+  margin: 0; padding: 1rem 0.8rem 0.8rem;
+  display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 0.6rem;
+  background: var(--bg-pop); border: 2px solid var(--rule); border-radius: 8px;
+}
+.prose .set-logos li::before { content: none; }
+.prose .set-logos img { width: 100%; max-width: 200px; height: 88px; object-fit: contain; margin: 0; border: 0; box-shadow: none; background: none; }
+.prose .set-logos span { font-family: var(--font-mono); font-size: var(--fs-mono-xs); text-align: center; }
+.prose .set-logos b { color: var(--accent, inherit); margin-right: 0.3em; }
+@media (max-width: 600px) {
+  .prose .set-logos ul { grid-template-columns: repeat(2, 1fr); gap: 0.6rem; }
+  .prose .set-logos img { height: 64px; }
+}

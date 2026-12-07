@@ -3,7 +3,7 @@ layout: post
 title: "Extensions Méga-Évolution : la liste dans l'ordre, avec leur équivalent japonais"
 description: "Les extensions Pokémon Méga-Évolution dans l'ordre, de ME01 à Poings Fluides : date de sortie en France, set japonais correspondant et écart en jours."
 date: 2026-12-07 07:30:00 +0100
-last_modified_at: 2026-12-07 07:30:00 +0100
+last_modified_at: 2026-12-07 14:45:00 +0100
 n: 19
 slug: extensions-mega-evolution-ordre-equivalent-japonais
 rarity: unco
@@ -53,6 +53,21 @@ Le bloc **Méga-Évolution** compte huit extensions sorties en France, de **ME01
 Chacune a un pendant japonais, sorti avant elle à une exception près. Le tableau donne les deux dates et l'écart en jours, état au 30 novembre 2026.
 
 ## Le tableau complet
+
+<figure class="set-logos">
+<ul>
+  <li><img src="/assets/images/posts/extensions-mega-evolution/me01-mega-evolution.webp" alt="Logo officiel de l'extension Méga-Évolution" width="550" height="116" loading="lazy" decoding="async"><span><b>ME01</b> 10 oct. 2025</span></li>
+  <li><img src="/assets/images/posts/extensions-mega-evolution/me02-flammes-fantasmagoriques.webp" alt="Logo officiel de l'extension Flammes Fantasmagoriques" width="513" height="188" loading="lazy" decoding="async"><span><b>ME02</b> 14 nov. 2025</span></li>
+  <li><img src="/assets/images/posts/extensions-mega-evolution/me02-5-heros-transcendants.webp" alt="Logo officiel de l'extension Héros Transcendants" width="551" height="270" loading="lazy" decoding="async"><span><b>ME02.5</b> 30 janv. 2026</span></li>
+  <li><img src="/assets/images/posts/extensions-mega-evolution/me03-equilibre-parfait.webp" alt="Logo officiel de l'extension Équilibre Parfait" width="495" height="204" loading="lazy" decoding="async"><span><b>ME03</b> 27 mars 2026</span></li>
+  <li><img src="/assets/images/posts/extensions-mega-evolution/me04-chaos-ascendant.webp" alt="Logo officiel de l'extension Chaos Ascendant" width="549" height="132" loading="lazy" decoding="async"><span><b>ME04</b> 22 mai 2026</span></li>
+  <li><img src="/assets/images/posts/extensions-mega-evolution/me05-nuit-noire.webp" alt="Logo officiel de l'extension Nuit Noire" width="536" height="153" loading="lazy" decoding="async"><span><b>ME05</b> 17 juil. 2026</span></li>
+  <li><img src="/assets/images/posts/set-pokemon-30-ans/logo-30th-celebration.webp" alt="Logo officiel de l'extension 30ᵉ Anniversaire" width="735" height="401" loading="lazy" decoding="async"><span><b>30ᵉ</b> 16 sept. 2026</span></li>
+  <li><img src="/assets/images/posts/extensions-mega-evolution/me06-regne-delta.webp" alt="Logo officiel de l'extension Règne Delta" width="521" height="237" loading="lazy" decoding="async"><span><b>ME06</b> 6 nov. 2026</span></li>
+  <li><img src="/assets/images/posts/extensions-mega-evolution/poings-fluides.webp" alt="Logo officiel de l'extension Poings Fluides" width="514" height="231" loading="lazy" decoding="async"><span><b>À venir</b> 6 févr. 2027</span></li>
+</ul>
+  <figcaption class="illustration__caption"><strong>Les neuf extensions du bloc</strong> · dans l'ordre de sortie en France · logos © The Pokémon Company International, pokemon.com</figcaption>
+</figure>
 
 | Extension française | Sortie en France | Set japonais | Sortie au Japon | Écart |
 |---|---|---|---|---|
