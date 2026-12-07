@@ -3752,3 +3752,9 @@ a {
   .prose .set-logos ul { grid-template-columns: repeat(2, 1fr); gap: 0.6rem; }
   .prose .set-logos img { height: 64px; }
 }
+
+/* Logos d'extension dans une cellule de tableau (N°019) : logo au-dessus du nom */
+.prose table img.tl { display: block; width: auto; max-width: 100%; margin: 0 0 0.5rem; border: 0; box-shadow: none; background: none; }
+.prose table img.tl-fr { height: 44px; object-fit: contain; object-position: left center; }
+.prose table img.tl-jp { height: 40px; border-radius: 3px; }
+.prose table img.tl-jp + img.tl-jp { margin-top: -0.2rem; }
