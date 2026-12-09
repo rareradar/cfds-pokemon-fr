@@ -23,6 +23,8 @@ _cfds:
   generated_at: "2026-12-01T10:30:00+01:00"
   review_status: pending
   sources:
+    - "https://assets.pokemon.com/static-assets/content-assets/cms2-fr-fr/img/cards/web/ME01/ME01_FR_150.png"
+    - "https://assets.tcgdex.net/fr/me/me01/150/high.png"
     - "https://help.cardmarket.com/fr/CardCondition"
     - "https://help.cardmarket.com/en/CardCondition"
     - "https://images.ctfassets.net/pjhgqryi6myh/5W1qIgOHYFzVAkmi6aY6QM/91379eb808b8f63a97e5d61c53264c31/Card_Condition_French.svg"
@@ -61,6 +63,14 @@ Deux précisions de la page :
 - **Mint sert peu.** Pour une carte récente, Cardmarket juge que noter Mint a peu d'intérêt : Near Mint s'y lit le plus souvent « Near Mint ou mieux ». Une carte signée ou tamponnée n'est jamais Mint.
 
 ## Ce qu'on regarde : coins, bords, surface, centrage
+
+<figure class="illustration">
+  <img src="{{ '/assets/images/posts/etat-carte-pokemon-mint-near-mint-excellent/zones-steelix-150-132.webp' | relative_url }}"
+       alt="Carte française Steelix 150/132 avec les zones à examiner : les quatre coins entourés, le bord droit souligné, un cadre en pointillés sur la surface de l'illustration, et la largeur des marges gauche et droite mesurée pour le centrage"
+       width="1200" height="880"
+       loading="lazy" decoding="async">
+  <figcaption class="illustration__caption"><strong>Quatre zones</strong> · Steelix 150/132 (Méga-Évolution), visuel officiel · © The Pokémon Company / Creatures / Nintendo</figcaption>
+</figure>
 
 | Zone | Défaut cherché | Ce que dit la grille |
 |---|---|---|
