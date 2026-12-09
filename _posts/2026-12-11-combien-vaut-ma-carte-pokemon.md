@@ -23,6 +23,8 @@ _cfds:
   generated_at: "2026-12-01T11:00:00+01:00"
   review_status: pending
   sources:
+    - "https://assets.pokemon.com/static-assets/content-assets/cms2-fr-fr/img/cards/web/ME01/ME01_FR_180.png"
+    - "https://assets.tcgdex.net/fr/me/me01/180/high.png"
     - "https://help.cardmarket.com/fr/CardCondition"
     - "https://images.ctfassets.net/pjhgqryi6myh/5W1qIgOHYFzVAkmi6aY6QM/91379eb808b8f63a97e5d61c53264c31/Card_Condition_French.svg"
     - "https://help.cardmarket.com/fr/CardLanguage"
@@ -45,89 +47,24 @@ La méthode tient en quatre étapes : identifier, noter l'état, lire un prix ve
 Le nom du Pokémon ne suffit pas : un même Pokémon figure dans des dizaines d'extensions. Ce qui désigne une carte, c'est la ligne imprimée tout en bas.
 
 <figure class="illustration">
-  <svg viewBox="0 0 600 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma d&#x27;une carte Pokémon récente avec cinq repères. En haut : le nom de la carte. En bas à gauche, sur une même ligne : la marque de régulation, une lettre encadrée ; le code de l&#x27;extension suivi du code de langue ; le numéro de la carte sur le total de l&#x27;extension ; le symbole de rareté."><defs>
-
-<linearGradient id="val-abg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141a2a"/><stop offset="1" stop-color="#0b0e16"/></linearGradient>
-<filter id="val-ash" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur in="SourceAlpha" stdDeviation="4"/><feOffset dy="5"/><feComponentTransfer><feFuncA type="linear" slope=".55"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<linearGradient id="val-afr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#efe7cf"/><stop offset=".55" stop-color="#cdbf98"/><stop offset="1" stop-color="#a8996f"/></linearGradient>
-<linearGradient id="val-abody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c3350"/><stop offset="1" stop-color="#1d2236"/></linearGradient>
-<linearGradient id="val-aart" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f4f8a"/><stop offset=".55" stop-color="#6a4f9c"/><stop offset="1" stop-color="#d97246"/></linearGradient>
-</defs>
-<rect width="600" height="350" fill="url(#val-abg)"/>
-<text x="300" y="30" font-family="'JetBrains Mono',monospace" font-size="11" fill="#9c8454" font-weight="700" text-anchor="middle" letter-spacing="3.5">OÙ LIRE L&#x27;IDENTITÉ D&#x27;UNE CARTE</text>
-<ellipse cx="138" cy="334" rx="96" ry="6" fill="#000" opacity=".3"/>
-<g filter="url(#val-ash)">
-<rect x="36" y="46" width="204" height="282" rx="10" fill="url(#val-afr)"/>
-<rect x="44" y="54" width="188" height="266" rx="5" fill="url(#val-abody)"/>
-<rect x="54" y="64" width="92" height="10" rx="4" fill="#d5d1c4" opacity=".85"/>
-<circle cx="218" cy="69" r="6" fill="#d97246" opacity=".9"/>
-<rect x="54" y="84" width="168" height="108" fill="url(#val-aart)"/>
-<circle cx="176" cy="118" r="17" fill="#fde68a" opacity=".55"/>
-<path d="M54 192 L54 160 Q96 136 138 158 T222 150 L222 192Z" fill="#141a2a" opacity=".55"/>
-<rect x="56" y="208" width="146" height="5" rx="2.5" fill="#d5d1c4" opacity=".45"/>
-<rect x="56" y="222" width="112" height="5" rx="2.5" fill="#d5d1c4" opacity=".45"/>
-<rect x="56" y="236" width="130" height="5" rx="2.5" fill="#d5d1c4" opacity=".45"/>
-<rect x="50" y="296" width="176" height="18" rx="3" fill="#0b0e16" opacity=".6"/>
-<rect x="55" y="299" width="12" height="12" rx="2" fill="#f2eee2"/>
-<text x="61" y="308.6" font-family="'JetBrains Mono',monospace" font-size="9" fill="#141a2a" font-weight="700" text-anchor="middle">H</text>
-<text x="73" y="308.6" font-family="'JetBrains Mono',monospace" font-size="9" fill="#f2eee2" font-weight="700" text-anchor="start">ABC FR</text>
-<text x="116" y="308.6" font-family="'JetBrains Mono',monospace" font-size="9" fill="#f2eee2" font-weight="400" text-anchor="start">012/100</text>
-<circle cx="166" cy="305" r="3.6" fill="#f2eee2"/>
-</g>
-<line x1="61" y1="282" x2="61" y2="297" stroke="#d97246" stroke-width="1.2"/>
-<line x1="89" y1="282" x2="89" y2="297" stroke="#d97246" stroke-width="1.2"/>
-<line x1="135" y1="282" x2="135" y2="297" stroke="#d97246" stroke-width="1.2"/>
-<line x1="166" y1="282" x2="166" y2="299" stroke="#d97246" stroke-width="1.2"/>
-<circle cx="160" cy="69" r="9" fill="#d97246" stroke="#141a2a" stroke-width="1.6"/>
-<text x="160" y="72.6" font-family="'JetBrains Mono',monospace" font-size="10" fill="#141a2a" font-weight="700" text-anchor="middle">1</text>
-<circle cx="61" cy="274" r="9" fill="#d97246" stroke="#141a2a" stroke-width="1.6"/>
-<text x="61" y="277.6" font-family="'JetBrains Mono',monospace" font-size="10" fill="#141a2a" font-weight="700" text-anchor="middle">2</text>
-<circle cx="89" cy="274" r="9" fill="#d97246" stroke="#141a2a" stroke-width="1.6"/>
-<text x="89" y="277.6" font-family="'JetBrains Mono',monospace" font-size="10" fill="#141a2a" font-weight="700" text-anchor="middle">3</text>
-<circle cx="135" cy="274" r="9" fill="#d97246" stroke="#141a2a" stroke-width="1.6"/>
-<text x="135" y="277.6" font-family="'JetBrains Mono',monospace" font-size="10" fill="#141a2a" font-weight="700" text-anchor="middle">4</text>
-<circle cx="166" cy="274" r="9" fill="#d97246" stroke="#141a2a" stroke-width="1.6"/>
-<text x="166" y="277.6" font-family="'JetBrains Mono',monospace" font-size="10" fill="#141a2a" font-weight="700" text-anchor="middle">5</text>
-<rect x="272" y="46" width="310" height="282" rx="10" fill="#161a26" stroke="#2c3144"/>
-<circle cx="300" cy="78" r="11" fill="#d97246"/>
-<text x="300" y="82" font-family="'JetBrains Mono',monospace" font-size="11" fill="#141a2a" font-weight="700" text-anchor="middle">1</text>
-<text x="322" y="76" font-family="'Space Grotesk','Helvetica Neue',sans-serif" font-size="13.5" fill="#f2eee2" font-weight="600" text-anchor="start">Nom de la carte</text>
-<text x="322" y="93" font-family="'Space Grotesk','Helvetica Neue',sans-serif" font-size="11.5" fill="#9b9789" font-weight="400" text-anchor="start">en haut, avec la mention ex le cas échéant</text>
-<line x1="286" y1="106" x2="568" y2="106" stroke="#2c3144"/>
-<circle cx="300" cy="132" r="11" fill="#d97246"/>
-<text x="300" y="136" font-family="'JetBrains Mono',monospace" font-size="11" fill="#141a2a" font-weight="700" text-anchor="middle">2</text>
-<text x="322" y="130" font-family="'Space Grotesk','Helvetica Neue',sans-serif" font-size="13.5" fill="#f2eee2" font-weight="600" text-anchor="start">Marque de régulation</text>
-<text x="322" y="147" font-family="'Space Grotesk','Helvetica Neue',sans-serif" font-size="11.5" fill="#9b9789" font-weight="400" text-anchor="start">une lettre encadrée, utile en tournoi</text>
-<line x1="286" y1="160" x2="568" y2="160" stroke="#2c3144"/>
-<circle cx="300" cy="186" r="11" fill="#d97246"/>
-<text x="300" y="190" font-family="'JetBrains Mono',monospace" font-size="11" fill="#141a2a" font-weight="700" text-anchor="middle">3</text>
-<text x="322" y="184" font-family="'Space Grotesk','Helvetica Neue',sans-serif" font-size="13.5" fill="#f2eee2" font-weight="600" text-anchor="start">Code d&#x27;extension et langue</text>
-<text x="322" y="201" font-family="'Space Grotesk','Helvetica Neue',sans-serif" font-size="11.5" fill="#9b9789" font-weight="400" text-anchor="start">un pictogramme sur les cartes d&#x27;avant 2023</text>
-<line x1="286" y1="214" x2="568" y2="214" stroke="#2c3144"/>
-<circle cx="300" cy="240" r="11" fill="#d97246"/>
-<text x="300" y="244" font-family="'JetBrains Mono',monospace" font-size="11" fill="#141a2a" font-weight="700" text-anchor="middle">4</text>
-<text x="322" y="238" font-family="'Space Grotesk','Helvetica Neue',sans-serif" font-size="13.5" fill="#f2eee2" font-weight="600" text-anchor="start">Numéro / total de l&#x27;extension</text>
-<text x="322" y="255" font-family="'Space Grotesk','Helvetica Neue',sans-serif" font-size="11.5" fill="#9b9789" font-weight="400" text-anchor="start">au-dessus du total : carte secrète</text>
-<line x1="286" y1="268" x2="568" y2="268" stroke="#2c3144"/>
-<circle cx="300" cy="294" r="11" fill="#d97246"/>
-<text x="300" y="298" font-family="'JetBrains Mono',monospace" font-size="11" fill="#141a2a" font-weight="700" text-anchor="middle">5</text>
-<text x="322" y="292" font-family="'Space Grotesk','Helvetica Neue',sans-serif" font-size="13.5" fill="#f2eee2" font-weight="600" text-anchor="start">Symbole de rareté</text>
-<text x="322" y="309" font-family="'Space Grotesk','Helvetica Neue',sans-serif" font-size="11.5" fill="#9b9789" font-weight="400" text-anchor="start">à côté du numéro</text>
-</svg>
-  <figcaption class="illustration__caption"><strong>Cinq repères</strong> · schéma d'une carte récente, valeurs d'exemple</figcaption>
+  <img src="{{ '/assets/images/posts/combien-vaut-ma-carte-pokemon/reperes-mega-absol-ex-180-132.webp' | relative_url }}"
+       alt="Carte française Méga-Absol ex avec cinq repères numérotés : 1, le nom en haut ; en bas à gauche, agrandis, 5 la marque de régulation I, 2 le code MEG FR, 3 le numéro 180/132 et 4 le symbole de rareté à deux étoiles dorées"
+       width="1200" height="860"
+       loading="lazy" decoding="async">
+  <figcaption class="illustration__caption"><strong>Cinq repères</strong> · Méga-Absol ex 180/132 (Méga-Évolution), visuel officiel · © The Pokémon Company / Creatures / Nintendo</figcaption>
 </figure>
 
 | Repère | Ce qu'il dit | Pourquoi il compte pour le prix |
 |---|---|---|
-| Nom | Le Pokémon, le Dresseur ou l'Énergie | Point de départ de la recherche, jamais suffisant seul |
-| Code d'extension et langue | De quelle extension vient la carte, et dans quelle langue | La même illustration peut exister dans plusieurs extensions |
-| Numéro / total | La place de la carte dans l'extension | C'est le repère le plus fiable pour retrouver la bonne fiche |
-| Symbole de rareté | Commune, peu commune, rare et au-delà | Tous les symboles sont dans le [guide des raretés]({% post_url 2026-05-21-guide-raretes-pokemon-mega-2026-reverse-full-art-alt-art-sar %}) |
-| Marque de régulation | Si la carte est autorisée en tournoi | Utile surtout aux joueurs |
+| 1. Nom | Le Pokémon, le Dresseur ou l'Énergie | Point de départ de la recherche, jamais suffisant seul |
+| 2. Code d'extension et langue | De quelle extension vient la carte, et dans quelle langue | La même illustration peut exister dans plusieurs extensions |
+| 3. Numéro / total | La place de la carte dans l'extension | C'est le repère le plus fiable pour retrouver la bonne fiche |
+| 4. Symbole de rareté | Commune, peu commune, rare et au-delà | Tous les symboles sont dans le [guide des raretés]({% post_url 2026-05-21-guide-raretes-pokemon-mega-2026-reverse-full-art-alt-art-sar %}) |
+| 5. Marque de régulation | Si la carte est autorisée en tournoi | Utile surtout aux joueurs |
 
 Depuis la série Écarlate et Violet (2023), un code en lettres suivi d'un code de langue a remplacé le symbole d'extension, et toute la ligne se lit en bas à gauche. Les cartes plus anciennes portent un pictogramme propre à chaque extension, et aucune marque de régulation avant la série Épée et Bouclier.
 
-Un numéro supérieur au total (le premier nombre dépasse le second) signale une {% assign g2 = site.posts | where: "slug", "glossaire-pokemon-vocabulaire-collectionneur" | first %}{% if g2 %}[carte secrète]({{ g2.url | relative_url }}#carte-secrete){% else %}carte secrète{% endif %}. Cela ne dit rien de son prix.
+Un numéro supérieur au total (le premier nombre dépasse le second, comme 180/132 sur la carte ci-dessus) signale une {% assign g2 = site.posts | where: "slug", "glossaire-pokemon-vocabulaire-collectionneur" | first %}{% if g2 %}[carte secrète]({{ g2.url | relative_url }}#carte-secrete){% else %}carte secrète{% endif %}. Cela ne dit rien de son prix.
 
 La recherche à taper ensuite : **nom + numéro complet + langue**.
 
