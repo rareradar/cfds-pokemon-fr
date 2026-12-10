@@ -126,6 +126,14 @@ Le repère est le {% assign g2 = site.posts | where: "slug", "glossaire-pokemon-
 | Coffret Dresseur d'élite | 9 | 55,99 € |
 | Collection Ultra-Premium Journée ou Soirée | 29 + 1 booster Collection Classique | 229,99 € |
 
+<figure class="illustration">
+  <img src="{{ '/assets/images/posts/reimpression-pokemon-30-ans-rupture/produits-30-anniversaire-fr.webp' | relative_url }}"
+       alt="Les six produits du tableau, en version française : les decks Combat 30ᵉ Anniversaire Mentali-ex et Noctali-ex, le Lot de boosters, les Collections avec figurine Mew et Mewtwo, la Collection Premium Métamorph, le Coffret Dresseur d'élite et les Collections Ultra-Premium Journée et Soirée"
+       width="1242" height="1256"
+       loading="lazy" decoding="async">
+  <figcaption class="illustration__caption"><strong>Les boîtes françaises</strong> · dans l'ordre du tableau · visuels de pokemon.com/fr · © The Pokémon Company International</figcaption>
+</figure>
+
 Les prix en boutique varient, et un écart de quelques euros ne signale rien. Trois vérifications suffisent à situer une annonce :
 
 1. **Qui vend.** Une enseigne vend son propre stock. Sur une place de marché, y compris celle d'une grande enseigne, un vendeur tiers fixe librement son prix. La ligne « vendu par » le dit.
@@ -140,7 +148,7 @@ Pour qui achète malgré tout en revente, la règle est de lire les ventes concl
 
 Le service client renvoie vers deux pages officielles ([sa réponse](https://support.pokemon.com/hc/fr/articles/360000634514)) :
 
-- [Points de vente du JCC Pokémon](https://tcg.pokemon.com/fr-fr/where-to-buy/) : 27 enseignes françaises au 2 décembre 2026, de la grande surface à la boutique spécialisée, avec un lien vers chacune.
+- [Points de vente du JCC Pokémon](https://tcg.pokemon.com/fr-fr/where-to-buy/) : 28 enseignes françaises au 4 décembre 2026, de la grande surface à la boutique spécialisée, avec un lien vers chacune.
 - [Localisateur Play! Pokémon](https://events.pokemon.com/fr-fr/locations) : l'outil officiel pour trouver un Play! Pokémon Store près de chez soi.
 
 Aucune des deux n'affiche de stock. Elles disent où le produit est distribué. La disponibilité se lit sur le site de l'enseigne ou se demande en boutique, tout comme les règles de vente (quantité par client, réservation), que chaque enseigne fixe elle-même. Quant à Pokémon Center, la page d'aide ne cite sa boutique en ligne que pour les États-Unis et le Canada.
