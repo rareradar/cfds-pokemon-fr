@@ -90,3 +90,5 @@ R : Les cinq fiches lues annoncent des matériaux sans PVC et sans acide. Ultra 
 ---
 
 *Caractéristiques relevées le 10 décembre 2026 sur les fiches des fabricants : [4-Pocket](https://vaultx.com/products/4-pocket-exo-tec-zip-binder) et [9-Pocket Exo-Tec Zip Binder](https://vaultx.com/products/9-pocket-exo-tec-zip-binder), Vault X · [Eclipse 9-Pocket PRO-Binder](https://ultrapro.com/products/eclipse-9-pocket-pro-binder-jet-black), [Premium 9-Pocket Zippered PRO-Binder](https://ultrapro.com/products/suede-collection-premium-9-pocket-zippered-pro-binder), [9-Pocket Portfolio](https://ultrapro.com/products/tinkaton-9-pocket-portfolio-for-pokemon) et [4-Pocket Portfolio](https://ultrapro.com/products/sv9-4-pocket-portfolio-for-pokemon), Ultra PRO · [Pokedex Binder](https://www.unikeep.com/product/pokedex-binder/), UniKeep.*
+
+*Visuels de couverture : © Vault X et © Ultra PRO, d'après leurs fiches produit.*
