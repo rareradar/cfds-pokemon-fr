@@ -22,6 +22,8 @@ _cfds:
   generated_at: "2026-12-03T11:30:00+01:00"
   review_status: pending
   sources:
+    - "https://commons.wikimedia.org/wiki/File:1909_T206_Honus_Wagner_Baseball_Card_with_PSA_grade_EX_5-MC.jpg"
+    - "https://www.cgccards.com/resources/images/certlookup/cert-lookup-trading-card.png"
     - "https://www.psacard.com/articles/articleview/15663/grading-services-update-february-2026"
     - "https://www.psacard.com/articles/articleview/15210/service-level-update-may-2026"
     - "https://www.psacard.com/articles/articleview/15763/psa-new-standard-service-level"
@@ -110,6 +112,15 @@ Passer par un intermédiaire français qui groupe les envois reste possible. Il 
 
 Le {% assign g1 = site.posts | where: "slug", "glossaire-pokemon-vocabulaire-collectionneur" | first %}{% if g1 %}[slab]({{ g1.url | relative_url }}#slab){% else %}slab{% endif %} PSA n'est pas le seul. La [page de tarifs de CGC Cards](https://www.cgccards.com/submit/services-fees/cgc-grading/) décrit des envois directs vers ses locaux aux États-Unis, soit le premier trajet du schéma. [PCA](https://www.pcagrade.com/) publie ses services sur son propre site.
 
+<figure class="illustration">
+  <img src="{{ '/assets/images/posts/faire-grader-cartes-pokemon-france-psa-europe/cgc-boitiers.webp' | relative_url }}"
+       alt="Deux boîtiers CGC posés l'un sur l'autre : au premier plan, une carte Pokémon Illustrator japonaise notée Gem Mint 10, l'étiquette CGC en haut et le numéro de certificat en grand"
+       width="373" height="542"
+       loading="lazy" decoding="async"
+       style="max-width:340px;">
+  <figcaption class="illustration__caption"><strong>Le boîtier CGC</strong> · étiquette en haut, note à droite, numéro de certificat à vérifier en ligne · visuel de CGC Cards</figcaption>
+</figure>
+
 Pour une carte destinée à la revente, une question passe avant les autres : dans quel boîtier se vendent les exemplaires déjà gradés de cette carte ? Les [ventes terminées sur eBay](https://www.ebay.fr/sch/i.html?_nkw=carte+pokemon+psa+10&LH_Sold=1&LH_Complete=1&campid=5339154295&toolid=10001&customid=grading-psa-europe) le montrent, en remplaçant « carte pokemon » par le nom et le numéro de la carte. Le {% assign g2 = site.posts | where: "slug", "glossaire-pokemon-vocabulaire-collectionneur" | first %}{% if g2 %}[pop report]({{ g2.url | relative_url }}#pop-report){% else %}pop report{% endif %} de chaque société dit combien d'exemplaires elle a déjà notés, note par note.
 
 ## Quelle carte mérite l'envoi
@@ -134,6 +145,15 @@ Deux sont obligatoires :
 
 - **MK** (*Marks*, marques) : écriture, trace d'encre ou de crayon, ou empreinte laissée par l'écriture.
 - **MC** (*Miscut*, mal coupée) : coupe inhabituelle pour la série, qui ampute la carte ou laisse voir une partie d'une autre.
+
+<figure class="illustration">
+  <img src="{{ '/assets/images/posts/faire-grader-cartes-pokemon-france-psa-europe/psa-honus-wagner-ex-5-mc.webp' | relative_url }}"
+       alt="Carte de baseball Honus Wagner de 1909 dans un boîtier PSA. L'étiquette rouge indique T206 Sweet Caporal Honus Wagner, la note EX 5 suivie du qualificatif MC entre parenthèses, et le numéro de certificat 15385994"
+       width="448" height="744"
+       loading="lazy" decoding="async"
+       style="max-width:320px;">
+  <figcaption class="illustration__caption"><strong>EX 5(MC)</strong> · la note, puis le qualificatif entre parenthèses, sur une étiquette PSA (Honus Wagner, 1909) · photo Wikimedia Commons, domaine public</figcaption>
+</figure>
 
 Les quatre autres sont facultatifs : **OC** (*Off Center*, décentrée), **ST** (*Staining*, taches), **PD** (*Print Defect*, défaut d'impression) et **OF** (*Out of Focus*, impression floue ou mal repérée). Pour ces défauts, PSA inscrit soit le qualificatif, soit une note chiffrée qui en tient compte.
 
