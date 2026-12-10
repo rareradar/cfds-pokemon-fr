@@ -306,7 +306,7 @@ Les panneaux en liège avec punaises sont **à éviter** : ils marquent les cart
 
 ### Organisateurs / classeurs : éviter la montagne de cartes mélangées
 
-Dès que la collection grossit, un système d'organisation devient indispensable. Les **classeurs avec pages 9 pochettes** restent la base, complétés par des séparateurs cartonnés par extension (Cs3bc, SV9, Méga, etc.) pour retrouver rapidement. Pour choisir entre Ultra Pro, UniKeep et Vault X selon ton usage, le [comparatif classeurs Pokémon TCG 2026]({% post_url 2026-05-13-top-5-classeurs-pokemon-2026-comparatif-ultra-pro-uni-keep-v %}) détaille les critères et les limites de chaque modèle.
+Dès que la collection grossit, un système d'organisation devient indispensable. Les **classeurs avec pages 9 pochettes** restent la base, complétés par des séparateurs cartonnés par extension (Cs3bc, SV9, Méga, etc.) pour retrouver rapidement. Pour comparer cinq modèles Ultra PRO et Vault X (cases, capacité annoncée, chargement, fermeture), vois le [comparatif des classeurs sur fiche fabricant]({% post_url 2026-05-13-top-5-classeurs-pokemon-2026-comparatif-ultra-pro-uni-keep-v %}).
 
 ## Figurines : boîtes de protection et exposition
 

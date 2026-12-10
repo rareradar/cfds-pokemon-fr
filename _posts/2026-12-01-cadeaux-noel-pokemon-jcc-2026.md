@@ -103,7 +103,7 @@ Pour Règne Delta, les cartes à chercher sont montrées dans [l'article consacr
 | Accessoire | À quoi il sert | Pour choisir |
 |---|---|---|
 | [Protège-cartes](https://www.amazon.fr/s?k=ultra+pro+penny+sleeves+pokemon) | Une sleeve par carte dès la sortie du booster | [La double sleeve, pas à pas](/2026/pourquoi-utiliser-2-sleeves-pokemon-pour-cartes-rare-mega-ex/) |
-| [Classeur](https://www.amazon.fr/s?k=ultra+pro+pro-binder) | Ranger et feuilleter un set entier | [Comparatif de cinq classeurs](/2026/top-5-classeurs-pokemon-2026-comparatif-ultra-pro-uni-keep-v/) |
+| Classeur | Ranger et feuilleter un set entier | [Cinq classeurs comparés sur fiche fabricant](/2026/top-5-classeurs-pokemon-2026-comparatif-ultra-pro-uni-keep-v/) |
 | [Top-loaders](https://www.amazon.fr/s?k=toploader+35pt+ultra+pro) | Un top-loader rigide pour chaque belle carte | [Conserver ses cartes sur la durée](/2026/conserver-cartes-pokemon-long-terme-humidite-lumiere-tempera/) |
 
 Le Coffret Dresseur d'élite et la Collection Ultra-Premium contiennent déjà 65 protège-cartes. Inutile d'en ajouter un paquet.
