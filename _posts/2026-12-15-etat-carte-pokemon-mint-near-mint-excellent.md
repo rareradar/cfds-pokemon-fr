@@ -103,7 +103,7 @@ Trois remarques sur ce tableau.
 
 **Bords noircis.** Vendre une carte aux bords noircis sans le dire est traité par Cardmarket comme une fraude, avec exclusion à la clé.
 
-**Frosting.** Ce voile blanchâtre, qui apparaît avec le temps à la surface de certaines cartes, n'est pas nommé par Cardmarket. La seule règle qui s'en approche est générale : une surface qui n'apparaît pas nette sous la lumière n'est pas Near Mint. Causes et prévention sont dans [le guide du frosting]({% post_url 2026-05-05-frosting-cartes-pokemon-phenomene-et-solutions %}).
+**Frosting.** Ce voile blanchâtre qui ternit la surface de certaines cartes n'est pas nommé par Cardmarket. Deux règles s'en approchent : une carte Near Mint doit apparaître nette sous la lumière, et un voile terne visible (*clouding*) exclut le Near Mint. Ce qu'on sait du frosting est dans [le guide du frosting]({% post_url 2026-05-05-frosting-cartes-pokemon-phenomene-et-solutions %}).
 
 ## Near Mint ou Excellent : la frontière qui crée les litiges
 
@@ -190,7 +190,7 @@ R : Non. Le meilleur état de l'échelle est Mint. Le vendeur peut écrire Gem M
 
 ## À lire aussi
 
-- [Frosting des cartes Pokémon : le phénomène et les solutions]({% post_url 2026-05-05-frosting-cartes-pokemon-phenomene-et-solutions %})
+- [Frosting des cartes Pokémon : ce qu'on sait, ce qu'on ignore]({% post_url 2026-05-05-frosting-cartes-pokemon-phenomene-et-solutions %})
 - [Conserver ses cartes sur le long terme : humidité, lumière, température]({% post_url 2026-05-21-conserver-cartes-pokemon-long-terme-humidite-lumiere-tempera %})
 - [Pourquoi utiliser deux sleeves pour une carte rare]({% post_url 2026-05-21-pourquoi-utiliser-2-sleeves-pokemon-pour-cartes-rare-mega-ex %})
 - [Vérifier l'authenticité d'une carte Pokémon]({% post_url 2026-05-21-verifier-authenticite-carte-pokemon-sans-loupe-uv %})

@@ -35,7 +35,7 @@ Sur l'ère **Méga**, les **Illustrations rares**, les **Ultra rares** et les **
 
 Une dégradation due à une mauvaise conservation peut coûter un grade, et un grade d'écart pèse directement sur la cote d'une Illustration spéciale rare.
 
-Les trois ennemis silencieux sont l'humidité, la lumière (en particulier les UV) et les variations brutales de température. Aucun d'eux ne fait de bruit, mais ils travaillent en continu sur tes cartes posées au mauvais endroit. Le [frosting des cartes Pokémon]({% post_url 2026-05-05-frosting-cartes-pokemon-phenomene-et-solutions %}), ce voile blanc granuleux qui ternit la carte, est le symptôme le plus courant d'un stockage humide mal contrôlé.
+Les trois ennemis silencieux sont l'humidité, la lumière (en particulier les UV) et les variations brutales de température. Aucun d'eux ne fait de bruit, mais ils travaillent en continu sur tes cartes posées au mauvais endroit. Le [frosting des cartes Pokémon]({% post_url 2026-05-05-frosting-cartes-pokemon-phenomene-et-solutions %}), ce voile blanchâtre qui ternit la surface, est souvent mis sur le compte de l'humidité, sans que sa cause soit établie.
 
 ## L'humidité : ce qu'elle fait vraiment et comment l'éviter
 
