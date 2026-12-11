@@ -170,7 +170,7 @@ Une société de grading authentifie la carte et note son état, de 1 à 10 chez
 
 ### Protéger avant toute chose
 
-Quelle que soit la décision, l'état ne doit plus baisser. Une carte identifiée va dans [une sleeve](https://www.amazon.fr/s?k=ultra+pro+penny+sleeves+pokemon), puis dans [un top-loader](https://www.amazon.fr/s?k=toploader+35pt+ultra+pro) si elle a une cote. La méthode est décrite dans [la double sleeve, pas à pas]({% post_url 2026-05-21-pourquoi-utiliser-2-sleeves-pokemon-pour-cartes-rare-mega-ex %}).
+Quelle que soit la décision, l'état ne doit plus baisser. Une carte identifiée va dans une sleeve, puis dans [un top-loader]({% post_url 2026-05-21-accessoires-collection-pokemon-porte-cles-porte-cartes-figur %}) si elle a une cote. La méthode est décrite dans [la double sleeve, pas à pas]({% post_url 2026-05-21-pourquoi-utiliser-2-sleeves-pokemon-pour-cartes-rare-mega-ex %}).
 
 ## FAQ
 
