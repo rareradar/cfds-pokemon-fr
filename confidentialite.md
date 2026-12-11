@@ -66,8 +66,8 @@ permalink: /confidentialite/
 
       <h2>5. Liens d'affiliation</h2>
       <p>
-        Le site contient des liens vers des programmes d'affiliation (Amazon Partenaires, eBay
-        Partner Network). Ces liens transmettent un identifiant de partenaire pour le calcul des
+        Le site contient des liens partenaires eBay (eBay Partner Network). Il ne participe plus
+        au programme Amazon Partenaires. Ces liens transmettent un identifiant de partenaire pour le calcul des
         commissions, sans collecte de données personnelles supplémentaire de la part de
         RareRadar. Voir la page <a href="/disclosure/">Transparence</a> pour le détail.
       </p>

@@ -219,7 +219,7 @@ PSA reste la référence de liquidité sur le secondaire FR et international. BG
 - Comprendre les Futuristic Rare : guide raretés Pokémon 2026
 
 **Protéger ses cartes avant grading :**
-[**Top-loaders rigides + sleeves penny** sur Amazon](https://www.amazon.fr/s?k=toploader+35pt+penny+sleeve+pokemon&ascsubtag=rr-set30-decision)
+[Top-loader, semi-rigide, étui magnétique : quel porte-carte pour quoi](/2026/accessoires-collection-pokemon-porte-cles-porte-cartes-figur/)
 
 ---
 

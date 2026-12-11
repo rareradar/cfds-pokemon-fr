@@ -81,7 +81,7 @@ Deux précisions de la page :
 
 Le {% assign g2 = site.posts | where: "slug", "glossaire-pokemon-vocabulaire-collectionneur" | first %}{% if g2 %}[centrage]({{ g2.url | relative_url }}#centrage){% else %}centrage{% endif %} ne pèse donc pas sur l'état déclaré. Il pèse sur une note de grading, on y vient plus bas.
 
-Cardmarket demande d'examiner la surface en pleine lumière. En pratique : la carte sortie de sa sleeve, recto puis verso, inclinée sous une [lampe de bureau](https://www.amazon.fr/s?k=lampe+de+bureau+led), avec une [loupe](https://www.amazon.fr/s?k=loupe+de+poche+x10) pour les coins. Elle retourne ensuite sous [une sleeve neuve](https://www.amazon.fr/s?k=sleeves+pokemon+standard), puis dans un top-loader si elle doit voyager.
+Cardmarket demande d'examiner la surface en pleine lumière. En pratique : la carte sortie de sa sleeve, recto puis verso, inclinée sous une lampe de bureau, avec une loupe pour les coins. Elle retourne ensuite sous une sleeve neuve, puis dans un top-loader si elle doit voyager.
 
 La page tranche aussi une série de cas particuliers :
 
