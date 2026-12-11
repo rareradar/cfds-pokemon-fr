@@ -22,9 +22,9 @@ permalink: /disclosure/
 
       <h3>Amazon</h3>
       <p>
-        RareRadar ne participe plus au programme Amazon Partenaires. Les liens Amazon encore
-        présents dans les articles ne sont pas rémunérés&nbsp;: ils restent parce qu'ils sont
-        utiles au lecteur.
+        RareRadar ne participe plus au programme Amazon Partenaires. Les articles et
+        l'accueil n'ont plus de lien Amazon&nbsp;; ceux qui restent sur la page Poke-Latic
+        (matériel de tournage) ne sont pas rémunérés.
       </p>
 
       <h3>eBay Partner Network (EPN)</h3>

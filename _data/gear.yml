@@ -1,10 +1,10 @@
 # Bloc GEAR home — 3 picks affiliés (2026-06-08)
-# Source ASINs : page /poke-latic/. Liens SANS tag depuis le 24/11/2026 (compte Amazon Partenaires fermé).
+# Liens : recherche eBay FR (ebay_q) avec la campagne EPN 5339154295 depuis le 11/12/2026.
+# Amazon abandonné (compte Partenaires fermé le 24/11, ASIN jamais revérifiés) ; asin gardé pour mémoire.
 # Textes réduits le 03/12/2026 à ce que disent les fabricants (règle « rien de non confirmé ») :
 #   sleeves : ultrapro.com (Standard Deck Protector 100ct, format standard, cartes Pokémon et Magic)
 #   classeur : ultimateguard.com/en/flexxfolio/flexxfolio-360-18-pocket-xenoskin (chargement latéral, double sleeve, XenoSkin, sangle élastique)
 #   toploaders : ultrapro.com (3" x 4" Clear Regular, cartes standard jusqu'à 35 pt ; sleeve souple + toploader)
-#   ASIN non revérifiés (Amazon non lisible) : le produit lié peut différer du texte.
 
 picks:
   - slot: editorial
@@ -15,7 +15,8 @@ picks:
     verdict: "Format standard, adapté aux cartes Pokémon selon Ultra Pro. Vendues par paquets de 100."
     price_eur: 9.90
     image: /assets/images/gear/ultra-pro-sleeves.jpg
-    ascsubtag: gear-home-sleeves
+    ebay_q: ultra+pro+sleeves+standard+100
+    customid: gear-home-sleeves
 
   - slot: value
     badge: "Rangement"
@@ -25,7 +26,8 @@ picks:
     verdict: "Pochettes à chargement latéral, prévues pour des cartes en double sleeve. Couverture souple fermée par une sangle élastique."
     price_eur: 24.90
     image: /assets/images/gear/ultimate-guard-flexxfolio.jpg
-    ascsubtag: gear-home-classeur
+    ebay_q: ultimate+guard+flexxfolio+360
+    customid: gear-home-classeur
 
   - slot: investment
     badge: "Protection"
@@ -35,4 +37,5 @@ picks:
     verdict: "Étui rigide pour cartes au format standard, jusqu'à 35 pt d'épaisseur selon Ultra Pro. Se glisse par-dessus une sleeve souple."
     price_eur: 12.50
     image: /assets/images/gear/ultra-pro-toploaders.jpg
-    ascsubtag: gear-home-toploaders
+    ebay_q: ultra+pro+toploader+35pt
+    customid: gear-home-toploaders

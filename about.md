@@ -65,8 +65,8 @@ sert à les remonter — c'est explicitement souhaité.</p>
 <p>Le site participe au programme <strong>eBay Partner Network</strong>
 (campagne <code>5339154295</code>). Les boutons «&nbsp;Voir sur
 eBay&nbsp;» sont des liens partenaires&nbsp;: si vous achetez après un
-clic, RareRadar touche une commission, sans surcoût pour vous. Les liens
-Amazon encore présents ne rapportent rien au site.</p>
+clic, RareRadar touche une commission, sans surcoût pour vous. Les derniers
+liens Amazon, sur la page Poke-Latic, ne rapportent rien au site.</p>
 
 <p>Cette commission couvre l'hébergement et le temps passé à vérifier.
 Elle ne décide pas du contenu&nbsp;: quand un produit ou une boutique sert

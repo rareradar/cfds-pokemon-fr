@@ -1,5 +1,6 @@
 {%- comment -%}
-  Bloc GEAR home — 3 picks Amazon FR, sans tag (compte Partenaires fermé le 24/11/2026).
+  Bloc GEAR home — 3 picks, recherche eBay FR via eBay Partner Network (campagne 5339154295).
+  Amazon retiré le 11/12/2026 (compte Partenaires fermé le 24/11, ASIN jamais revérifiés).
   Data : _data/gear.yml
   Image : si fichier JPG existe dans assets/images/gear/ → photo réelle,
           sinon SVG placeholder cuivre cohérent design.
@@ -16,14 +17,14 @@
 
   <div class="gear">
     {% for pick in picks %}
-      {%- assign ascsub = pick.ascsubtag | default: "gear-home" -%}
-      {%- assign href = "https://www.amazon.fr/dp/" | append: pick.asin | append: "?ascsubtag=" | append: ascsub -%}
+      {%- assign custom = pick.customid | default: "gear-home" -%}
+      {%- assign href = "https://www.ebay.fr/sch/i.html?_nkw=" | append: pick.ebay_q | append: "&campid=5339154295&toolid=10001&customid=" | append: custom -%}
 
       <a class="gear-item{% unless pick.image_ready %} gear-item--nocover{% endunless %}"
          href="{{ href }}"
          target="_blank"
-         rel="noopener noreferrer nofollow"
-         aria-label="Voir {{ pick.title | escape }} sur Amazon France">
+         rel="noopener noreferrer nofollow sponsored"
+         aria-label="Chercher {{ pick.title | escape }} sur eBay (lien partenaire)">
         <span class="gear-item__badge">{{ pick.badge }}</span>
         {%- comment -%}
           Zone image affichée UNIQUEMENT si une vraie photo produit est prête
@@ -42,8 +43,7 @@
           <h3 class="gear-item__name">{{ pick.title }}</h3>
           <p class="gear-item__verdict">{{ pick.verdict }}</p>
           <div class="gear-item__row">
-            {%- comment -%} Prix non affiché : CGU Amazon interdisent un prix statique hors API temps réel. {%- endcomment -%}
-            <span class="gear-item__cta-price">Prix à jour sur Amazon&nbsp;FR <span class="gear-item__cta" aria-hidden="true">→</span></span>
+            <span class="gear-item__cta-price">Voir les offres sur eBay <span class="gear-item__cta" aria-hidden="true">→</span></span>
           </div>
         </div>
       </a>
@@ -51,6 +51,6 @@
   </div>
 
   <p class="gear-disclosure">
-    Liens non rémunérés&nbsp;: RareRadar ne touche rien sur ces achats.
+    Liens partenaires eBay&nbsp;: si vous achetez après un clic, RareRadar touche une commission, sans surcoût pour vous.
   </p>
 </section>
