@@ -142,7 +142,7 @@ Les prix en boutique varient, et un écart de quelques euros ne signale rien. Tr
 
 Aucun prix de revente ne figure ici : il change d'une semaine à l'autre, et l'éditeur écrit lui-même qu'il réimprime. Payer une prime aujourd'hui, c'est parier que le réassort tardera. Ce pari, personne ne peut le chiffrer.
 
-Pour qui achète malgré tout en revente, la règle est de lire les ventes conclues, pas les prix affichés. Une boîte achetée hors enseigne se contrôle à la réception, et les cartes aussi : [six contrôles sans matériel]({% post_url 2026-05-21-verifier-authenticite-carte-pokemon-sans-loupe-uv %}).
+Pour qui achète malgré tout en revente, la règle est de lire les ventes conclues, pas les prix affichés. Une boîte achetée hors enseigne se contrôle à la réception, et les cartes aussi : [les contrôles documentés par Pokémon et Cardmarket]({% post_url 2026-05-21-verifier-authenticite-carte-pokemon-sans-loupe-uv %}).
 
 ## Où vérifier la disponibilité
 

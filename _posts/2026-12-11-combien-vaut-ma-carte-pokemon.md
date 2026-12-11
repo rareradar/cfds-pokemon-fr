@@ -151,7 +151,7 @@ Sur Cardmarket, la langue et l'état sont des attributs de chaque offre. Filtrer
 | Langue | Une carte française, anglaise et japonaise ne s'échangent pas au même prix | Filtrer par langue. Les cartes japonaises viennent d'extensions distinctes, avec leur propre numérotation |
 | {% assign g6 = site.posts | where: "slug", "glossaire-pokemon-vocabulaire-collectionneur" | first %}{% if g6 %}[Première édition]({{ g6.url | relative_url }}#first-edition){% else %}Première édition{% endif %} | Sur les cartes de l'époque Wizards of the Coast, un tampon de première édition (« 1st Edition » en anglais) distingue le premier tirage | Vérifier la présence du tampon avant de comparer |
 | Carte gradée | Une carte sous {% assign g7 = site.posts | where: "slug", "glossaire-pokemon-vocabulaire-collectionneur" | first %}{% if g7 %}[slab]({{ g7.url | relative_url }}#slab){% else %}slab{% endif %} se vend à un autre prix que la même carte nue | Ne jamais estimer une carte non gradée avec le prix d'une carte notée |
-| Faux | Une contrefaçon ne vaut rien, quel que soit l'affichage | [Six contrôles sans matériel]({% post_url 2026-05-21-verifier-authenticite-carte-pokemon-sans-loupe-uv %}) |
+| Faux | Une contrefaçon ne vaut rien, quel que soit l'affichage | [Vraie ou fausse : les contrôles documentés]({% post_url 2026-05-21-verifier-authenticite-carte-pokemon-sans-loupe-uv %}) |
 
 {% assign ext = site.posts | where: "slug", "extensions-mega-evolution-ordre-equivalent-japonais" | first %}{% if ext %}Pour retrouver à quelle extension japonaise correspond une extension française, voir [la liste des extensions Méga-Évolution]({{ ext.url | relative_url }}).{% endif %}
 
