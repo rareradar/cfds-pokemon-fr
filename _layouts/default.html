@@ -231,13 +231,6 @@
       "name": "RareRadar Lab",
       "url": {{ site.url | append: site.baseurl | jsonify }}
     }
-    {%- if page.content contains 'amazon' -%}
-    ,"offers": {
-      "@type": "Offer",
-      "priceCurrency": "EUR",
-      "availability": "https://schema.org/InStock"
-    }
-    {%- endif -%}
   }
   </script>
     {%- endif -%}
