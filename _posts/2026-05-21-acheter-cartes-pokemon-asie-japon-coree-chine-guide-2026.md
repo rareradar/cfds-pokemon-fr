@@ -1,300 +1,104 @@
 ---
 layout: post
-title: "Acheter ses cartes Pokémon en Asie : Japon vs Corée vs Chine (guide 2026)"
+title: "Acheter ses cartes Pokémon en Asie : Japon, Corée, Chine et douane"
 slug: acheter-cartes-pokemon-asie-japon-coree-chine-guide-2026
 date: 2026-11-24 07:30:00 +0100
+last_modified_at: "2026-12-11"
 n: 14
 author: RareRadar
-description: "Acheter des cartes Pokémon au Japon, Corée ou Chine en 2026 : sets, prix, douane FR, TVA, contrefaçon. Le guide compliance pour économiser sans se faire piéger."
-dek: "Tout ce qu'il faut savoir pour acheter en Asie sans se faire rattraper par la TVA, la douane, ou un proxy custom."
-tags: [pokemon, import, asie, douane, mega]
+description: "Cartes Pokémon du Japon, de Corée ou de Chine : ce que publient les sites officiels, puis TVA, forfait de 3 € et frais de 2 € à l'arrivée en France."
+dek: "Trois éditions officielles, un même passage en douane. Ce que disent les sites Pokémon de chaque pays et la douane française."
+read_time: 4
+tags:
+  - pokemon
+  - import
+  - asie
+  - douane
 rarity: fa
 cover_image: /assets/images/posts/acheter-cartes-pokemon-asie-japon-coree-chine-guide-2026-v2.png
 cover_image_portrait: /assets/images/posts/portrait/acheter-cartes-pokemon-asie-japon-coree-chine-guide-2026.png
 theme_image: /assets/images/posts/acheter-cartes-pokemon-asie-japon-coree-chine-guide-2026-v2.png
-last_modified_at: 2026-07-21
 byline_kind: data
 _cfds:
   generated_by: rareradar-editorial
   generated_at: "2026-05-21T13:00:00+02:00"
-  conseil_20260521: "fresh_generation"
-  review_status: "ready_for_promote"
-  images_generated_at: "2026-05-21"
+  review_status: "published"
+  last_pass: "2026-12-11-fable-reecriture"
+  sources:
+    - "https://www.pokemon-card.com/ex/m7/"
+    - "https://www.pokemon-card.com/products/"
+    - "https://www.pokemoncenter-online.com/9900000008482.html"
+    - "https://pokemoncard.co.kr/card/1004"
+    - "https://www.pokemon.cn/tcg/product/15688.html"
+    - "https://www.pokemon.cn/tcg/product/15541.html"
+    - "https://www.pokemon.cn/tcg/product/15486.html"
+    - "https://www.douane.gouv.fr/petits-colis-ce-qui-change-pour-vos-achats-en-ligne"
+    - "https://www.douane.gouv.fr/actualites/black-friday-achetez-malin-evitez-les-arnaques-et-les-contrefacons"
+    - "https://www.douane.gouv.fr/demarche/vous-achetez-sur-internet"
+    - "https://www.douane.gouv.fr/fiche/nos-conseils-avant-dacheter-sur-internet"
+    - "https://www.douane.gouv.fr/demarche/vous-effectuez-des-envois-non-commerciaux-de-particulier-particulier"
+    - "https://www.douane.gouv.fr/fiche/mon-colis-est-bloque"
+    - "https://www.douane.gouv.fr/fiche/infractions-douanieres-en-matiere-de-contrefacon"
+    - "https://taxation-customs.ec.europa.eu/customs/customs-procedure-imports-and-exports/importation/buying-goods-online-coming-non-european-union-country_fr"
+    - "https://support.pokemon.com/hc/fr/articles/360002068953"
+---
+Le Japon, la Corée du Sud et la Chine ont chacun leur édition officielle du JCC Pokémon, avec son site et son calendrier. Une commande passée là-bas arrive en France comme n'importe quel colis venu de l'extérieur de l'Union européenne, et les règles ont changé deux fois en 2026. Cet article s'en tient à ce qu'écrivent les sites officiels et la douane française.
+
+## Trois éditions, trois sites officiels
+
+<figure class="illustration"><img src="{{ '/assets/images/posts/asie-hadou-seeker-boosters-japon-coree.webp' | relative_url }}" alt="Booster Hadou Seeker en version japonaise à gauche et en version coréenne à droite, même illustration" loading="lazy" decoding="async" style="max-width:560px;"><figcaption class="illustration__caption"><strong>Hadou Seeker, deux éditions</strong> · booster japonais à gauche, coréen à droite · © Pokémon / Nintendo / Creatures / GAME FREAK</figcaption></figure>
+
+| Pays | Site officiel | Exemple relevé | Ce que dit la fiche |
+|---|---|---|---|
+| Japon | [pokemon-card.com](https://www.pokemon-card.com/ex/m7/) | Hadou Seeker, sorti le 27 novembre 2026 | 5 cartes par booster |
+| Corée du Sud | [pokemoncard.co.kr](https://pokemoncard.co.kr/card/1004) | Hadou Seeker en coréen, annoncé pour le 23 décembre 2026 | 5 cartes par booster, 30 boosters par boîte |
+| Chine | [pokemon.cn](https://www.pokemon.cn/tcg/product/15541.html) | série 151 en chinois simplifié, parue en 2025 | 5 cartes par booster |
+
+**Au Japon**, la boutique officielle Pokémon Center Online vend la [boîte de Hadou Seeker](https://www.pokemoncenter-online.com/9900000008482.html) par tirage au sort. Sa fiche indique 30 boosters par boîte. Les cartes de l'extension sont dans [notre article sur Hadou Seeker](/2026/hadou-seeker-cartes/), et la correspondance avec les sorties françaises dans [l'ordre des extensions Méga-Évolution](/2026/extensions-mega-evolution-ordre-equivalent-japonais/).
+
+**En Corée**, la fiche de Pokémon Korea précise que certaines boutiques vendent l'extension à la boîte entière, et annonce une vente anticipée en boutiques de cartes le 18 décembre, à confirmer auprès de chaque point de vente.
+
+**En Chine**, le site officiel présente la série « 收集啦151 » de la gamme Écarlate et Violet. Elle est sortie en plusieurs boosters : le premier le 17 janvier 2025, le deuxième le 18 avril 2025, deux autres annoncés pour le 18 juillet et le 17 octobre 2025. L'emballage porte le code « 151 C », en haut à gauche. C'est donc un produit de Chine continentale, en chinois simplifié, et non une édition coréenne.
+
+<figure class="illustration"><img src="{{ '/assets/images/posts/asie-booster-151c-chine-officiel.webp' | relative_url }}" alt="Booster officiel chinois de la série 151, avec le code 151 C imprimé en haut à gauche et Psykokwak en illustration" loading="lazy" decoding="async" style="max-width:280px;"><figcaption class="illustration__caption"><strong>Le code « 151 C »</strong> · booster officiel de Chine continentale, deuxième de la série · © Pokémon / Nintendo / Creatures / GAME FREAK</figcaption></figure>
+
+## Ce qui s'ajoute au prix affiché
+
+La douane française a mis à jour sa page [Petits colis : ce qui change pour vos achats en ligne](https://www.douane.gouv.fr/petits-colis-ce-qui-change-pour-vos-achats-en-ligne). Pour un achat en ligne expédié depuis un pays hors UE :
+
+| Poste | Envoi de 150 € ou moins | Envoi de plus de 150 € |
+|---|---|---|
+| TVA | due dès le premier euro, taux normal de 20 % | idem |
+| Droit de douane | forfait de 3 € par catégorie d'article, depuis le 1er juillet 2026 | droits de douane de droit commun, selon la marchandise |
+| Frais de traitement | 2 € par catégorie d'article, depuis le 1er novembre 2026 | 2 € par catégorie d'article |
+| Frais de dossier du transporteur | fixés librement par le transporteur | idem |
+
+L'ancienne franchise de droits de douane sous 150 € a donc disparu : depuis le 1er juillet 2026, ces colis « ne sont plus exonérés de droits de douane », écrit la douane dans son [point du 17 novembre](https://www.douane.gouv.fr/actualites/black-friday-achetez-malin-evitez-les-arnaques-et-les-contrefacons). La taxe française de 2 € sur les petits colis, créée en mars 2026, a été abrogée le même jour.
+
+**Une catégorie d'article** correspond à une classification tarifaire. L'exemple de la douane : deux tee-shirts identiques comptent pour une catégorie, un tee-shirt et un jouet pour deux.
+
+**Qui paie.** Les plateformes, les vendeurs ou les transporteurs sont redevables du forfait et des frais de traitement. Ces sommes peuvent être incluses dans le prix à l'achat ou demandées ensuite. La douane conseille de vérifier avant de commander si les droits et taxes sont compris.
+
+**La TVA.** Si le vendeur ou la plateforme est inscrit au guichet IOSS, tu la paies à la commande. Sinon, le transporteur te la réclame à la livraison, avec ses frais de dossier. Ces frais ne sont pas reversés à la douane et peuvent arriver par facture après la livraison. Si tu refuses de payer, le colis peut ne pas t'être remis.
+
+**Le lieu d'expédition compte, pas l'adresse du site.** D'après la douane, ces frais s'appliquent dès que la marchandise est encore hors de l'UE au moment où tu l'achètes. Elle conseille de vérifier le pays d'expédition. La règle vaut aussi pour un vendeur japonais ou coréen sur eBay, que tu cherches des [boosters japonais](https://www.ebay.fr/sch/i.html?_nkw=booster+pokemon+japonais+unopened&campid=5339154295&toolid=10001&customid=asie) ou des [boosters coréens](https://www.ebay.fr/sch/i.html?_nkw=booster+pokemon+coreen+lot&campid=5339154295&toolid=10001&customid=asie) (liens partenaires).
+
+## Trois pièges signalés par les administrations
+
+- **La valeur sous-déclarée.** Certains sites proposent d'inscrire sur la déclaration une valeur inférieure au prix payé. La [Commission européenne](https://taxation-customs.ec.europa.eu/customs/customs-procedure-imports-and-exports/importation/buying-goods-online-coming-non-european-union-country_fr) prévient que cela peut entraîner la saisie des biens.
+- **Le faux cadeau.** La franchise de 45 € concerne les [envois entre particuliers](https://www.douane.gouv.fr/demarche/vous-effectuez-des-envois-non-commerciaux-de-particulier-particulier), occasionnels et sans paiement d'aucune sorte. Elle ne s'applique pas à un achat en ligne, même destiné à être offert.
+- **Le faux SMS de la douane.** « La douane ne vous contactera jamais par SMS ou courriel pour demander le règlement de droits et taxes relatives à un colis », écrit sa fiche [Mon colis est bloqué](https://www.douane.gouv.fr/fiche/mon-colis-est-bloque). Pour un colis en attente, l'interlocuteur est le transporteur.
+
+## Contrefaçons : ce que tu risques
+
+La douane range les contrefaçons parmi les marchandises interdites à la vente en ligne. Sa fiche sur les [infractions en matière de contrefaçon](https://www.douane.gouv.fr/fiche/infractions-douanieres-en-matiere-de-contrefacon) parle d'un délit douanier : confiscation de la marchandise, amende comprise entre une et deux fois sa valeur, jusqu'à trois ans d'emprisonnement.
+
+Côté prix, [Pokémon Support](https://support.pokemon.com/hc/fr/articles/360002068953) écrit : « si le prix d'un booster semble trop bas pour être vrai, c'est certainement un produit contrefait. » Les contrôles à faire sur une carte reçue et les recours par plateforme sont dans [vraie ou fausse carte Pokémon](/2026/verifier-authenticite-carte-pokemon-sans-loupe-uv/).
+
+Le vocabulaire (display, booster) est dans [le glossaire](/2026/glossaire-pokemon-vocabulaire-collectionneur/).
+
 ---
 
-Trop de collectionneurs FR commandent une display japonaise à petit prix sur un site asiatique et se retrouvent avec une facture de douane inattendue, ou pire, un colis bloqué pour contrefaçon. La TVA, les frais de douane et l'invasion de "proxy" sur AliExpress changent l'équation. Voici ce qu'il faut savoir pour acheter en JP, KR ou CN sans se faire piéger.
-
-## Pourquoi acheter en Asie en 2026
-
-Deux raisons concrètes. **Les sets tels qu'ils sont sortis en Asie** d'abord : **SV1a Triplet Beat**, set japonais sorti le 10 mars 2023 et aussi édité en coréen, contient les illustrations rares des starters de Paldea (Poussacha, Chochodile, Coiffeton). Ce set n'existe pas tel quel en français : ses cartes ont été intégrées à *Évolutions à Paldea* (juin 2023), où ces trois illustrations rares existent donc aussi en français. L'import vaut pour la langue et le format du set d'origine, pas pour des cartes introuvables ailleurs. **Le prix** ensuite, à condition de faire le calcul complet avec la TVA et la douane, détaillé plus bas.
-
-<figure class="illustration">
-  <svg viewBox="0 0 600 352" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma de trois boosters scellés génériques, japonais, coréen et chinois. Japon : un booster d'extension principale contient 5 cartes, une display 30 boosters. Corée : display de 30 boosters, set SV1a Triplet Beat édité en coréen. Chine : booster officiel sous scellé d'origine, par exemple le Set 151C.">
-    <defs>
-      <linearGradient id="asie-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161a26"/><stop offset="1" stop-color="#0d1018"/></linearGradient>
-      <linearGradient id="asie-jp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8875a"/><stop offset=".55" stop-color="#b35e36"/><stop offset="1" stop-color="#5e2219"/></linearGradient>
-      <linearGradient id="asie-kr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#93a3bb"/><stop offset=".55" stop-color="#55637a"/><stop offset="1" stop-color="#23293a"/></linearGradient>
-      <linearGradient id="asie-cn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2c27a"/><stop offset=".55" stop-color="#9c8454"/><stop offset="1" stop-color="#4a3a1c"/></linearGradient>
-      <linearGradient id="asie-holo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6ec7" stop-opacity="0"/><stop offset=".35" stop-color="#ff6ec7" stop-opacity=".35"/><stop offset=".5" stop-color="#fde68a" stop-opacity=".45"/><stop offset=".65" stop-color="#6ee7f9" stop-opacity=".35"/><stop offset="1" stop-color="#b69dff" stop-opacity="0"/></linearGradient>
-      <linearGradient id="asie-seal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
-      <radialGradient id="asie-win" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".35" stop-color="#fde68a" stop-opacity=".25"/><stop offset="1" stop-color="#0d1018" stop-opacity=".6"/></radialGradient>
-      <filter id="asie-sh" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
-      <pattern id="asie-ridge" width="4" height="16" patternUnits="userSpaceOnUse"><rect width="2" height="16" fill="#fff" fill-opacity=".14"/></pattern>
-    </defs>
-    <rect width="600" height="352" fill="url(#asie-bg)"/>
-    <text x="300" y="34" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="11" letter-spacing="3.5" fill="#9b9789">TROIS ORIGINES · UN MÊME RÉFLEXE : LE SCELLÉ</text>
-  
-    <!-- JP -->
-    <g transform="translate(60,58)">
-      <ellipse cx="60" cy="224" rx="60" ry="7" fill="#000" opacity=".6" filter="url(#asie-sh)"/>
-      <rect x="0" y="12" width="120" height="196" rx="3" fill="url(#asie-jp)"/>
-      <rect x="0" y="12" width="14" height="196" fill="#000" opacity=".2"/>
-      <rect x="108" y="12" width="12" height="196" fill="#fff" opacity=".07"/>
-      <path d="M0 150 L120 40 L120 92 L0 202 Z" fill="url(#asie-holo)"/>
-      <rect x="22" y="44" width="76" height="76" rx="38" fill="url(#asie-win)" stroke="#fff" stroke-opacity=".35"/>
-      <circle cx="60" cy="82" r="22" fill="none" stroke="#fff" stroke-opacity=".3" stroke-dasharray="2 4"/>
-      <rect x="16" y="138" width="88" height="44" rx="4" fill="#0d1018" fill-opacity=".62" stroke="#fff" stroke-opacity=".18"/>
-      <text x="60" y="166" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-weight="700" font-size="22" fill="#f2eee2">JP</text>
-      <rect x="-2" y="0" width="124" height="16" rx="2" fill="url(#asie-jp)"/><rect x="-2" y="0" width="124" height="16" rx="2" fill="url(#asie-seal)"/><rect x="0" y="0" width="120" height="16" fill="url(#asie-ridge)"/>
-      <rect x="-2" y="204" width="124" height="16" rx="2" fill="url(#asie-jp)"/><rect x="-2" y="204" width="124" height="16" rx="2" fill="url(#asie-seal)"/><rect x="0" y="204" width="120" height="16" fill="url(#asie-ridge)"/>
-    </g>
-    <!-- KR -->
-    <g transform="translate(240,58)">
-      <ellipse cx="60" cy="224" rx="60" ry="7" fill="#000" opacity=".6" filter="url(#asie-sh)"/>
-      <rect x="0" y="12" width="120" height="196" rx="3" fill="url(#asie-kr)"/>
-      <rect x="0" y="12" width="14" height="196" fill="#000" opacity=".2"/>
-      <rect x="108" y="12" width="12" height="196" fill="#fff" opacity=".07"/>
-      <path d="M0 150 L120 40 L120 92 L0 202 Z" fill="url(#asie-holo)"/>
-      <rect x="22" y="44" width="76" height="76" rx="38" fill="url(#asie-win)" stroke="#fff" stroke-opacity=".35"/>
-      <circle cx="60" cy="82" r="22" fill="none" stroke="#fff" stroke-opacity=".3" stroke-dasharray="2 4"/>
-      <rect x="16" y="138" width="88" height="44" rx="4" fill="#0d1018" fill-opacity=".62" stroke="#fff" stroke-opacity=".18"/>
-      <text x="60" y="166" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-weight="700" font-size="22" fill="#f2eee2">KR</text>
-      <rect x="-2" y="0" width="124" height="16" rx="2" fill="url(#asie-kr)"/><rect x="-2" y="0" width="124" height="16" rx="2" fill="url(#asie-seal)"/><rect x="0" y="0" width="120" height="16" fill="url(#asie-ridge)"/>
-      <rect x="-2" y="204" width="124" height="16" rx="2" fill="url(#asie-kr)"/><rect x="-2" y="204" width="124" height="16" rx="2" fill="url(#asie-seal)"/><rect x="0" y="204" width="120" height="16" fill="url(#asie-ridge)"/>
-    </g>
-    <!-- CN -->
-    <g transform="translate(420,58)">
-      <ellipse cx="60" cy="224" rx="60" ry="7" fill="#000" opacity=".6" filter="url(#asie-sh)"/>
-      <rect x="0" y="12" width="120" height="196" rx="3" fill="url(#asie-cn)"/>
-      <rect x="0" y="12" width="14" height="196" fill="#000" opacity=".2"/>
-      <rect x="108" y="12" width="12" height="196" fill="#fff" opacity=".07"/>
-      <path d="M0 150 L120 40 L120 92 L0 202 Z" fill="url(#asie-holo)"/>
-      <rect x="22" y="44" width="76" height="76" rx="38" fill="url(#asie-win)" stroke="#fff" stroke-opacity=".35"/>
-      <circle cx="60" cy="82" r="22" fill="none" stroke="#fff" stroke-opacity=".3" stroke-dasharray="2 4"/>
-      <rect x="16" y="138" width="88" height="44" rx="4" fill="#0d1018" fill-opacity=".62" stroke="#fff" stroke-opacity=".18"/>
-      <text x="60" y="166" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-weight="700" font-size="22" fill="#f2eee2">CN</text>
-      <rect x="-2" y="0" width="124" height="16" rx="2" fill="url(#asie-cn)"/><rect x="-2" y="0" width="124" height="16" rx="2" fill="url(#asie-seal)"/><rect x="0" y="0" width="120" height="16" fill="url(#asie-ridge)"/>
-      <rect x="-2" y="204" width="124" height="16" rx="2" fill="url(#asie-cn)"/><rect x="-2" y="204" width="124" height="16" rx="2" fill="url(#asie-seal)"/><rect x="0" y="204" width="120" height="16" fill="url(#asie-ridge)"/>
-    </g>
-  
-    <!-- légendes -->
-    <g font-family="'Space Grotesk','Helvetica Neue',sans-serif" text-anchor="middle">
-      <text x="120" y="306" font-size="15" font-weight="700" fill="#f2eee2">Japon</text>
-      <text x="120" y="325" font-size="12.5" fill="#d5d1c4">booster : 5 cartes</text>
-      <text x="120" y="342" font-size="12" fill="#9b9789">display : 30 boosters</text>
-      <text x="300" y="306" font-size="15" font-weight="700" fill="#f2eee2">Corée</text>
-      <text x="300" y="325" font-size="12.5" fill="#d5d1c4">display : 30 boosters</text>
-      <text x="300" y="342" font-size="12" fill="#9b9789">SV1a Triplet Beat</text>
-      <text x="480" y="306" font-size="15" font-weight="700" fill="#f2eee2">Chine</text>
-      <text x="480" y="325" font-size="12.5" fill="#d5d1c4">officiel, scellé d'origine</text>
-      <text x="480" y="342" font-size="12" fill="#9b9789">ex. Set 151C</text>
-    </g>
-    <line x1="210" y1="294" x2="210" y2="346" stroke="#2c3144"/>
-    <line x1="390" y1="294" x2="390" y2="346" stroke="#2c3144"/>
-  </svg>
-  <figcaption class="illustration__caption">Schéma : trois origines, un même contrôle, le scellé d'origine de l'emballage.</figcaption>
-</figure>
-## Japon : le sourcing de référence
-
-Le Japon reste l'épicentre du TCG Pokémon : les sets sortent en japonais avant leurs équivalents occidentaux. Une display japonaise d'extension principale contient 30 boosters de 5 cartes.
-
-Côté logistique, deux services dominent : **Buyee** (intermédiaire qui achète pour vous sur Yahoo Auctions, Mercari, Rakuten) et **Tenso** (réexpéditeur). Leurs frais de service et le port s'ajoutent au prix de la display : vérifiez-les sur le site avant de commander.
-
-Bon point pratique pour les FR : le numéro et le sigle de rareté sont imprimés en alphabet latin sur la carte (C, U, R, RR, AR, SR, SAR, UR), même si le texte d'attaque est en japonais. Côté authentification, ce sont les emballages (boosters, displays) qui portent codes-barres et scellés d'origine, pas la carte elle-même, dont le dos est un motif standard. Méfiez-vous d'un vendeur qui ne montre pas l'emballage scellé intact.
-
-Pour transporter vos imports en sécurité dès réception, prévoyez des sleeves importateurs et des toploaders rigides : [pochettes de protection pour cartes JP/KR sur Amazon](https://www.amazon.fr/s?k=penny+sleeves+pokemon+import).
-
-## Corée : montée en gamme et exclu hardcore
-
-La Corée du Sud est une niche à part. Exemple de set édité en coréen : **SV1a Triplet Beat** (starters de Paldea en illustration rare), repris du set japonais du même nom. Les displays coréennes contiennent **30 boosters** (pas 36 comme les US/EU).
-
-Le marché KR est plus tendu côté offre, avec moins de revendeurs. Là encore, codes-barres et scellés figurent sur les emballages (boosters, displays), pas au dos des cartes : c'est l'intégrité du scellé d'origine qu'il faut inspecter, pas un marquage sur la carte.
-
-Avant de commander en Asie, regardez aussi les boutiques spécialisées dans les éditions coréennes, comme [Poké Korean](https://poke-korean.fr/?utm_source=rareradar&utm_medium=article&utm_campaign=affil). Pour des reveals propres après ouverture, [vérifier l'authenticité d'une carte importée](/2026/verifier-authenticite-carte-pokemon-sans-loupe-uv) reste l'étape obligatoire avant tout grading.
-
-## Chine : prix bas mais vigilance
-
-La Chine, c'est le cas le plus délicat. Il y a deux marchés totalement distincts. D'un côté, les **boosters officiels CN** : le **Set 151C** (déclinaison chinoise du SV2a Set 151 sorti en JP en 2023) est un produit officiel, sous licence The Pokémon Company. Méfiance si le prix est anormalement bas.
-
-De l'autre côté, le terrain miné : **AliExpress et Temu sont saturés de cartes "proxy" / "custom" / "fan art"**, c'est-à-dire des reprints non officiels. Visuellement c'est bluffant, à prix dérisoire, mais c'est juridiquement de la contrefaçon. La règle simple : un vendeur chinois qui ne montre pas de boîte scellée d'origine, c'est rouge.
-
-Pour stocker proprement displays CN et JP côte à côte sans déformer le carton, une [boîte de stockage rigide pour displays Pokémon sur Amazon](https://www.amazon.fr/s?k=boite+stockage+display+pokemon) évite d'écraser les cartons.
-
-## Calcul du vrai prix : TVA + douane + envoi
-
-L'arithmétique est simple si on l'applique. La TVA de 20 % est due sur tout achat expédié depuis l'extérieur de l'UE. Le seuil à retenir, c'est **150 € par colis** : en dessous, l'UE applique depuis le 1er juillet 2026 un droit forfaitaire de **3 € par catégorie d'article** (règlement (UE) 2026/382) ; au-dessus, ce sont les droits de douane classiques, au taux du code TARIC du produit. Depuis le 1er novembre 2026, des **frais de traitement de 2 € par catégorie d'article** s'ajoutent sur les ventes à distance venues hors de l'UE, sans seuil de valeur : ils se cumulent avec le forfait de 3 € sous 150 € et s'appliquent aussi au-dessus ([douane.gouv.fr](https://www.douane.gouv.fr/petits-colis-ce-qui-change-pour-vos-achats-en-ligne)). Le transporteur peut ajouter ses propres frais de dédouanement.
-
-Le calcul complet se fait donc ainsi : prix hors taxes + TVA 20 % + droit forfaitaire ou droits de douane + frais de traitement de 2 € par catégorie d'article + frais du transporteur. C'est ce total qu'il faut comparer au prix d'une display achetée en France.
-
-La TVA peut être prélevée à la commande si le vendeur asiatique est enregistré **IOSS** (régime guichet unique UE pour colis <150€). Sinon, elle est perçue à la livraison + frais. Toujours demander au vendeur "IOSS registered ?" avant de payer.
-
-<figure class="illustration">
-  <svg viewBox="0 0 600 345" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ce qui s'ajoute au prix d'un colis venu d'Asie. Colis de 150 euros ou moins : prix hors taxes, TVA de 20 % (payée à la commande si le vendeur est enregistré IOSS), droit forfaitaire de 3 euros par catégorie d'article depuis le 1er juillet 2026, frais de traitement de 2 euros par catégorie d'article depuis le 1er novembre 2026, frais de dédouanement du transporteur. Colis de plus de 150 euros : prix hors taxes, TVA de 20 %, droits de douane selon le code TARIC, frais de traitement de 2 euros par catégorie d'article, frais de dédouanement du transporteur.">
-    <defs>
-      <linearGradient id="asie2-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161a26"/><stop offset="1" stop-color="#0d1018"/></linearGradient>
-      <linearGradient id="asie2-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b98a55"/><stop offset="1" stop-color="#8a6236"/></linearGradient>
-      <linearGradient id="asie2-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a552d"/><stop offset="1" stop-color="#5c3f20"/></linearGradient>
-      <linearGradient id="asie2-flap" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#9c7444"/><stop offset="1" stop-color="#c79a63"/></linearGradient>
-      <linearGradient id="asie2-disp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8875a"/><stop offset="1" stop-color="#7a2d24"/></linearGradient>
-      <linearGradient id="asie2-film" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-      <linearGradient id="asie2-bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b35e36"/><stop offset="1" stop-color="#d97246"/></linearGradient>
-      <filter id="asie2-sh" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7"/></filter>
-      <pattern id="asie2-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3" height="6" fill="#d97246" fill-opacity=".55"/></pattern>
-    </defs>
-    <rect width="600" height="345" fill="url(#asie2-bg)"/>
-    <text x="300" y="34" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="11" letter-spacing="3.5" fill="#9b9789">COLIS HORS UE · CE QUI S'AJOUTE AU PRIX</text>
-  
-    <!-- colis -->
-    <g transform="translate(18,40)">
-      <ellipse cx="135" cy="268" rx="120" ry="12" fill="#000" opacity=".6" filter="url(#asie2-sh)"/>
-      <!-- rabat arrière -->
-      <path d="M70 120 L230 120 L240 62 L84 62 Z" fill="url(#asie2-flap)"/>
-      <path d="M70 120 L230 120" stroke="#5c3f20" stroke-width="1.5"/>
-      <!-- intérieur -->
-      <path d="M30 150 L70 120 L230 120 L190 150 Z" fill="#3a2814"/>
-      <!-- display -->
-      <path d="M60 104 L86 88 L196 88 L170 104 Z" fill="#e8875a"/>
-      <path d="M170 104 L196 88 L196 140 L170 156 Z" fill="#5e2219"/>
-      <rect x="60" y="104" width="110" height="52" fill="url(#asie2-disp)"/>
-      <rect x="60" y="104" width="110" height="52" fill="url(#asie2-film)"/>
-      <path d="M60 104 L86 88 L196 88 L170 104 Z" fill="url(#asie2-film)"/>
-      <rect x="72" y="114" width="44" height="10" rx="2" fill="#0d1018" fill-opacity=".5"/>
-      <text x="94" y="122" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" font-weight="700" fill="#f2eee2">JP · 30</text>
-      <!-- rabat gauche -->
-      <path d="M30 150 L70 120 L38 100 L-2 128 Z" fill="url(#asie2-flap)"/>
-      <!-- face avant -->
-      <path d="M30 150 L190 150 L190 250 L30 250 Z" fill="url(#asie2-front)"/>
-      <!-- face droite -->
-      <path d="M190 150 L230 120 L230 220 L190 250 Z" fill="url(#asie2-side)"/>
-      <!-- rabat avant replié -->
-      <path d="M30 150 L190 150 L198 170 L38 170 Z" fill="#c79a63"/>
-      <path d="M30 150 L190 150" stroke="#e1b47e" stroke-width="1"/>
-      <!-- ruban adhésif -->
-      <rect x="96" y="170" width="28" height="80" fill="#e1c9a0" fill-opacity=".35"/>
-      <!-- étiquette -->
-      <g transform="translate(44,184)">
-        <rect width="62" height="54" rx="2" fill="#f2eee2"/>
-        <rect x="6" y="6" width="34" height="4" fill="#6c6a64"/><rect x="6" y="13" width="44" height="3" fill="#9b9789"/><rect x="6" y="19" width="28" height="3" fill="#9b9789"/>
-        <g fill="#0d1018"><rect x="6" y="30" width="2" height="16"/><rect x="10" y="30" width="1" height="16"/><rect x="13" y="30" width="3" height="16"/><rect x="18" y="30" width="1" height="16"/><rect x="21" y="30" width="2" height="16"/><rect x="25" y="30" width="1" height="16"/><rect x="28" y="30" width="3" height="16"/><rect x="33" y="30" width="1" height="16"/><rect x="36" y="30" width="2" height="16"/><rect x="40" y="30" width="1" height="16"/><rect x="43" y="30" width="3" height="16"/><rect x="48" y="30" width="1" height="16"/><rect x="51" y="30" width="2" height="16"/></g>
-      </g>
-      <!-- bandeau douane -->
-      <g transform="translate(132,196) rotate(-6)">
-        <rect width="52" height="22" rx="3" fill="#7a2d24" stroke="#d97246" stroke-width="1"/>
-        <text x="26" y="15" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9" font-weight="700" fill="#f2eee2">DOUANE</text>
-      </g>
-    </g>
-  
-    <!-- ce qui s'ajoute au prix, selon la valeur du colis -->
-    <g font-family="'Space Grotesk','Helvetica Neue',sans-serif">
-      <g transform="translate(296,0)">
-        <rect x="0" y="56" width="132" height="22" rx="11" fill="#1c2030" stroke="#9c8454" stroke-width="1"/>
-        <text x="66" y="71" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="11" font-weight="700" fill="#f2eee2">COLIS ≤ 150 €</text>
-        <rect x="0" y="88" width="132" height="34" rx="4" fill="#3a4256"/>
-        <rect x="0" y="88" width="132" height="10" rx="4" fill="#fff" fill-opacity=".06"/>
-        <text x="10" y="103" font-size="12" font-weight="700" fill="#f2eee2">Prix HT</text>
-        <text x="10" y="116" font-family="'JetBrains Mono',monospace" font-size="9" fill="#c8c0ad">payé au vendeur</text>
-        <text x="66" y="129" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="10" fill="#9b9789">+</text>
-        <rect x="0" y="132" width="132" height="34" rx="4" fill="url(#asie2-bar)"/>
-        <rect x="0" y="132" width="132" height="10" rx="4" fill="#fff" fill-opacity=".06"/>
-        <text x="10" y="147" font-size="12" font-weight="700" fill="#0d1018">TVA 20 %</text>
-        <text x="10" y="160" font-family="'JetBrains Mono',monospace" font-size="9" fill="#2a1408">à la commande (IOSS)</text>
-        <text x="66" y="173" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="10" fill="#9b9789">+</text>
-        <rect x="0" y="176" width="132" height="34" rx="4" fill="url(#asie2-bar)"/>
-        <rect x="0" y="176" width="132" height="10" rx="4" fill="#fff" fill-opacity=".06"/>
-        <text x="10" y="191" font-size="12" font-weight="700" fill="#0d1018">Forfait 3 €</text>
-        <text x="10" y="204" font-family="'JetBrains Mono',monospace" font-size="9" fill="#2a1408">par type d'article</text>
-        <text x="66" y="217" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="10" fill="#9b9789">+</text>
-        <rect x="0" y="220" width="132" height="34" rx="4" fill="url(#asie2-bar)"/>
-        <rect x="0" y="220" width="132" height="10" rx="4" fill="#fff" fill-opacity=".06"/>
-        <text x="10" y="235" font-size="12" font-weight="700" fill="#0d1018">Traitement 2 €</text>
-        <text x="10" y="248" font-family="'JetBrains Mono',monospace" font-size="9" fill="#2a1408">par type d'article</text>
-        <text x="66" y="261" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="10" fill="#9b9789">+</text>
-        <rect x="0" y="264" width="132" height="34" rx="4" fill="#2c3144"/>
-        <rect x="0" y="264" width="132" height="34" rx="4" fill="url(#asie2-hatch)" opacity=".5"/>
-        <rect x="0" y="264" width="132" height="10" rx="4" fill="#fff" fill-opacity=".06"/>
-        <text x="10" y="279" font-size="12" font-weight="700" fill="#f2eee2">Frais transporteur</text>
-        <text x="10" y="292" font-family="'JetBrains Mono',monospace" font-size="9" fill="#c8c0ad">dédouanement</text>
-      </g>
-      <g transform="translate(448,0)">
-        <rect x="0" y="56" width="132" height="22" rx="11" fill="#1c2030" stroke="#9c8454" stroke-width="1"/>
-        <text x="66" y="71" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="11" font-weight="700" fill="#f2eee2">COLIS > 150 €</text>
-        <rect x="0" y="88" width="132" height="34" rx="4" fill="#3a4256"/>
-        <rect x="0" y="88" width="132" height="10" rx="4" fill="#fff" fill-opacity=".06"/>
-        <text x="10" y="103" font-size="12" font-weight="700" fill="#f2eee2">Prix HT</text>
-        <text x="10" y="116" font-family="'JetBrains Mono',monospace" font-size="9" fill="#c8c0ad">payé au vendeur</text>
-        <text x="66" y="129" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="10" fill="#9b9789">+</text>
-        <rect x="0" y="132" width="132" height="34" rx="4" fill="url(#asie2-bar)"/>
-        <rect x="0" y="132" width="132" height="10" rx="4" fill="#fff" fill-opacity=".06"/>
-        <text x="10" y="147" font-size="12" font-weight="700" fill="#0d1018">TVA 20 %</text>
-        <text x="10" y="160" font-family="'JetBrains Mono',monospace" font-size="9" fill="#2a1408">à la livraison</text>
-        <text x="66" y="173" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="10" fill="#9b9789">+</text>
-        <rect x="0" y="176" width="132" height="34" rx="4" fill="url(#asie2-bar)"/>
-        <rect x="0" y="176" width="132" height="10" rx="4" fill="#fff" fill-opacity=".06"/>
-        <text x="10" y="191" font-size="12" font-weight="700" fill="#0d1018">Droits de douane</text>
-        <text x="10" y="204" font-family="'JetBrains Mono',monospace" font-size="9" fill="#2a1408">selon code TARIC</text>
-        <text x="66" y="217" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="10" fill="#9b9789">+</text>
-        <rect x="0" y="220" width="132" height="34" rx="4" fill="url(#asie2-bar)"/>
-        <rect x="0" y="220" width="132" height="10" rx="4" fill="#fff" fill-opacity=".06"/>
-        <text x="10" y="235" font-size="12" font-weight="700" fill="#0d1018">Traitement 2 €</text>
-        <text x="10" y="248" font-family="'JetBrains Mono',monospace" font-size="9" fill="#2a1408">par type d'article</text>
-        <text x="66" y="261" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="10" fill="#9b9789">+</text>
-        <rect x="0" y="264" width="132" height="34" rx="4" fill="#2c3144"/>
-        <rect x="0" y="264" width="132" height="34" rx="4" fill="url(#asie2-hatch)" opacity=".5"/>
-        <rect x="0" y="264" width="132" height="10" rx="4" fill="#fff" fill-opacity=".06"/>
-        <text x="10" y="279" font-size="12" font-weight="700" fill="#f2eee2">Frais transporteur</text>
-        <text x="10" y="292" font-family="'JetBrains Mono',monospace" font-size="9" fill="#c8c0ad">dédouanement</text>
-      </g>
-    </g>
-    <text x="300" y="322" text-anchor="middle" font-family="'Space Grotesk','Helvetica Neue',sans-serif" font-size="11" fill="#9b9789">Forfait 3 € : depuis le 1er juillet 2026 (règlement (UE) 2026/382).</text>
-    <text x="300" y="337" text-anchor="middle" font-family="'Space Grotesk','Helvetica Neue',sans-serif" font-size="11" fill="#9b9789">Frais de traitement 2 € : depuis le 1er novembre 2026, sans seuil de valeur.</text>
-  </svg>
-  <figcaption class="illustration__caption">Ce qui s'ajoute au prix affiché, selon que le colis vaut plus ou moins de 150 €.</figcaption>
-</figure>
-## Aspects légaux : ce qui est autorisé, ce qui ne l'est pas
-
-C'est le cœur du sujet et trop d'acheteurs FR l'ignorent.
-
-**Acheter des cartes officielles JP, KR ou CN** pour collection personnelle : **totalement autorisé**. Aucune restriction à l'import, c'est un produit sous licence, transport légal.
-
-**Acheter des "proxy", "custom", "fan art"** sur AliExpress/Temu : **interdit**. La marque Pokémon est protégée. Une carte contrefaite reste une contrefaçon, même achetée pour soi : en France, importer ou détenir une contrefaçon est un délit douanier. Si la douane saisit le colis, vous perdez la marchandise et le paiement, et une amende est possible.
-
-**Revendre en France des cartes JP/KR/CN officielles** : autorisé tant que ce reste occasionnel. Si vous revendez régulièrement (plusieurs ventes/mois, marges visibles), vous basculez en **activité commerciale BIC**. À ne pas confondre avec le simple signalement plateforme : depuis la directive européenne **DAC7**, Vinted, eBay ou Leboncoin transmettent au fisc les données des vendeurs qui atteignent **30 ventes OU 2 000 € de recettes brutes par an et par plateforme** (le premier seuil atteint déclenche la transmission). Être signalé ne veut pas dire être imposé : le fisc croise l'information, et la revente occasionnelle à perte de biens personnels n'est pas taxable. En revanche, une activité d'achat-revente avec marge relève bien du régime micro-entreprise. C'est à anticiper avant de transformer la collection en revenu.
-
-**Revendre du proxy** : c'est de la contrefaçon. À éviter absolument.
-
-## Comment vérifier un vendeur sérieux
-
-Quatre signaux à recouper avant de payer. **Premièrement**, le vendeur doit avoir un historique d'avis fourni et une bonne note sur sa plateforme principale (Yahoo Auctions JP, Coupang KR, Taobao CN, ou eBay International). **Deuxièmement**, exigez des **photos clients récentes** des displays scellées, idéalement avec le code-barres de l'emballage lisible (le marquage figure sur la boîte/le booster, pas au dos des cartes). **Troisièmement**, le vendeur sérieux affiche un **retour gratuit ou partiel** en cas de litige scellé endommagé. **Quatrièmement**, le **packaging tracé** (DHL, EMS, Japan Post EMS) avec numéro de suivi obligatoire. Sans suivi, vous n'avez aucune preuve en cas de perte.
-
-Bonus pour les imports japonais : Buyee vous évite de traiter directement avec un vendeur particulier. Et si la carte importée vous semble exceptionnelle, grader une carte JP ou KR en France reste l'étape qui sécurise la valeur long terme.
-
-## FAQ
-
-**Une carte japonaise peut-elle être gradée PSA ou Beckett en France ?**
-Oui. PSA et Beckett notent les cartes japonaises et coréennes officielles comme les EN/FR, sur la même échelle.
-
-**Puis-je récupérer la TVA payée sur un import perso ?**
-Non. La TVA française n'est récupérable que pour les professionnels assujettis (entreprise déclarée, numéro de TVA intracom). En tant que particulier collectionneur, la TVA 20% est définitive, à intégrer au coût total dès le calcul.
-
-**Et si je reçois un cadeau Pokémon de l'étranger, ai-je droit à une franchise ?**
-Oui partiellement. Pour un cadeau entre particuliers (vrai cadeau, pas un achat déguisé), la franchise douanière est de **45€** par envoi en 2026. Au-dessus, TVA et droits classiques s'appliquent. Attention : la douane vérifie via la déclaration douanière du colis (CN22/CN23) ; un "gift" sous-déclaré s'expose à un contrôle.
-
-Pour les boosters japonais introuvables en boutique physique en France, [eBay (lien partenaire)](https://www.ebay.fr/sch/i.html?_nkw=booster+pokemon+japonais+unopened&campid=5339154295&toolid=10001&customid=asie) reste le canal le plus large : privilégiez les vendeurs basés au Japon avec un historique d'avis solide.
-
-Pour les lots de boosters coréens groupés, [eBay (lien partenaire)](https://www.ebay.fr/sch/i.html?_nkw=booster+pokemon+coreen+lot&campid=5339154295&toolid=10001&customid=asie) propose aussi des lots de boosters coréens.
-
-## Conclusion
-
-L'import d'Asie se justifie d'abord pour les sets dans leur édition d'origine, comme **SV1a Triplet Beat** en japonais ou en coréen. Pour le prix, faites toujours le calcul complet : TVA 20 %, forfait de 3 € ou droits de douane selon le seuil de 150 €, frais de traitement de 2 € par catégorie d'article, frais du transporteur. Sur le CN, restez sur des produits officiels scellés (Set 151C, Cs3bc) et évitez le "proxy". Vérifiez l'IOSS du vendeur avant de payer : le reste, c'est du tri de vendeurs et de la patience douane.
+*Repères relevés le 11 décembre 2026 : pokemon-card.com, [Hadou Seeker](https://www.pokemon-card.com/ex/m7/) et [liste des produits](https://www.pokemon-card.com/products/) · Pokémon Center Online, [boîte Hadou Seeker](https://www.pokemoncenter-online.com/9900000008482.html) · Pokémon Korea, [Hadou Seeker en coréen](https://pokemoncard.co.kr/card/1004) · pokemon.cn, série 151 : [premier booster](https://www.pokemon.cn/tcg/product/15688.html), [deuxième](https://www.pokemon.cn/tcg/product/15541.html), [suivants](https://www.pokemon.cn/tcg/product/15486.html) · douane.gouv.fr, [Petits colis](https://www.douane.gouv.fr/petits-colis-ce-qui-change-pour-vos-achats-en-ligne), [Black Friday : achetez malin](https://www.douane.gouv.fr/actualites/black-friday-achetez-malin-evitez-les-arnaques-et-les-contrefacons), [Vous achetez sur internet](https://www.douane.gouv.fr/demarche/vous-achetez-sur-internet), [Nos conseils avant d'acheter sur internet](https://www.douane.gouv.fr/fiche/nos-conseils-avant-dacheter-sur-internet), [Envois entre particuliers](https://www.douane.gouv.fr/demarche/vous-effectuez-des-envois-non-commerciaux-de-particulier-particulier), [Mon colis est bloqué](https://www.douane.gouv.fr/fiche/mon-colis-est-bloque) et [Infractions en matière de contrefaçon](https://www.douane.gouv.fr/fiche/infractions-douanieres-en-matiere-de-contrefacon) · Commission européenne, [Acheter en ligne des biens provenant d'un pays non membre de l'UE](https://taxation-customs.ec.europa.eu/customs/customs-procedure-imports-and-exports/importation/buying-goods-online-coming-non-european-union-country_fr) · Pokémon Support, [Est-ce que j'ai acheté des cartes contrefaites ?](https://support.pokemon.com/hc/fr/articles/360002068953).*
 
 *Photo de couverture : [Halfcut Pokemon](https://unsplash.com/photos/CnKur6pKECs) / Unsplash.*

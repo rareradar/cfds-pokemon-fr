@@ -325,7 +325,7 @@ R : Aucune display ne figure dans la gamme présentée par pokemon.com ni au cal
 
 ## À lire aussi
 
-- [Chaos Ascendant (mai 2026) : le bilan de l'ère Méga]({% post_url 2026-05-15-chaos-ascendant-mega-evolution-extension-mai-2026 %}) — pour remettre le set 30th Celebration dans le contexte éditorial de l'année
+- [Chaos Ascendant : cartes, produits et prix conseillés]({% post_url 2026-05-15-chaos-ascendant-mega-evolution-extension-mai-2026 %}), pour remettre le set 30th Celebration dans le contexte éditorial de l'année
 - [Ouvrir, garder scellé ou grader : que faire de vos 30th Celebration ?](/2026/pokemon-30-ans-ouvrir-garder-scelle-grader/) — le calcul revente, ouverture et grading
 
 ---

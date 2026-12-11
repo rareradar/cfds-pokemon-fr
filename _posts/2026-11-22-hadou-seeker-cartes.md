@@ -334,7 +334,7 @@ Elle écrit aussi que quatre cartes n'y figurent pas :
 
 Le 19 novembre 2026, pokemon.com/fr a annoncé **Méga-Évolution – Poings Fluides**, disponible le **6 février 2027**, avec les quatre mêmes Méga en vedette. L'annonce ne mentionne ni le Japon ni Hadou Seeker.{% assign pf = site.posts | where: "slug", "poings-fluides-cartes" | first %}{% if pf %} Dates, cartes françaises déjà montrées et ce qui reste à annoncer : [tout ce qu'on sait de Poings Fluides]({{ pf.url | relative_url }}).{% endif %}
 
-Jusqu'au 6 février, ces cartes n'existent qu'en japonais. Les précautions à prendre avant de commander sont détaillées dans le [guide d'achat de cartes en Asie](/2026/acheter-cartes-pokemon-asie-japon-coree-chine-guide-2026/).
+Jusqu'au 6 février, ces cartes n'existent pas en français (une édition coréenne est annoncée pour le 23 décembre). Les précautions à prendre avant de commander sont détaillées dans le [guide d'achat de cartes en Asie](/2026/acheter-cartes-pokemon-asie-japon-coree-chine-guide-2026/).
 
 ## FAQ
 

@@ -1,212 +1,129 @@
 ---
 layout: post
-title: "Chaos Ascendant : extension Pokémon TCG Méga (mai 2026)"
-description: "Chaos Ascendant (Méga-Évolution) sort le 22 mai 2026 : 122 cartes, 5 nouveaux Méga ex, produits annoncés et que faire avant la sortie."
+title: "Chaos Ascendant : cartes, produits et prix conseillés de l'extension"
+description: "Méga-Évolution – Chaos Ascendant, sortie le 22 mai 2026 : 122 cartes, cinq Pokémon-ex Méga-Évolution, le contenu de chaque produit et les prix conseillés."
 date: 2026-05-15 09:00:00 +0200
+last_modified_at: "2026-12-11"
 n: 4
 slug: chaos-ascendant-mega-evolution-extension-mai-2026
 rarity: unco
-read_time: 6
+read_time: 4
 cover_image: /assets/images/posts/chaos-ascendant-mega-evolution-extension-mai-2026-v2.png
 cover_image_portrait: /assets/images/posts/portrait/chaos-ascendant-mega-evolution-extension-mai-2026.png
-theme_image: /assets/images/themes/chaos-ascendant.png
+theme_image: /assets/images/posts/chaos-ascendant-mega-evolution-extension-mai-2026-v2.png
 tags:
+  - pokemon
   - Chaos Ascendant
-  - Méga Évolution
+  - Méga-Évolution
   - extension 2026
   - Méga ex
-  - pokemon
 author: RareRadar
 _cfds:
   generated_by: rareradar-editorial
-  reviewed_by: RareRadar (claude-edit pass)
   generated_at: "2026-05-15T09:00:00+02:00"
-  review_status: pending
+  review_status: "published"
+  last_pass: "2026-12-11-fable-reecriture"
   sources:
-    - "https://www.pokemon.com/us/pokemon-news/the-pokemon-tcg-mega-evolution-chaos-rising-expansion-arrives-on-may-22-2026"
-    - "https://bulbapedia.bulbagarden.net/wiki/Chaos_Rising_(TCG)"
-    - "https://www.pokebeach.com/2026/03/chaos-rising-set-and-product-lineup-revealed-yet-another-small-english-set"
-    - "https://www.pokecardex.com/forums/viewtopic.php?t=49894"
+    - "https://www.pokemon.com/fr/jcc-pokemon/mega-evolution-chaos-ascendant"
     - "https://api.tcgdex.net/v2/fr/sets/me04"
+    - "https://www.pokecardex.com/series/CRI"
+    - "https://www.pokecardex.com/forums/viewtopic.php?t=49894"
+    - "https://www.pokemon.com/static-assets/content-assets/cms2-fr-fr/img/trading-card-game/series/me_series/me04/me04_logo_169_fr.png"
+    - "https://assets.tcgdex.net/fr/me/me04/022/high.png"
 byline_kind: data
 ---
+**Méga-Évolution – Chaos Ascendant** est sortie en France le 22 mai 2026. C'est la quatrième extension principale de la série Méga-Évolution, code ME04, abréviation CRI sur les cartes. Cette fiche reprend ce que publient pokemon.com/fr, la liste des cartes et le calendrier Pokécardex.
 
-Le 22 mai 2026 sort **Méga-Évolution – Chaos Ascendant** (titre anglais : *Chaos Rising*), quatrième extension de la série Méga-Évolution. Cinq nouveaux Méga Pokémon ex, 122 cartes au total. Voici ce qu'il faut savoir avant d'acheter.
+<figure class="illustration"><img src="{{ '/assets/images/posts/chaos-ascendant-logo-fr.webp' | relative_url }}" alt="Logo français officiel de l'extension Méga-Évolution Chaos Ascendant du JCC Pokémon" loading="lazy" decoding="async" style="max-width:520px;"><figcaption class="illustration__caption"><strong>Méga-Évolution – Chaos Ascendant</strong> · logo français de pokemon.com/fr · © Pokémon / Nintendo / Creatures / GAME FREAK</figcaption></figure>
 
-<figure class="illustration">
-  <img src="{{ '/assets/images/posts/chaos-ascendant/announce.png' | relative_url }}"
-       alt="Illustration officielle annonçant l'extension Pokémon TCG Méga-Évolution – Chaos Ascendant"
-       loading="lazy" decoding="async"
-       style="width:100%; height:auto; border-radius:6px;">
-  <figcaption class="illustration__caption">
-    <strong>Méga-Évolution – Chaos Ascendant</strong> · visuel d'annonce officiel
-    <small style="display:block; margin-top:0.3rem; color:var(--ink-soft);">© The Pokémon Company International</small>
-  </figcaption>
-</figure>
+## L'essentiel
 
-## Date de sortie et pré-release
+| | |
+|---|---|
+| Nom officiel | Méga-Évolution – Chaos Ascendant |
+| Série | Méga-Évolution |
+| Code | ME04 (CRI) |
+| Sortie en France | 22 mai 2026 |
+| Avant-premières | à partir du 9 mai 2026 |
+| Nombre de cartes | « plus de 120 » sur pokemon.com/fr, 122 dans la liste |
 
-- **Avant-premières** : à partir du 9 mai 2026 dans les boutiques participantes
-- **Sortie mondiale** : 22 mai 2026
-- **Sortie FR** : 22 mai 2026 également
+La page officielle annonce aussi plus de 20 cartes Dresseur et plus de 35 Pokémon et cartes Dresseur à illustration spéciale.
 
-Le set est basé sur l'extension japonaise *Ninja Spinner* (M4, sortie au Japon le 13 mars 2026) et fait partie de la série Méga-Évolution, dont il porte le code ME04.
+## 122 cartes : la répartition
 
-## L'extension en chiffres
+La numérotation imprimée s'arrête à 086. Les 36 cartes suivantes, de 087 à 122, sont les versions à illustration spéciale.
 
-<figure class="illustration">
-  <svg viewBox="0 0 600 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Méga-Évolution Chaos Ascendant en chiffres : 122 cartes au total, 86 standard et 36 secret, 5 Méga Pokémon ex, 5 Pokémon ex, 11 illustration rares, 18 ultra rares, 6 special illustration rares.">
-    <defs>
-      <linearGradient id="ca-bg" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0%"  stop-color="#1c2030"/>
-        <stop offset="100%" stop-color="#0d1018"/>
-      </linearGradient>
-    </defs>
-    <rect x="0" y="0" width="600" height="280" fill="url(#ca-bg)"/>
-    <text x="300" y="28" font-family="JetBrains Mono, monospace" font-size="11" fill="#9b9789" letter-spacing="2" text-anchor="middle">CHAOS ASCENDANT · COMPOSITION</text>
+| Numéros | Rareté | Nombre |
+|---|---|---|
+| 001 à 086 | Commune, Peu commune, Rare, Double rare | 86 |
+| 087 à 097 | Illustration rare | 11 |
+| 098 à 115 | Ultra rare | 18 |
+| 116 à 121 | Illustration spéciale rare | 6 |
+| 122 | Méga Hyper rare | 1 |
 
-    <g transform="translate(20,55)">
-      <rect x="0" y="0" width="170" height="90" rx="6" fill="#1c2030" stroke="#d97246" stroke-width="1.5"/>
-      <text x="85" y="32" font-family="Plus Jakarta Sans, sans-serif" font-size="36" fill="#d97246" font-weight="700" text-anchor="middle">122</text>
-      <text x="85" y="56" font-family="JetBrains Mono, monospace" font-size="10" fill="#f2eee2" letter-spacing="1.2" text-anchor="middle">CARTES AU TOTAL</text>
-      <text x="85" y="76" font-family="Plus Jakarta Sans, sans-serif" font-size="10" fill="#9b9789" text-anchor="middle">86 standard + 36 secret</text>
-    </g>
+Les dix Double rares sont les dix Pokémon-ex de l'extension : cinq Méga-Évolution et cinq autres, Dardargnan-ex, Banshitrouye-ex, Crocorible-ex, Cobaltium-ex et Pashmilla-ex.
 
-    <g transform="translate(210,55)">
-      <rect x="0" y="0" width="170" height="90" rx="6" fill="#1c2030" stroke="#9c8454" stroke-width="1.5"/>
-      <text x="85" y="32" font-family="Plus Jakarta Sans, sans-serif" font-size="36" fill="#9c8454" font-weight="700" text-anchor="middle">5</text>
-      <text x="85" y="56" font-family="JetBrains Mono, monospace" font-size="10" fill="#f2eee2" letter-spacing="1.2" text-anchor="middle">MÉGA POKÉMON ex</text>
-      <text x="85" y="76" font-family="Plus Jakarta Sans, sans-serif" font-size="10" fill="#9b9789" text-anchor="middle">Amphinobi, Floette, Némélios…</text>
-    </g>
+## Les cinq Pokémon-ex Méga-Évolution
 
-    <g transform="translate(400,55)">
-      <rect x="0" y="0" width="170" height="90" rx="6" fill="#1c2030" stroke="#4d6b3d" stroke-width="1.5"/>
-      <text x="85" y="32" font-family="Plus Jakarta Sans, sans-serif" font-size="36" fill="#4d6b3d" font-weight="700" text-anchor="middle">5</text>
-      <text x="85" y="56" font-family="JetBrains Mono, monospace" font-size="10" fill="#f2eee2" letter-spacing="1.2" text-anchor="middle">POKÉMON ex</text>
-      <text x="85" y="76" font-family="Plus Jakarta Sans, sans-serif" font-size="10" fill="#9b9789" text-anchor="middle">Dardargnan, Cobaltium…</text>
-    </g>
+<figure class="illustration"><img src="{{ '/assets/images/posts/chaos-ascendant-mega-ex.webp' | relative_url }}" alt="Les cinq Pokémon-ex Méga-Évolution de Chaos Ascendant en français : Méga-Amphinobi-ex 022, Méga-Floette-ex 035, Méga-Némélios-ex 015, Méga-Kravarech-ex 065 et Méga-Gallame-ex 048" loading="lazy" decoding="async" style="max-width:900px;"><figcaption class="illustration__caption"><strong>Les cinq Pokémon-ex Méga-Évolution</strong> · versions Double rare, cartes françaises · © Pokémon / Nintendo / Creatures / GAME FREAK</figcaption></figure>
 
-    <g transform="translate(20,165)">
-      <rect x="0" y="0" width="170" height="90" rx="6" fill="#1c2030" stroke="#6f7a8c" stroke-width="1.5"/>
-      <text x="85" y="32" font-family="Plus Jakarta Sans, sans-serif" font-size="36" fill="#6f7a8c" font-weight="700" text-anchor="middle">11</text>
-      <text x="85" y="56" font-family="JetBrains Mono, monospace" font-size="10" fill="#f2eee2" letter-spacing="1.2" text-anchor="middle">ILLUSTRATION RARES</text>
-      <text x="85" y="76" font-family="Plus Jakarta Sans, sans-serif" font-size="10" fill="#9b9789" text-anchor="middle">art full-bleed</text>
-    </g>
+| Carte | N° | Type | PV | Autres versions |
+|---|---|---|---|---|
+| Méga-Némélios-ex | 015 | Feu | 340 | 099 |
+| Méga-Amphinobi-ex | 022 | Eau | 350 | 100, 116, 122 |
+| Méga-Floette-ex | 035 | Psy | 250 | 101, 117 |
+| Méga-Gallame-ex | 048 | Combat | 350 | aucune |
+| Méga-Kravarech-ex | 065 | Dragon | 330 | 104, 118 |
 
-    <g transform="translate(210,165)">
-      <rect x="0" y="0" width="170" height="90" rx="6" fill="#1c2030" stroke="#9c8454" stroke-width="1.5"/>
-      <text x="85" y="32" font-family="Plus Jakarta Sans, sans-serif" font-size="36" fill="#9c8454" font-weight="700" text-anchor="middle">18</text>
-      <text x="85" y="56" font-family="JetBrains Mono, monospace" font-size="10" fill="#f2eee2" letter-spacing="1.2" text-anchor="middle">ULTRA RARES</text>
-      <text x="85" y="76" font-family="Plus Jakarta Sans, sans-serif" font-size="10" fill="#9b9789" text-anchor="middle">Pokémon + Dresseurs</text>
-    </g>
+Méga-Gallame-ex n'existe qu'en Double rare.
 
-    <g transform="translate(400,165)">
-      <rect x="0" y="0" width="170" height="90" rx="6" fill="#1c2030" stroke="#d97246" stroke-width="2"/>
-      <text x="85" y="32" font-family="Plus Jakarta Sans, sans-serif" font-size="36" fill="#d97246" font-weight="700" text-anchor="middle">6</text>
-      <text x="85" y="56" font-family="JetBrains Mono, monospace" font-size="10" fill="#f2eee2" letter-spacing="1.2" text-anchor="middle">SPECIAL ILLUSTRATION</text>
-      <text x="85" y="76" font-family="Plus Jakarta Sans, sans-serif" font-size="10" fill="#9b9789" text-anchor="middle">les chase cards du set</text>
-    </g>
-  </svg>
-  <figcaption class="illustration__caption">
-    <strong>Composition Chaos Ascendant</strong> · 122 cartes au total, dont 36 secrètes
-  </figcaption>
-</figure>
+Méga-Amphinobi-ex est la carte la plus déclinée, avec quatre versions. La 122, dernière de la liste, est la seule Méga Hyper rare de l'extension.
 
-Les 36 cartes secrètes se répartissent en 11 Illustrations rares, 18 Ultra rares, 6 Illustrations spéciales rares et 1 Méga hyper rare. La version japonaise, *Ninja Spinner*, compte 120 cartes.
+<figure class="illustration"><img src="{{ '/assets/images/posts/chaos-ascendant-mega-amphinobi-versions.webp' | relative_url }}" alt="Trois versions françaises de Méga-Amphinobi-ex dans Chaos Ascendant : Double rare 022, Ultra rare 100 et Illustration spéciale rare 116" loading="lazy" decoding="async" style="max-width:720px;"><figcaption class="illustration__caption"><strong>Méga-Amphinobi-ex, trois de ses quatre versions</strong> · 022, 100 et 116 ; la 122 dorée n'est pas reproduite · © Pokémon / Nintendo / Creatures / GAME FREAK</figcaption></figure>
 
-## Les Méga Pokémon ex à surveiller
+Les six Illustrations spéciales rares : Méga-Amphinobi-ex (116), Méga-Floette-ex (117), Méga-Kravarech-ex (118), Pashmilla-ex (119), Tranquillité d'A.Z. (120) et Performance de Strykna (121).
 
-Cinq Méga Pokémon ex font leur entrée.
+## Les produits et leur prix conseillé
 
-<figure class="illustration">
-  <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:0.75rem; justify-items:center; align-items:start; padding:1rem 0;">
-    <div style="text-align:center;">
-      <img src="{{ '/assets/images/posts/chaos-ascendant/mega-greninja-ex.png' | relative_url }}"
-           alt="Carte Méga-Amphinobi ex de l'extension Chaos Ascendant"
-           loading="lazy" decoding="async"
-           style="width:100%; max-width:180px; height:auto; border-radius:6px;">
-      <p style="font-family:'JetBrains Mono', monospace; font-size:9px; color:#9b9789; letter-spacing:1.2px; margin-top:0.4rem;">MÉGA-AMPHINOBI ex · #22</p>
-    </div>
-    <div style="text-align:center;">
-      <img src="{{ '/assets/images/posts/chaos-ascendant/mega-pyroar-ex.png' | relative_url }}"
-           alt="Carte Méga-Némélios ex de l'extension Chaos Ascendant"
-           loading="lazy" decoding="async"
-           style="width:100%; max-width:180px; height:auto; border-radius:6px;">
-      <p style="font-family:'JetBrains Mono', monospace; font-size:9px; color:#9b9789; letter-spacing:1.2px; margin-top:0.4rem;">MÉGA-NÉMÉLIOS ex · #15</p>
-    </div>
-    <div style="text-align:center;">
-      <img src="{{ '/assets/images/posts/chaos-ascendant/mega-floette-ex.png' | relative_url }}"
-           alt="Carte Méga-Floette ex de l'extension Chaos Ascendant"
-           loading="lazy" decoding="async"
-           style="width:100%; max-width:180px; height:auto; border-radius:6px;">
-      <p style="font-family:'JetBrains Mono', monospace; font-size:9px; color:#9b9789; letter-spacing:1.2px; margin-top:0.4rem;">MÉGA-FLOETTE ex · #35</p>
-    </div>
-    <div style="text-align:center;">
-      <img src="{{ '/assets/images/posts/chaos-ascendant/mega-dragalge-ex.png' | relative_url }}"
-           alt="Carte Méga-Kravarech ex de l'extension Chaos Ascendant"
-           loading="lazy" decoding="async"
-           style="width:100%; max-width:180px; height:auto; border-radius:6px;">
-      <p style="font-family:'JetBrains Mono', monospace; font-size:9px; color:#9b9789; letter-spacing:1.2px; margin-top:0.4rem;">MÉGA-KRAVARECH ex · #65</p>
-    </div>
-  </div>
-  <figcaption class="illustration__caption">
-    <strong>4 des 5 Méga Pokémon ex du set</strong> · le cinquième, Méga-Gallame ex (#48), complète la liste
-    <small style="display:block; margin-top:0.3rem; color:var(--ink-soft);">Visuels © The Pokémon Company International</small>
-  </figcaption>
-</figure>
-
-**Méga-Amphinobi ex** (*Mega Greninja ex* en anglais) est la carte la plus déclinée du set : en plus de la n°22, elle existe en Ultra rare (n°100), en Illustration spéciale rare (n°116) et en Méga hyper rare (n°122, dernière carte du set).
-
-**Méga-Floette ex** (n°35) existe aussi en Ultra rare (n°101) et en Illustration spéciale rare (n°117).
-
-**Méga-Némélios ex**, **Méga-Kravarech ex** et **Méga-Gallame ex** complètent la sélection.
-
-Côté Pokémon ex sans Méga : Dardargnan, Banshitrouye, Crocorible, Cobaltium, Pashmilla.
-
-## Produits annoncés (calendrier de sortie)
-
-| Produit | Sortie | Contenu | Prix conseillé FR |
+| Produit | Sortie | Contenu | Prix conseillé |
 |---|---|---|---|
-| **Boîtier Stratégies et Combats** (kit d'avant-première) | à partir du 9 mai 2026 | 4 boosters + deck de 40 cartes + 1 carte promo (parmi 4) | 30,00 € (participation à l'avant-première) |
+| Boîtier Stratégies et Combats | 9 mai 2026 | 4 boosters, deck de 40 cartes, 1 promo parmi Goupelin, Pharamp, Nostenfer et Muplodocus | 30,00 € (participation à l'avant-première) |
 | Booster | 22 mai 2026 | 4 illustrations différentes | 5,99 € |
-| Display (36 boosters) | 22 mai 2026 | 36 boosters | 215,64 € |
-| Tripack | 22 mai 2026 | 3 boosters + 1 carte promo Reptinciel | 17,99 € |
-| Lot de boosters (Bundle) | 22 mai 2026 | 6 boosters | 35,99 € |
-| Coffret Dresseur d'Élite (ETB) | 22 mai 2026 | 9 boosters + 1 carte promo Feunnec + 65 sleeves + 40 cartes Énergie + dés | 55,99 € |
+| Pack de 3 boosters | 22 mai 2026 | 3 boosters, promo Reptincel | 17,99 € |
+| Lot de 6 boosters | 22 mai 2026 | 6 boosters | 35,99 € |
+| Coffret Dresseur d'élite | 22 mai 2026 | 9 boosters, promo Feunnec, 65 protège-cartes, 40 cartes Énergie, 6 dés marqueurs de dégâts, coffret de rangement | 55,99 € |
+| Display de 18 boosters | 22 mai 2026 | 18 boosters | 107,82 € |
+| Display de 36 boosters | 22 mai 2026 | 36 boosters | 215,64 € |
 
-Le kit d'avant-première est le seul produit accessible avant le 22 mai. Les prix ci-dessus sont les prix conseillés relevés dans le [calendrier des sorties de Pokécardex](https://www.pokecardex.com/forums/viewtopic.php?t=49894) ; les prix en boutique peuvent s'en écarter.
+pokemon.com ne publie aucun prix. Les montants viennent du calendrier des sorties de Pokécardex ; les prix en boutique varient. La display revient à 5,99 € le booster, le prix d'un booster seul : aucune remise au volume dans les prix conseillés.
 
-[**Voir les boosters Pokémon TCG sur Amazon**](https://www.amazon.fr/s?k=pokemon+chaos+ascendant+ETB+display&ascsubtag=rr-chaos)
+Des boosters Chaos Ascendant figurent aussi dans des coffrets sortis après le 22 mai, par exemple le Coffret Collection Premium Méga-Amphinobi-ex du 3 juillet 2026 : 8 boosters dont 3 Chaos Ascendant, une promo et sa version grand format, 49,99 € conseillés.
 
-## En attendant la sortie
+## Dans la série Méga-Évolution
 
-En attendant le 22 mai, voici les séries déjà disponibles.
+Chaos Ascendant suit Équilibre Parfait et précède Nuit Noire, sortie le 17 juillet 2026. L'ordre complet de la série et l'extension japonaise correspondante sont dans [les extensions Méga-Évolution dans l'ordre](/2026/extensions-mega-evolution-ordre-equivalent-japonais/). L'extension la plus récente, sortie le 6 novembre, a sa propre fiche : [Règne Delta](/2026/me06-regne-delta-cartes-storm-emeralda/).
 
-**Les derniers sets Écarlate & Violet**
-Parmi les extensions de la série Écarlate et Violet : *Étincelles Déferlantes*, *Foudre Noire* et *Flamme Blanche*.
-
-[**Boosters Écarlate & Violet** sur Amazon](https://www.amazon.fr/s?k=pokemon+ecarlate+violet+display+booster&ascsubtag=rr-chaos)
-
-**Les premiers sets de la série Méga (avant Chaos Ascendant)**
-La série compte trois extensions principales avant *Chaos Ascendant* (ME04) : **Méga-Évolution** (ME01), **Flammes Fantasmagoriques** (ME02) et **Équilibre Parfait** (ME03), plus l'extension spéciale **Héros Transcendants** (ME02.5).
-
-[**Boosters Méga-Évolution** sur Amazon](https://www.amazon.fr/s?k=pokemon+evolution+mega+display+booster+fr&ascsubtag=rr-chaos)
-
-**Accessoires de conservation**
-Pour protéger les cartes dès l'ouverture : penny sleeves, puis classeur ou top-loader.
-
-[**Sleeves Ultra Pro + protections** sur Amazon](https://www.amazon.fr/s?k=ultra+pro+penny+sleeves+standard+100&ascsubtag=rr-chaos)
+Pour les noms de raretés, voir [le glossaire](/2026/glossaire-pokemon-vocabulaire-collectionneur/).
 
 ## FAQ
 
-**Q : Quel est le nom français officiel de l'extension ?**
+**Q : Quand est sortie Chaos Ascendant en France ?**
+R : Le 22 mai 2026. Les avant-premières ont commencé le 9 mai.
 
-R : *Méga-Évolution – Chaos Ascendant* (ME04). Le titre anglais est *Chaos Rising*, le set japonais d'origine *Ninja Spinner*.
+**Q : Combien de cartes compte l'extension ?**
+R : 122 : 86 cartes numérotées, puis 36 cartes à illustration spéciale. pokemon.com/fr annonce « plus de 120 cartes ».
 
-**Q : Vaut-il mieux acheter une display ou des boosters individuels ?**
+**Q : Quels sont les Pokémon-ex Méga-Évolution de Chaos Ascendant ?**
+R : Méga-Amphinobi-ex, Méga-Floette-ex, Méga-Némélios-ex, Méga-Kravarech-ex et Méga-Gallame-ex.
 
-R : Au prix conseillé, une display de 36 boosters coûte exactement 36 boosters à l'unité (215,64 €) : elle n'a d'intérêt que si vous comptez ouvrir ce volume. Pour une carte précise, l'achat à l'unité évite de dépendre du hasard des boosters.
+**Q : Que contient le Coffret Dresseur d'élite Chaos Ascendant ?**
+R : 9 boosters, une carte promo Feunnec, 65 protège-cartes, 40 cartes Énergie, des dés et un coffret de rangement. Prix conseillé : 55,99 €.
+
+**Q : La display est-elle moins chère au booster ?**
+R : Non, pas au prix conseillé : 215,64 € pour 36 boosters, soit 5,99 € l'unité.
 
 ---
 
-*Article mis à jour à mesure des spoilers officiels. Les illustrations utilisées sont des visuels promotionnels publiés par The Pokémon Company International. Sources : Pokemon.com, Bulbapedia, PokéBeach, Pokécardex, TCGdex.*
+*Repères relevés le 11 décembre 2026 : pokemon.com/fr, [page de l'extension Méga-Évolution – Chaos Ascendant](https://www.pokemon.com/fr/jcc-pokemon/mega-evolution-chaos-ascendant) (nom, date, « plus de 120 cartes ») · liste des cartes et raretés : [TCGdex](https://api.tcgdex.net/v2/fr/sets/me04) et [Pokécardex](https://www.pokecardex.com/series/CRI) · produits, avant-premières et prix conseillés : [calendrier des sorties Pokécardex](https://www.pokecardex.com/forums/viewtopic.php?t=49894). Types et PV lus sur les cartes françaises. La disponibilité en rayon n'a pas été relevée.*
+
+*Visuels : logo et cartes de l'extension, © Pokémon / Nintendo / Creatures / GAME FREAK.*

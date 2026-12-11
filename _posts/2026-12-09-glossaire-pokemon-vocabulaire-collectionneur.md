@@ -93,7 +93,7 @@ Les exemples viennent de **Règne Delta**, dernière extension sortie en France 
 
 ## Les mots des raretés
 
-Une ligne par terme. Les symboles en image, les exemples et les confusions courantes sont dans le [guide des raretés Méga](/2026/guide-raretes-pokemon-mega-2026-reverse-full-art-alt-art-sar/).
+Une ligne par terme. Les symboles en image, les exemples et les sigles japonais sont dans le [guide des raretés Méga](/2026/guide-raretes-pokemon-mega-2026-reverse-full-art-alt-art-sar/).
 
 - **Commune (C), Peu commune (U), Rare (R)**{: #commune-peu-commune-rare} : rond noir, losange noir, étoile noire.
 - **Holo rare**{: #holo-rare} : étoile noire. L'illustration brille, le reste est mat.
@@ -103,7 +103,7 @@ Une ligne par terme. Les symboles en image, les exemples et les confusions coura
 - **Ultra rare (SR au Japon)**{: #ultra-rare} : deux étoiles argentées. Une carte ex ou un Supporter en pleine carte, à surface texturée : le « Full Art ».
 - **Illustration spéciale rare (SIR, SAR au Japon)**{: #illustration-speciale-rare} : deux étoiles dorées. Une scène complète illustrée sur toute la carte.
 - **Hyper rare (UR au Japon)**{: #hyper-rare} : trois étoiles dorées. La version dorée d'une carte, sur les sets Écarlate & Violet.
-- **Méga hyper rare (MUR au Japon)**{: #mega-hyper-rare} : une Méga ex dorée, dernière carte du set. Elle remplace l'Hyper rare sur l'ère Méga.
+- **Méga hyper rare (MUR au Japon)**{: #mega-hyper-rare} : une Méga ex dorée, au symbole d'étoile à quatre branches, en fin de liste (deux dans Méga-Évolution, 187 et 188). Elle remplace l'Hyper rare sur l'ère Méga.
 - **ALT, Alt Art**{: #alt} : terme de collectionneurs, pas une rareté officielle. Sur une carte récente, il désigne le plus souvent une Illustration spéciale rare.
 - **Carte secrète**{: #carte-secrete} : carte numérotée au-dessus du total du set.
 
