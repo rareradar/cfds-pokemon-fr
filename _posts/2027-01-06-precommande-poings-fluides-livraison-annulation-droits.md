@@ -61,11 +61,11 @@ La fiche « [Achat à distance : paiement](https://www.service-public.gouv.fr/pa
 
 > La loi autorise le professionnel à encaisser votre paiement dès la conclusion de la commande.
 
-Certains vendeurs ne débitent qu'à l'expédition, mais c'est leur choix, et la fiche renvoie aux conditions générales de vente pour savoir lequel s'applique. Le bouton de validation doit de toute façon porter la mention « commande avec obligation de paiement » ou une formule équivalente.
+Certains vendeurs ne font payer qu'à la livraison, mais c'est leur choix, et la fiche renvoie aux conditions générales de vente pour savoir lequel s'applique. Le bouton de validation doit de toute façon porter la mention « commande avec obligation de paiement » ou une formule similaire sans ambiguïté.
 
 ## Annuler avant l'expédition : seulement si le vendeur l'accepte
 
-C'est le point que beaucoup d'acheteurs découvrent trop tard. À la question « est-il possible d'annuler un paiement avant l'expédition ? », la même fiche répond : « En principe, non, car dès que la commande est validée, vous êtes engagé à payer. L'annulation avant expédition n'est possible que si le vendeur l'accepte. »
+C'est le point que beaucoup d'acheteurs découvrent trop tard. À la question « Est-il possible d'annuler un paiement avant l'expédition d'un achat effectué à distance ? », la même fiche répond : « En principe, non, car dès que la commande est validée, vous êtes engagé à payer. L'annulation avant expédition n'est possible que si le vendeur l'accepte. »
 
 Une commande passée en janvier engage donc jusqu'à la livraison, sauf geste du vendeur ou retard de sa part.
 
