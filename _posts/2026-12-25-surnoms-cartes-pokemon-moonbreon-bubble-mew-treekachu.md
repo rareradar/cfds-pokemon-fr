@@ -81,9 +81,9 @@ Quant à l'origine de ces surnoms, aucune source officielle n'en donne et le tab
 
 ## Un surnom ne dit pas quelle version
 
-Les numéros du tableau sont presque tous plus grands que le total imprimé après la barre (215 sur 203, 276 sur 217), parce que ces illustrations sont rangées après les cartes ordinaires de l'extension. Or le même Pokémon y figure aussi en version courante : Évolution Céleste compte trois Noctali-VMAX (095, 214 et 215/203) et Destinées de Paldea deux Mew-ex (216 et 232/091). Le surnom vise une seule de ces cartes, alors qu'une annonce mal rédigée peut en vendre une autre sous le même mot.
+Les numéros du tableau sont presque tous plus grands que le total imprimé après la barre (215 sur 203, 276 sur 217), parce que ces illustrations sont rangées après les cartes ordinaires de l'extension. Or le même Pokémon y figure aussi sous d'autres numéros : Évolution Céleste compte trois Noctali-VMAX (095, 214 et 215/203) et Destinées de Paldea deux Mew-ex (216 et 232/091). Le surnom vise une seule de ces cartes, alors qu'une annonce mal rédigée peut en vendre une autre sous le même mot.
 
-« ADP » fait l'inverse. Ce sont les initiales d'Arceus, Dialga et Palkia, et ce surnom désigne la carte quelle que soit sa version, soit quatre numéros différents dans Éclipse Cosmique.
+« ADP » fait l'inverse. Ce sont les initiales d'Arceus, Dialga et Palkia, et la carte existe sous quatre numéros dans Éclipse Cosmique : le surnom seul ne dit pas de laquelle on parle.
 
 <figure class="illustration">
   <img src="{{ '/assets/images/posts/surnoms-cartes-pokemon-moonbreon-bubble-mew-treekachu/arceus-dialga-palkia-gx-quatre-versions-fr.webp' | relative_url }}"
@@ -101,7 +101,7 @@ Sous [le billet que Pokécardex a consacré à ces surnoms](https://www.pokecard
 
 1. **Lire le numéro** en bas de la carte, ou le demander au vendeur si la photo ne le montre pas. Son emplacement est détaillé dans [lire une carte Pokémon](/2026/lire-carte-pokemon-numero-rarete-marque-regulation/).
 2. **Le comparer à la liste de l'extension.** Les [fiches de séries de Pokécardex](https://www.pokecardex.com/series) donnent chaque carte avec son numéro et son nom français, et l'[Encyclopédie des cartes](https://www.pokemon.com/fr/jcc-pokemon/cartes-pokemon/) de pokemon.com en montre le visuel officiel.
-3. **Vérifier la langue.** Le numéro 215/203 existe en français comme en anglais, et les deux cartes ne se vendent pas au même prix.
+3. **Vérifier la langue.** Le numéro 215/203 existe en français comme en anglais, et ce ne sont pas les mêmes cartes.
 
 ## FAQ
 

@@ -41,7 +41,7 @@ _cfds:
     - "https://www.pokemoncenter-online.com/4521329431284.html"
 byline_kind: data
 ---
-Après Noël, les cartes sorties des boosters attendent sur un coin de table, et la première chose à acheter est un paquet de [sleeves](/2026/glossaire-pokemon-vocabulaire-collectionneur/#sleeve). Les boutiques en vendent quatre formats : standard, japonaise, perfect fit et oversized. Pour une carte Pokémon, un seul sert de base, et celui dont le nom paraît fait pour les cartes japonaises est justement celui qui ne va pas.
+À Noël, les cartes sorties des boosters finissent sur un coin de table, et la première chose à acheter est un paquet de [sleeves](/2026/glossaire-pokemon-vocabulaire-collectionneur/#sleeve). Les boutiques en vendent quatre formats : standard, japonaise, perfect fit et oversized. Pour une carte Pokémon, un seul sert de base, et celui dont le nom paraît fait pour les cartes japonaises est justement celui qui ne va pas.
 
 Toutes les dimensions qui suivent ont été relevées le 22 décembre 2026 sur les fiches de trois fabricants, Ultra PRO, Dragon Shield et Ultimate Guard, et sur la boutique officielle japonaise de Pokémon.
 
