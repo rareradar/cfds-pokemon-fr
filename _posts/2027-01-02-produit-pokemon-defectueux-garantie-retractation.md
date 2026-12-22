@@ -42,12 +42,14 @@ Les règles viennent des fiches de service-public.gouv.fr et des pages du servic
 | Situation | Le vendeur | L'éditeur |
 |---|---|---|
 | Carte pliée ou entaillée à la sortie du booster | Garantie légale de conformité, 2 ans | Échange du booster entier, si plus de la moitié de ses cartes sont touchées |
-| Carte mal coupée | Garantie légale de conformité | Défaut cité en exemple dans son formulaire, mêmes conditions |
+| Carte mal coupée | Garantie légale de conformité | Défaut cité en exemple sur sa page, mêmes conditions |
 | Coffret incomplet | Garantie légale : le bien ne correspond pas à sa description | Demande possible en précisant ce qui manque |
 | Carte à code absente | Garantie légale si le produit l'annonçait | Demande d'assistance prévue pour ce cas |
-| Rayure légère, petit défaut d'impression | Garantie légale si le défaut vient de la fabrication | Pas d'échange |
+| Rayure légère, petit défaut d'impression | Garantie légale possible : la fiche vise « une imperfection », sans fixer de seuil | Pas d'échange |
 | Le cadeau ne plaît pas, acheté en ligne | Rétractation, 14 jours | Rien |
 | Le cadeau ne plaît pas, acheté en magasin | Aucune obligation | Rien |
+
+La colonne du vendeur applique aux cartes les critères généraux de la fiche officielle, qui ne cite ni les cartes ni les jeux : en cas de désaccord, c'est le médiateur ou le juge qui tranche.
 
 ## Le vendeur : deux ans de garantie légale
 
@@ -78,7 +80,7 @@ Pour un produit neuf, le défaut est considéré d'office comme antérieur à l'
 1. **Réparation ou remplacement**, au choix de l'acheteur, dans les 30 jours qui suivent la demande et sans frais. Pour un booster ou un coffret, cela revient à un remplacement.
 2. **Remboursement**, total en rendant le produit ou partiel en le gardant, si le remplacement est impossible ou n'a pas eu lieu dans le mois. Le vendeur a alors 14 jours pour payer.
 
-Le deuxième cas concerne les produits en rupture, puisqu'un vendeur qui n'a plus de stock ne peut pas remplacer : la situation de la gamme anniversaire est décrite dans [l'article sur sa réimpression]({% post_url 2026-12-19-reimpression-pokemon-30-ans-rupture %}).
+Le deuxième cas est celui d'un produit que le vendeur ne peut plus fournir, et la fiche donne l'exemple d'une fabrication arrêtée. La situation de la gamme anniversaire est décrite dans [l'article sur sa réimpression]({% post_url 2026-12-19-reimpression-pokemon-30-ans-rupture %}).
 
 La demande se fait en rapportant le produit contre un ticket de dépôt, ou par courrier, de préférence recommandé. Elle s'accompagne d'un justificatif d'achat, ticket de caisse, facture ou bon de livraison.
 
@@ -99,7 +101,7 @@ La liste des exceptions ne cite ni les cartes ni les jeux. Elle ne dit rien non 
 
 ### En magasin, pas de retour de droit
 
-Pour un achat en boutique, [la fiche destinée aux commerçants](https://entreprendre.service-public.gouv.fr/vosdroits/F24037) est nette : le professionnel « n'a pas l'obligation d'accepter l'échange ou le remboursement d'un produit acheté en magasin ». Il peut l'accorder à titre commercial. Cette liberté s'arrête au défaut : un produit non conforme doit être réparé, échangé ou remboursé.
+Pour un achat en boutique, [la fiche sur les soldes destinée aux commerçants](https://entreprendre.service-public.gouv.fr/vosdroits/F24037) est nette, que le produit soit soldé ou non : le professionnel « n'a pas l'obligation d'accepter l'échange ou le remboursement d'un produit acheté en magasin ». Il peut l'accorder à titre commercial. Cette liberté s'arrête au défaut : un produit non conforme doit être réparé, échangé ou remboursé.
 
 ## L'éditeur : un échange sous conditions
 
@@ -125,7 +127,7 @@ Le délai court depuis l'achat, pas depuis l'ouverture du paquet. Un cadeau ache
 
 Pour les boosters, la page pose trois règles. L'éditeur n'échange que des boosters complets et jamais une carte précise. Un booster n'est échangé que si plus de la moitié de ses cartes ont un défaut de fabrication. Et ce défaut est défini comme « une pliure ou une entaille traversant entièrement la carte ».
 
-Les rayures et les défauts d'impression mineurs sont exclus. Une [seconde page](https://support.pokemon.com/hc/fr/articles/360001024514) ajoute que l'éditeur n'a « aucun inventaire de cartes individuelles » et ne remplace donc pas carte pour carte. Un léger décentrage n'ouvre droit à rien : il pèse sur l'état de la carte, dont la grille est dans [Mint, Near Mint ou Excellent]({% post_url 2026-12-15-etat-carte-pokemon-mint-near-mint-excellent %}).
+Les rayures et les défauts d'impression mineurs sont exclus. Une [seconde page](https://support.pokemon.com/hc/fr/articles/360001024514) ajoute que l'éditeur n'a « aucun inventaire de cartes individuelles » et ne remplace donc pas carte pour carte. La page ne cite pas le décentrage, qui pèse sur l'état de la carte, dont la grille est dans [Mint, Near Mint ou Excellent]({% post_url 2026-12-15-etat-carte-pokemon-mint-near-mint-excellent %}).
 
 ### Les pièces demandées
 
@@ -141,7 +143,7 @@ L'emballage ne se jette donc pas avant d'avoir tout vérifié. Pour un achat fai
 
 ### La carte à code manquante
 
-La [page consacrée aux cartes à code](https://support.pokemon.com/hc/fr/articles/6488400519444) commence par un rappel : seuls les produits qui portent une indication particulière contiennent un code pour le JCC Pokémon Live. Si le produit portait cette indication et ne contenait pas de code, l'éditeur demande de soumettre une demande d'assistance. Le formulaire est lié depuis la page.
+La [page consacrée aux cartes à code](https://support.pokemon.com/hc/fr/articles/6488400519444) rappelle d'abord une règle : seuls les produits qui portent une indication particulière contiennent un code pour le JCC Pokémon Live. Si le produit portait cette indication et ne contenait pas de code, l'éditeur demande de soumettre une demande d'assistance. Le formulaire est lié depuis la page.
 
 ## Si le vendeur refuse
 
@@ -182,4 +184,4 @@ R : Vérifier d'abord que l'emballage en annonçait une. Si c'est le cas, l'édi
 
 ---
 
-*Pages relevées le 22 décembre 2026 : [garantie légale de conformité](https://www.service-public.gouv.fr/particuliers/vosdroits/F11094) (vérifiée le 17 août 2026), [droit de rétractation](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485) (vérifiée le 1ᵉʳ janvier 2026) et [règles de retour en magasin](https://entreprendre.service-public.gouv.fr/vosdroits/F24037) (vérifiée le 21 janvier 2026) sur service-public.gouv.fr ; [échange de cartes et éléments endommagés](https://support.pokemon.com/hc/fr/articles/360001000654), [cartes endommagées](https://support.pokemon.com/hc/fr/articles/360001024514) et [cartes à code](https://support.pokemon.com/hc/fr/articles/6488400519444) sur support.pokemon.com. Cet article résume ces pages et ne remplace pas un conseil juridique.*
+*Pages relevées le 22 décembre 2026 : [garantie légale de conformité](https://www.service-public.gouv.fr/particuliers/vosdroits/F11094) (vérifiée le 17 août 2026), [droit de rétractation](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485) (vérifiée le 1ᵉʳ janvier 2026) et [règles des soldes, pour le retour en magasin](https://entreprendre.service-public.gouv.fr/vosdroits/F24037) (vérifiée le 21 janvier 2026) sur service-public.gouv.fr ; [échange de cartes et éléments endommagés](https://support.pokemon.com/hc/fr/articles/360001000654), [cartes endommagées](https://support.pokemon.com/hc/fr/articles/360001024514) et [cartes à code](https://support.pokemon.com/hc/fr/articles/6488400519444) sur support.pokemon.com. Cet article résume ces pages et ne remplace pas un conseil juridique.*

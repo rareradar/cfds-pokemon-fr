@@ -76,7 +76,7 @@ Les Packs Récompense de la Série 10 contiennent six cartes, tirées d'une sél
 
 <figure class="illustration">
   <img src="{{ '/assets/images/posts/calendrier-pokemon-tcg-2027-confirme/packs-recompense-serie-10.webp' | relative_url }}"
-       alt="Pack Récompense Play! Pokémon Série 10, pochette jaune marquée « 6 cartes à jouer supplémentaires, interdit à la vente », à côté des cartes françaises Méga-Darkrai-ex, Branette, Méga-Amphinobi-ex et Sinistrail portant le logo Play! Pokémon"
+       alt="Pack Récompense Play! Pokémon Série 10, pochette jaune marquée « 6 cartes à jouer supplémentaires, interdit à la vente », à côté des cartes françaises Méga-Darkrai-ex, Branette, Méga-Amphinobi-ex et Alakazam portant le logo Play! Pokémon"
        width="1200" height="670"
        loading="lazy" decoding="async">
   <figcaption class="illustration__caption"><strong>Packs Récompense – Série 10</strong> · à partir du 1ᵉʳ janvier 2027 · visuel de pokemon.com/fr · © The Pokémon Company International</figcaption>
@@ -127,7 +127,7 @@ Une date japonaise ne donne pas la date française. L'écart entre les deux, ext
 Sur quatre points, les pages officielles ne disent rien au 22 décembre :
 
 - **La rotation 2027 du format Standard.** Aucune annonce n'est parue. Quelle [marque de régulation](/2026/lire-carte-pokemon-numero-rarete-marque-regulation/) sortira du format, et à quelle date, personne ne peut l'écrire aujourd'hui.
-- **Les produits de Poings Fluides.** L'éditeur n'a publié ni la liste des coffrets ni leur contenu, et son annonce du 19 novembre promet de « nouvelles informations » sans les dater.
+- **Les produits de Poings Fluides.** Le communiqué du 19 novembre cite seulement « les boosters, les Coffrets Dresseur d'élite et diverses collections ». L'éditeur n'a publié ni la liste de ces produits ni leur contenu, et son annonce du même jour sur pokemon.com/fr promet de « nouvelles informations » sans les dater.
 - **Une page « produits de janvier 2027 »** comme pokemon.com/fr en publie certains mois : il n'y en a pas.
 - **Le nom et la date de l'extension qui suivra Poings Fluides.**
 
