@@ -35,6 +35,7 @@ _cfds:
     - "https://help.cardmarket.com/fr/postal-investigations"
     - "https://help.cardmarket.com/fr/SellerRating"
     - "https://help.cardmarket.com/fr/support-tickets"
+    - "https://help.cardmarket.com/fr/CardCondition"
     - "https://images.ctfassets.net/pjhgqryi6myh/4x6eytomv5Qo5zhNGADR3R/45d2a3ad50333ce5921bf12c9bd790d4/Charizard_bs4.png"
     - "https://images.ctfassets.net/pjhgqryi6myh/6pompTA3rDs9mMABFDSSJq/6c00be57d77b26477193d6c48d8e9247/Language_side_by_side.png"
     - "https://images.ctfassets.net/pjhgqryi6myh/4Ez9bvqLcsZ3JkfHBjykcV/6af9d6cbd5efadfbdb6593a108d5d302/Trustee_Service_French.png"
@@ -50,13 +51,13 @@ Ce qui suit vient des pages d'aide de Cardmarket, relues le 22 décembre 2026. A
 
 ## Trouver la bonne fiche : le nom ne suffit pas
 
-Cardmarket le dit lui-même : chercher « Pikachu » ne mène nulle part, parce qu'un même Pokémon figure sur des dizaines de cartes. Dans la seule extension Méga-Évolution, trois cartes s'appellent Méga-Florizarre ex.
+Cardmarket le dit lui-même : chercher « Pikachu » ne mène nulle part, parce qu'un même Pokémon figure sur des dizaines de cartes. Dans la seule extension Méga-Évolution, trois cartes s'appellent Méga-Florizarre-ex.
 
 <figure class="illustration">
   <div style="display:grid; grid-template-columns:repeat(3, minmax(88px,1fr)); gap:0.6rem; justify-items:center; align-items:start; max-width:620px; margin:0 auto;">
     <div style="text-align:center;">
       <img src="{{ '/assets/images/posts/acheter-carte-pokemon-cardmarket-debutant/mega-florizarre-ex-003-132.webp' | relative_url }}"
-           alt="Carte française Méga-Florizarre ex, 380 PV, numéro 003/132, extension Méga-Évolution, illustration cadrée de 5ban Graphics"
+           alt="Carte française Méga-Florizarre-ex, 380 PV, numéro 003/132, extension Méga-Évolution, illustration cadrée de 5ban Graphics"
            width="480" height="660"
            loading="lazy" decoding="async"
            style="width:100%; max-width:200px; height:auto; border-radius:6px;">
@@ -64,7 +65,7 @@ Cardmarket le dit lui-même : chercher « Pikachu » ne mène nulle part, parce 
     </div>
     <div style="text-align:center;">
       <img src="{{ '/assets/images/posts/acheter-carte-pokemon-cardmarket-debutant/mega-florizarre-ex-155-132.webp' | relative_url }}"
-           alt="Carte française Méga-Florizarre ex, 380 PV, numéro 155/132, extension Méga-Évolution, illustration pleine carte de 5ban Graphics"
+           alt="Carte française Méga-Florizarre-ex, 380 PV, numéro 155/132, extension Méga-Évolution, illustration pleine carte de 5ban Graphics"
            width="480" height="660"
            loading="lazy" decoding="async"
            style="width:100%; max-width:200px; height:auto; border-radius:6px;">
@@ -72,14 +73,14 @@ Cardmarket le dit lui-même : chercher « Pikachu » ne mène nulle part, parce 
     </div>
     <div style="text-align:center;">
       <img src="{{ '/assets/images/posts/acheter-carte-pokemon-cardmarket-debutant/mega-florizarre-ex-177-132.webp' | relative_url }}"
-           alt="Carte française Méga-Florizarre ex, 380 PV, numéro 177/132, extension Méga-Évolution, illustration pleine carte de mashu"
+           alt="Carte française Méga-Florizarre-ex, 380 PV, numéro 177/132, extension Méga-Évolution, illustration pleine carte de mashu"
            width="480" height="660"
            loading="lazy" decoding="async"
            style="width:100%; max-width:200px; height:auto; border-radius:6px;">
       <p style="font-family:'JetBrains Mono', monospace; font-size:9px; color:#9b9789; letter-spacing:1.2px; margin-top:0.4rem;">MEG 177/132</p>
     </div>
   </div>
-  <figcaption class="illustration__caption"><strong>Un nom, trois cartes</strong> · Méga-Florizarre ex, extension Méga-Évolution, visuels officiels · © The Pokémon Company / Creatures / Nintendo</figcaption>
+  <figcaption class="illustration__caption"><strong>Un nom, trois cartes</strong> · Méga-Florizarre-ex, extension Méga-Évolution, visuels officiels · © The Pokémon Company / Creatures / Nintendo</figcaption>
 </figure>
 
 Même talent, même attaque, mêmes 380 PV : à l'illustration près, c'est le numéro en bas à gauche qui les sépare. Où le lire, avec le code d'[extension](/2026/glossaire-pokemon-vocabulaire-collectionneur/#extension) et le code de langue, est expliqué dans [lire une carte Pokémon](/2026/lire-carte-pokemon-numero-rarete-marque-regulation/).
@@ -87,7 +88,7 @@ Même talent, même attaque, mêmes 380 PV : à l'illustration près, c'est le n
 Pour la recherche, l'[aide consacrée aux cartes Pokémon](https://help.cardmarket.com/fr/finding-and-listing-pokemon-cards) donne deux méthodes :
 
 - **Le numéro de collection.** Cardmarket prend l'exemple « Dracaufeu bs4 », soit le nom suivi du code de l'extension et du numéro. La recherche accepte les espaces et les tirets, et elle renvoie aussi des résultats sur une saisie partielle, moins précis d'après la page.
-- **Le nom d'une attaque.** Quand le numéro est illisible, taper l'attaque imprimée sur la carte, seule ou avec le nom du Pokémon, mène à la fiche.
+- **Le nom d'une attaque.** Quand on ne connaît pas le numéro, taper l'attaque imprimée sur la carte, seule ou avec le nom du Pokémon, mène à la fiche.
 
 <figure class="illustration">
   <img src="{{ '/assets/images/posts/acheter-carte-pokemon-cardmarket-debutant/recherche-numero-dracaufeu-bs4.webp' | relative_url }}"
@@ -213,7 +214,7 @@ Le type de vendeur change la suite :
 | Remboursement | Valeur des articles retournés, frais de livraison compris le cas échéant | Selon l'accord trouvé avec le vendeur |
 | Rôle de Cardmarket | Un bouton sur la page de l'envoi. Le site n'intervient pas dans le traitement | Le support, en dernier recours |
 
-Pour un colis arrivé abîmé ou vide, la [page sur les envois suivis](https://help.cardmarket.com/fr/postal-investigations) ajoute trois consignes : garder l'emballage et son contenu, photographier les dégâts et déposer une réclamation auprès de la poste dans la semaine. Le vendeur doit en déposer une de son côté.
+Pour un colis arrivé abîmé, la [page sur les envois suivis](https://help.cardmarket.com/fr/postal-investigations) ajoute trois consignes : garder l'emballage et son contenu, photographier les dégâts et déposer une réclamation auprès de la poste dans la semaine. Pour un colis livré vide, l'acheteur le signale au transporteur à la livraison et dépose la même réclamation. Dans les deux cas, le vendeur doit en déposer une de son côté.
 
 Une carte qui paraît fausse relève d'une autre procédure, décrite dans [vérifier l'authenticité d'une carte Pokémon](/2026/verifier-authenticite-carte-pokemon-sans-loupe-uv/).
 

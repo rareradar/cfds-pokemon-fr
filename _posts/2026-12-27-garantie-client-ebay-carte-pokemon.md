@@ -32,7 +32,7 @@ _cfds:
     - "https://commons.wikimedia.org/wiki/File:Pokemon_collection.jpg"
 byline_kind: data
 ---
-Les étrennes de Noël sont parties dans une carte Pokémon achetée sur eBay, le paiement est passé, et il ne reste qu'à attendre l'enveloppe. Si elle n'arrive pas, ou si la carte n'est pas celle de l'annonce, eBay applique un règlement appelé Garantie client, dont tous les délais sont comptés à partir de la date de livraison.
+Les étrennes de Noël sont parties dans une carte Pokémon achetée sur eBay, le paiement est passé, et il ne reste qu'à attendre l'enveloppe. Si elle n'arrive pas, ou si la carte n'est pas celle de l'annonce, eBay applique un règlement appelé Garantie client, dont les délais pour signaler un problème sont comptés à partir de la date de livraison.
 
 **RareRadar est rémunéré par eBay.** Les liens marqués « lien partenaire » rapportent une commission au site quand un achat suit le clic, sans surcoût pour l'acheteur. Cet article décrit donc la garantie d'une entreprise qui nous paie : il s'en tient à ce qu'eBay a écrit, cité entre guillemets, et renvoie à la page d'origine pour chaque point. Le règlement n'affiche pas de date de mise à jour, il a été relevé en entier le 22 décembre 2026.
 
@@ -55,14 +55,14 @@ Deux conditions tiennent au paiement. L'achat doit être fait et payé sur eBay.
 
 ## Les délais, mot à mot
 
-eBay compte les délais de l'acheteur en jours calendaires et ceux du vendeur en jours ouvrés.
+eBay compte en jours calendaires le délai pour signaler un problème ou contester sa décision, et en jours ouvrés les étapes intermédiaires.
 
 | Situation | Ce que fait l'acheteur | Délai écrit par eBay |
 |---|---|---|
 | La carte n'arrive pas | Signaler un objet non reçu | Au plus tôt « une fois que la date de livraison/de remise en mains propres estimée ou réelle est passée », au plus tard « 30 jours calendaires suivant la date de livraison/de remise en mains propres estimée ou réelle » |
 | La carte ne correspond pas à l'annonce | Créer une demande de retour | « Jusqu'à 30 jours calendaires après la date de livraison estimée ou réelle ou pendant la période de retour spécifiée par le vendeur, selon le délai le plus long » |
 | Le vendeur doit répondre | Attendre sa réponse | « 3 jours ouvrés après la date du signalement » (objet non reçu), « jusqu'à 3 jours ouvrés après la date de la demande » (retour) |
-| Le vendeur ne répond pas, ou aucun accord | Demander à eBay d'intervenir | Au plus tôt « 3 jours ouvrés après la date du signalement », au plus tard « dans un délai de 21 jours ouvrés après la date du signalement » |
+| Le vendeur ne répond pas, ou aucun accord | Demander à eBay d'intervenir | Objet non reçu : au plus tôt « 3 jours ouvrés après la date du signalement », au plus tard « dans un délai de 21 jours ouvrés après la date du signalement ». Retour : « jusqu'à 21 jours ouvrés après la date de la demande, si le vendeur n'a jamais répondu » |
 | La décision d'eBay est contestée | Soumettre une contestation | « Dans les 30 jours calendaires suivant la décision d'eBay » |
 
 Reste à savoir de quelle date on part. Si le suivi montre une livraison avant la date estimée, c'est la date réelle qui compte. Si le suivi montre une livraison plus tardive, ou s'il n'y a pas de suivi du tout, c'est la date de livraison estimée, définie comme la « dernière date de la période de livraison estimée indiquée à l'acheteur lors de la finalisation de l'achat ». Elle se retrouve dans l'historique des achats.
@@ -80,7 +80,7 @@ La [page d'aide « objet non reçu »](https://www.ebay.fr/help/buying/returns-r
 La garantie ne joue pas dans plusieurs situations que le règlement liste une à une :
 
 - l'acheteur a donné une adresse « non valide ou incorrecte » au moment de payer ;
-- il a refusé la livraison, ou il « n'était pas à son domicile pour accepter la livraison » ;
+- il a refusé la livraison, sauf si l'envoi arrivait avec un affranchissement insuffisant, ou il « n'était pas à son domicile pour accepter la livraison » ;
 - il a été prévenu que le colis attendait en point de retrait et ne l'a pas retiré dans le délai ;
 - l'objet a été remis en mains propres à un tiers pour son compte ;
 - il est passé par un service de réexpédition tiers ;
@@ -92,7 +92,7 @@ Pour une carte achetée à un vendeur étranger, le règlement précise que la g
 
 La demande se crée depuis l'Historique des achats, avec « Renvoyer cet objet » et le motif du retour. D'après la [page d'aide sur les retours](https://www.ebay.fr/help/buying/returns-refunds/return-item-refund?id=4041), un objet endommagé, cassé ou défectueux exige au moins une photo des défauts, dix au maximum. Photographier la carte et son emballage à l'ouverture, avant de la manipuler, fournit ces preuves.{% assign pe = site.posts | where: "slug", "etat-carte-pokemon-mint-near-mint-excellent" | first %}{% if pe %} Les défauts qui séparent un état d'un autre sont décrits dans [l'article sur l'état d'une carte]({{ pe.url | relative_url }}).{% endif %}
 
-Le vendeur a trois jours ouvrés pour répondre, et sa réponse peut prendre plusieurs formes : retour et remboursement intégral, remboursement partiel en gardant la carte, ou remplacement. Quand l'objet est renvoyé pour non-conformité, le règlement met les frais de retour à la charge du vendeur, qui doit rembourser « jusqu'à 2 jours ouvrés après avoir reçu l'objet renvoyé ».
+Le vendeur a trois jours ouvrés pour répondre, et sa réponse peut prendre plusieurs formes : retour et remboursement intégral, remboursement partiel en gardant la carte, ou remplacement. Quand l'objet est renvoyé pour non-conformité, le règlement met les frais de retour à la charge du vendeur, qui doit rembourser « jusqu'à 2 jours ouvrés après avoir reçu l'objet renvoyé ». La page d'aide, elle, annonce à l'acheteur un remboursement « dans les 3 jours ouvrés suivant la livraison de l'objet au vendeur » : entre les deux textes, c'est le plus long qu'il vaut mieux retenir avant de relancer.
 
 Côté acheteur, le retour a ses propres règles :
 
