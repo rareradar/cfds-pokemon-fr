@@ -279,6 +279,7 @@ sitemap: false
       <div class="pl-ebay__body">
         <h2 class="pl-ebay__title">Tu cherches une carte précise ?</h2>
         <p class="pl-ebay__desc">Les cartes à l'unité — japonaises, coréennes, vintages, graded — se trouvent souvent sur eBay.</p>
+        <p class="pl-ebay__desc">Lien partenaire&nbsp;: on touche une commission si tu achètes, sans surcoût pour toi.</p>
       </div>
       <a class="pl-ebay__btn"
          href="https://www.ebay.fr/sch/i.html?_nkw=pokemon+tcg&amp;campid=5339154295&amp;customid=pokelatic-hub-singles"
