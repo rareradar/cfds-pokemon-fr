@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Méthode rareradar"
+title: "Comment RareRadar vérifie ses articles"
+titre_seul: true
 description: "Comment on analyse les cartes, fixe les cotes et choisit les accessoires recommandés."
 permalink: /methode/
 ---

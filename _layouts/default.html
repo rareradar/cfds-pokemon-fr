@@ -52,7 +52,7 @@
     {%- assign _seo_tail = _seo_head[1] | split: '</script>' %}
   {{ _seo_head[0] }}{{ _seo_tail[1] }}
   {%- else %}
-  {%- if page.url == '/' %}
+  {%- if page.titre_seul %}
   <title>{{ page.title | escape_once }}</title>
   {% seo title=false %}
   {%- else %}

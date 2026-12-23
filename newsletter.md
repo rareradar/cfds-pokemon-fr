@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Newsletter RareRadar — nouveaux articles cartes Pokémon par email"
+title: "Newsletter : les nouveaux articles par e-mail"
 description: "Reçois par email les nouveaux dossiers RareRadar sur les cartes Pokémon TCG : authenticité, conservation, sorties ère Méga. Cadence libre, pas de spam, désinscription en 1 clic."
 permalink: /newsletter/
 ---
