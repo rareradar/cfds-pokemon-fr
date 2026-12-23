@@ -107,16 +107,14 @@ sitemap: false
     <h2 class="pl-section__title">Notre setup TCG <span class="pl-section__count">03</span></h2>
     <p class="pl-section__intro">
       Le matériel qu'on utilise vraiment sur le canapé pour protéger, ranger
-      et filmer la collection. Les liens vers Amazon France sont des liens
-      partenaires&nbsp;: le prix reste identique pour vous —
-      <a href="{{ '/disclosure/' | relative_url }}">détails transparence</a>.
+      et filmer la collection.
     </p>
 
     <div class="pl-setup">
       <div class="pl-setup__card pl-setup__card--y">
         <div class="pl-setup__head">
           <span class="pl-setup__emoji">🛡️</span>
-          <span class="pl-setup__tag">Testé · Sponsorisé</span>
+          <span class="pl-setup__tag">Testé</span>
         </div>
         <h3 class="pl-setup__title">Protection</h3>
         <p class="pl-setup__sub">Sleeves &amp; toploaders</p>
@@ -130,7 +128,7 @@ sitemap: false
       <div class="pl-setup__card pl-setup__card--b">
         <div class="pl-setup__head">
           <span class="pl-setup__emoji">📁</span>
-          <span class="pl-setup__tag">Tous les jours · Sponsorisé</span>
+          <span class="pl-setup__tag">Tous les jours</span>
         </div>
         <h3 class="pl-setup__title">Rangement</h3>
         <p class="pl-setup__sub">Classeurs Ultimate Guard</p>
@@ -138,13 +136,12 @@ sitemap: false
           <li><strong>Ultimate Guard FlexXfolio</strong><span class="pl-setup__hint">9-pocket · 360 cartes</span><a href="https://www.amazon.fr/dp/B009VEI2T2?ascsubtag=pokelatic-hub-classeur-ug-std" rel="noopener noreferrer nofollow" target="_blank" aria-label="Lien vers Amazon France"><span aria-hidden="true">🛒</span> Amazon →</a></li>
           <li><strong>Classeur zippé</strong><span class="pl-setup__hint">Deoyibu · fermeture éclair</span><a href="https://www.amazon.fr/dp/B0DXPVXNQQ?ascsubtag=pokelatic-hub-classeur-zip" rel="noopener noreferrer nofollow" target="_blank" aria-label="Lien vers Amazon France"><span aria-hidden="true">🛒</span> Amazon →</a></li>
         </ul>
-        <p class="pl-setup__more">📰 <a href="{{ '/2026/top-5-classeurs-pokemon-2026-comparatif-ultra-pro-uni-keep-v/' | relative_url }}">Comparatif classeurs 2026</a></p>
       </div>
 
       <div class="pl-setup__card pl-setup__card--r">
         <div class="pl-setup__head">
           <span class="pl-setup__emoji">🎙️</span>
-          <span class="pl-setup__tag">Setup vidéo · Sponsorisé</span>
+          <span class="pl-setup__tag">Setup vidéo</span>
         </div>
         <h3 class="pl-setup__title">Tournage</h3>
         <p class="pl-setup__sub">Micro Lavalier iPhone</p>
