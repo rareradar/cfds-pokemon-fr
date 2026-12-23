@@ -167,10 +167,9 @@ sitemap: false
 
   <!-- =================== PARTENAIRES =================== -->
   <section class="pl-section">
-    <h2 class="pl-section__title">Nos partenaires <span class="pl-section__count">02</span></h2>
+    <h2 class="pl-section__title">Notre partenaire</h2>
     <p class="pl-section__intro">
-      Une boutique qui nous fournit l'essentiel des boosters asiatiques,
-      et le site éditorial qui creuse les raretés.
+      La boutique qui nous fournit l'essentiel des boosters asiatiques.
     </p>
 
     <div class="pl-partners">
@@ -185,25 +184,6 @@ sitemap: false
           </div>
           <p class="pl-partner__desc">Boutique TCG asiatique. Pokémon coréen · japonais · chinois. Lives TikTok du lundi au vendredi à 21h.</p>
           <span class="pl-partner__link">poke-korean.fr →</span>
-        </div>
-      </a>
-
-      <a class="pl-partner" href="{{ '/' | relative_url }}">
-        <div class="pl-partner__visual pl-partner__visual--radar">
-          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" stroke-width="2" opacity="0.3"/>
-            <circle cx="50" cy="50" r="28" fill="none" stroke="currentColor" stroke-width="2" opacity="0.5"/>
-            <circle cx="50" cy="50" r="16" fill="none" stroke="currentColor" stroke-width="2" opacity="0.8"/>
-            <circle cx="50" cy="50" r="5" fill="currentColor"/>
-          </svg>
-        </div>
-        <div class="pl-partner__body">
-          <div class="pl-partner__row">
-            <h3 class="pl-partner__name">RareRadar</h3>
-            <span class="pl-partner__country">📰 FR · Éditorial</span>
-          </div>
-          <p class="pl-partner__desc">Reviews &amp; guides TCG Pokémon FR. Raretés, conservation, grading, analyses de sets.</p>
-          <span class="pl-partner__link">rareradar.fr →</span>
         </div>
       </a>
     </div>
