@@ -1,192 +1,106 @@
 ---
 layout: default
 title: À propos
-description: RareRadar — guides et dossiers éditoriaux indépendants sur les cartes Pokémon TCG, pour collectionneurs francophones adultes.
+description: "Ce que publie RareRadar sur les cartes Pokémon, comment les informations sont vérifiées, qui édite le site et ce qui le finance."
 permalink: /about/
 ---
 
 <div class="shell">
   <section class="article">
 
-    <figure class="article__cover">
-      <img src="{{ '/assets/images/about/cover.png' | relative_url }}"
-           alt="RareRadar — note méta À propos"
-           loading="eager" decoding="async">
-    </figure>
-
     <header class="article__head">
       <div class="article__eyebrow">
-        <span class="eyebrow">Note</span>
-        <span class="eyebrow">Mai 2026 →</span>
+        <span class="eyebrow">En ligne depuis mai 2026</span>
       </div>
-      <h1 class="article__title h-1">À propos.</h1>
+      <h1 class="article__title h-1">À propos de RareRadar</h1>
       <p class="article__dek lede">
-        Dossiers longs, comparatifs honnêtes et méthodes de conservation pour
-        les collectionneurs adultes qui veulent autre chose que des unboxings
-        criards et des affiliations déguisées.
+        RareRadar suit les sorties du JCC Pokémon en France et publie des guides
+        pour les collectionneurs adultes. Cette page explique d'où viennent les
+        informations, qui édite le site et ce qui le finance.
       </p>
     </header>
 
     <div class="prose">
 
-<h2>La ligne éditoriale</h2>
+<h2>Ce que tu trouveras ici</h2>
 
-<p>RareRadar suit les sorties du JCC Pokémon en France&nbsp;: ce qui sort
-et quand, ce que contient chaque produit, et ce que la version japonaise
-d'une extension laisse prévoir pour la nôtre. Autour de ce suivi, des
-guides pour décider quoi faire de ses cartes (les estimer, juger leur
-état, les faire grader ou non) et pour les ranger sans les abîmer. Le site
-s'adresse aux collectionneurs adultes.</p>
+<p>Les fiches de sortie donnent la date, les produits et les cartes montrées
+par l'éditeur, avec ce que la version japonaise laisse prévoir pour la nôtre.
+Tu peux commencer par celles du
+<a href="{% post_url 2026-07-01-set-pokemon-30-ans-2026-produits-dates-cartes %}">set 30ᵉ Anniversaire</a>
+et de <a href="{% post_url 2026-12-03-poings-fluides-cartes %}">Poings Fluides</a>.
+La <a href="{% post_url 2026-12-07-extensions-mega-evolution-ordre-equivalent-japonais %}">liste des extensions Méga-Évolution</a>
+les remet dans l'ordre.</p>
 
-<p>La règle de base&nbsp;: on n'écrit que ce qu'une source vérifiable
-confirme, en priorité l'éditeur lui-même (pokemon.com/fr, et
-pokemon-card.com pour le Japon). Une rumeur ne devient pas une date. Un
-prix de marché est donné comme un relevé, avec sa date et sa source,
-jamais comme la valeur d'une carte. Les tarifs de grading ne sont pas
-recopiés, ils changent trop souvent&nbsp;: on renvoie à la page officielle.
-Pas de «&nbsp;10 cartes les plus chères&nbsp;» reprises d'une vidéo, pas
-de pronostic de cote.</p>
+<p>Les guides aident à décider quoi faire d'une carte&nbsp;:
+<a href="{% post_url 2026-12-11-combien-vaut-ma-carte-pokemon %}">estimer sa valeur</a>,
+<a href="{% post_url 2026-12-15-etat-carte-pokemon-mint-near-mint-excellent %}">juger son état</a>,
+<a href="{% post_url 2026-12-17-faire-grader-cartes-pokemon-france-psa-europe %}">la faire grader ou non</a>,
+<a href="{% post_url 2026-05-21-conserver-cartes-pokemon-long-terme-humidite-lumiere-tempera %}">la conserver sans l'abîmer</a>.
+Si un mot t'échappe, il est sans doute dans le
+<a href="{% post_url 2026-12-09-glossaire-pokemon-vocabulaire-collectionneur %}">glossaire</a>.</p>
 
-<h2>Comment les articles sont produits</h2>
+<figure class="illustration">
+  <img src="{{ '/assets/images/posts/rareradar-launch-mosaique.webp' | relative_url }}"
+       alt="Six couvertures d'articles RareRadar : cadeaux de Noël, Poings Fluides, promos Play! Pokémon Stores, extensions Méga-Évolution, glossaire et valeur d'une carte"
+       width="972" height="894" loading="lazy">
+  <figcaption class="illustration__caption"><strong>Six articles de décembre 2026</strong> · le badge (Commun, Unco, AR, FA, ALT) est un clin d'œil aux raretés du jeu, pas un classement</figcaption>
+</figure>
 
-<p>Les articles compilent des sources publiques&nbsp;: annonces et
-communiqués de The Pokémon Company, base de cartes officielle japonaise,
-Pokécardex, TCGdex et, pour les prix, les ventes terminées des places de
-marché. Aucun article ne repose sur un produit testé en main, et aucun ne
-le prétend. Chaque fiche de sortie indique la date de son dernier relevé
-et est mise à jour quand l'éditeur publie quelque chose de nouveau.</p>
+<h2>D'où viennent les informations</h2>
 
-<p>Si vous trouvez une erreur factuelle, c'est qu'elle est passée à
-travers les mailles. L'adresse <a href="mailto:contact@rareradar.fr">contact@rareradar.fr</a>
-sert à les remonter — c'est explicitement souhaité.</p>
+<p>On n'écrit que ce qu'une source vérifiable confirme. L'éditeur passe en
+premier, avec <a href="https://www.pokemon.com/fr" rel="noopener">pokemon.com/fr</a>
+pour la France et <a href="https://www.pokemon-card.com/" rel="noopener">pokemon-card.com</a>
+pour le Japon. Viennent ensuite
+<a href="https://www.pokecardex.com/" rel="noopener">Pokécardex</a> et
+<a href="https://tcgdex.dev/" rel="noopener">TCGdex</a> pour les listes de
+cartes, puis les fiches des fabricants pour les accessoires. Les sources sont
+citées dans chaque article.</p>
 
-<h2>Comment le site est financé</h2>
+<p>Aucun article ne repose sur un produit testé en main, et aucun ne le
+prétend. Une rumeur ne devient pas une date. Un prix est donné comme un
+relevé, avec sa source, et pas comme la valeur définitive d'une carte. Pour le
+grading, on renvoie aux tarifs officiels parce qu'ils changent trop souvent
+pour être recopiés ici.</p>
 
-<p>Le site participe au programme <strong>eBay Partner Network</strong>
-(campagne <code>5339154295</code>). Les boutons «&nbsp;Voir sur
-eBay&nbsp;» sont des liens partenaires&nbsp;: si vous achetez après un
-clic, RareRadar touche une commission, sans surcoût pour vous. Les derniers
-liens Amazon, sur la page Poke-Latic, ne rapportent rien au site.</p>
+<p>Les fiches de sortie indiquent la date de leur dernier relevé et sont
+reprises quand l'éditeur publie du nouveau.</p>
 
-<p>Cette commission couvre l'hébergement et le temps passé à vérifier.
-Elle ne décide pas du contenu&nbsp;: quand un produit ou une boutique sert
-mieux le lecteur sans rien rapporter (Cardmarket, l'éditeur, une boutique
-spécialisée), c'est là qu'on renvoie.</p>
+<h2>Qui édite le site</h2>
 
-<h2>Le badge de «&nbsp;rareté&nbsp;»</h2>
+<p>RareRadar est un projet éditorial individuel et indépendant, signé
+«&nbsp;RareRadar Lab&nbsp;». Il n'est affilié ni à The Pokémon Company, ni à
+Nintendo. Les informations légales sur l'éditeur et
+l'hébergeur sont dans les <a href="/mentions-legales/">mentions légales</a>.</p>
 
-<p>Chaque article porte un badge inspiré des raretés du jeu&nbsp;: Commun,
-Unco, AR, FA, ALT. C'est un clin d'œil et un repère visuel dans la liste.
-Il ne classe pas les articles par importance&nbsp;: tous passent la même
-vérification.</p>
+<h2>Ce qui finance le site</h2>
 
-<h2>Indépendance</h2>
+<p>Le seul revenu vient d'eBay Partner Network. Si tu achètes après avoir
+cliqué sur un lien eBay partenaire, RareRadar touche une commission et tu paies
+le même prix. Ces liens sont signalés dans les articles, et leur adresse
+contient <code>campid=</code>.</p>
 
-<p>Aucun contenu de RareRadar n'est commandité. Les marques mentionnées
-(Ultra Pro, Vault X, Dragon Shield, etc.) ne paient pas pour
-apparaître&nbsp;: elles sont citées parce qu'elles dominent les
-catégories couvertes. Le seul levier économique du site est
-l'affiliation, signalée en clair sur chaque lien concerné.</p>
+<p>Aucun article n'est commandité et aucune marque ne paie pour être citée.
+Quand la bonne adresse ne rapporte rien au site, comme Cardmarket ou une
+boutique spécialisée, on y renvoie quand même. Le détail est sur la page
+<a href="/disclosure/">Transparence</a>.</p>
 
-<h2>Mentions légales</h2>
+<h2>Tes données</h2>
 
-<h3>Éditeur</h3>
+<p>Il n'y a ni publicité ni compte à créer. La mesure d'audience passe par
+Cloudflare Web Analytics, et ton adresse e-mail n'est demandée que si tu
+t'inscris à la newsletter. Comme sur tout site, quelques prestataires
+techniques voient passer ton adresse IP&nbsp;: la
+<a href="/confidentialite/">politique de confidentialité</a> dit lesquels et
+pourquoi.</p>
 
-<p>rareradar.fr est édité à titre <strong>personnel et non-professionnel</strong>
-sous le pseudonyme éditorial «&nbsp;<strong>RareRadar Lab</strong>&nbsp;».
-La byline «&nbsp;RareRadar Lab&nbsp;» couvre l'ensemble des contenus
-publiés sur le site, sauf mention contraire explicite d'un auteur invité.</p>
+<h2>Signaler une erreur</h2>
 
-<p>Conformément à l'article 6-III-2° de la loi pour la confiance dans
-l'économie numérique (LCEN n°&nbsp;2004-575 du 21 juin 2004), l'éditeur
-a choisi de conserver l'anonymat vis-à-vis du public. Son identité civile
-complète a été communiquée à l'hébergeur du site et reste
-<strong>divulgable à toute autorité judiciaire compétente sur
-réquisition</strong>.</p>
-
-<p>Le site basculera en régime d'éditeur professionnel — avec publication
-du numéro SIRET et des mentions complètes correspondantes — dès le
-franchissement des seuils de chiffre d'affaires du régime micro-BIC pour
-activité commerciale.</p>
-
-<p>Directeur de la publication&nbsp;: RareRadar Lab.</p>
-
-<h3>Hébergeur</h3>
-
-<p>Conformément à l'article 6-III-1° de la LCEN, l'hébergeur du site
-est&nbsp;:</p>
-
-<p>
-<strong>GitHub, Inc.</strong> (filiale de Microsoft Corporation)<br>
-88 Colin P Kelly Jr Street<br>
-San Francisco, CA 94107<br>
-États-Unis<br>
-Service&nbsp;: GitHub Pages — <a href="https://pages.github.com/" rel="noopener">pages.github.com</a>
-</p>
-
-<p>Le site est servi via le réseau de distribution de contenu (CDN)
-<strong>Cloudflare, Inc.</strong> (101 Townsend St, San Francisco, CA
-94107, USA), qui assure la mise en cache et la protection du trafic.
-Cloudflare agit en qualité de prestataire technique de distribution,
-pas d'hébergeur au sens de la LCEN.</p>
-
-<h3>Données personnelles &amp; cookies</h3>
-
-<p>rareradar.fr mesure son audience avec <strong>Cloudflare Web
-Analytics</strong>. Cet outil agrège des données de trafic sans poser
-de cookie, sans empreinte navigateur (<em>fingerprinting</em>) et sans
-identifiant publicitaire. Aucun tracker tiers, aucun pixel publicitaire,
-aucun script de régie n'est chargé sur le site.</p>
-
-<p><strong>Base légale</strong>&nbsp;: intérêt légitime de l'éditeur à
-mesurer l'audience de son site (RGPD art. 6-1-f), la mesure étant
-strictement anonyme et agrégée. Aucun consentement n'est requis dans la
-mesure où aucune donnée personnelle identifiante n'est collectée côté
-analytics.</p>
-
-<p><strong>Cookies déposés</strong>&nbsp;: aucun cookie de mesure
-d'audience, aucun cookie publicitaire. Les seuls cookies éventuellement
-présents sont des cookies techniques posés par Cloudflare pour la
-sécurité du trafic (challenge anti-bot, équivalent CAPTCHA),
-strictement nécessaires au fonctionnement du site et exemptés de
-consentement.</p>
-
-<p><strong>Liens sortants</strong>&nbsp;: les clics sur les boutons
-«&nbsp;Voir sur Amazon&nbsp;» et «&nbsp;Voir sur eBay&nbsp;» quittent
-rareradar.fr et entrent dans le périmètre des politiques de
-confidentialité d'Amazon et d'eBay, qui leur sont propres.</p>
-
-<p><strong>Droits RGPD</strong> — accès, rectification, effacement,
-opposition, portabilité&nbsp;: une demande écrite à
-<a href="mailto:contact@rareradar.fr">contact@rareradar.fr</a> est
-traitée sous 30&nbsp;jours. Une réclamation peut être adressée à la
-CNIL&nbsp;: <a href="https://www.cnil.fr/fr/plaintes" rel="noopener">cnil.fr/fr/plaintes</a>.</p>
-
-<h3>Sources &amp; méthodologie</h3>
-
-<p>Les données de prix, raretés, codes de set et illustrations citées
-s'appuient principalement sur&nbsp;:
-<a href="https://www.pokecardex.com/" rel="noopener">Pokécardex</a>,
-<a href="https://tcgdex.dev/" rel="noopener">TCGdex</a>, les
-communiqués officiels de
-<a href="https://www.pokemon.com/fr" rel="noopener">The Pokémon
-Company</a> et les listings marchands consultés à la date de publication
-de chaque article.</p>
-
-<p>La méthode de collecte, les seuils de tolérance sur les écarts de
-prix et les règles de mise à jour sont détaillés sur la page
-<a href="/methode/"><strong>Méthode</strong></a>. Toute erreur
-factuelle signalée par mail est corrigée sous 72&nbsp;heures, avec
-mention de la correction en bas d'article quand elle est substantielle.</p>
-
-<h2>Contact</h2>
-
-<p>Pour signaler une erreur, suggérer un sujet, exercer un droit RGPD
-ou commenter une recommandation&nbsp;:
-<a href="mailto:contact@rareradar.fr"><strong>contact@rareradar.fr</strong></a>.</p>
-
-<p>Le flux <a href="/feed.xml">RSS</a> est en place pour suivre les
-nouvelles publications.</p>
+<p>Écris à <a href="mailto:contact@rareradar.fr"><strong>contact@rareradar.fr</strong></a>
+avec l'adresse de l'article et le passage concerné. C'est aussi la bonne
+adresse pour proposer un sujet. Pour suivre les nouveaux articles, il y a la
+<a href="/newsletter/">newsletter</a> et le <a href="/feed.xml">flux RSS</a>.</p>
 
     </div>
   </section>

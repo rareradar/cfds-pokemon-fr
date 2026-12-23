@@ -3,7 +3,7 @@ layout: post
 title: "Pokémon 30ᵉ Anniversaire : y aura-t-il une réimpression ? Ce que l'éditeur a écrit"
 description: "Réimpression du set Pokémon 30ᵉ Anniversaire : ce que dit la page du service client, ce qu'elle ne promet pas, et comment repérer un prix gonflé en attendant."
 date: 2026-12-19 07:30:00 +0100
-last_modified_at: 2026-12-19 07:30:00 +0100
+last_modified_at: 2026-12-23 11:55:00 +0100
 n: 25
 slug: reimpression-pokemon-30-ans-rupture
 rarity: ar
@@ -117,14 +117,16 @@ Plus rien n'est donc « à venir » dans cette gamme. Un produit absent des rayo
 
 Le repère est le {% assign g2 = site.posts | where: "slug", "glossaire-pokemon-vocabulaire-collectionneur" | first %}{% if g2 %}[prix conseillé]({{ g2.url | relative_url }}#prix-conseille){% else %}prix conseillé{% endif %}. pokemon.com n'en publie aucun. Ceux du tableau viennent du calendrier des sorties de Pokécardex, mis à jour le 29 novembre 2026.
 
+Chaque nom de produit ouvre une recherche eBay. Ce sont des liens partenaires : RareRadar touche une commission en cas d'achat, et le prix reste le même pour l'acheteur. Les vendeurs eBay fixent leur prix librement, il vaut donc mieux le comparer avec le prix conseillé de la même ligne.
+
 | Produit | Boosters | Prix conseillé (Pokécardex) |
 |---|---|---|
-| Deck Combat Mentali-ex ou Noctali-ex | aucun | 24,99 € |
-| Lot de boosters | 6 | 35,99 € |
-| Collection avec figurine Mew ou Mewtwo | 5 | 37,99 € |
-| Collection Premium Métamorph | 8 | 49,99 € |
-| Coffret Dresseur d'élite | 9 | 55,99 € |
-| Collection Ultra-Premium Journée ou Soirée | 29 + 1 booster Collection Classique | 229,99 € |
+| Deck Combat [Mentali-ex](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30+ans+deck+combat+mentali&campid=5339154295&toolid=10001&customid=reimpression-30-ans) ou [Noctali-ex](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30+ans+deck+combat+noctali&campid=5339154295&toolid=10001&customid=reimpression-30-ans) | aucun | 24,99 € |
+| [Lot de boosters](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30+ans+lot+boosters+scelle&campid=5339154295&toolid=10001&customid=reimpression-30-ans) | 6 | 35,99 € |
+| Collection avec figurine [Mew](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30+ans+collection+figurine+mew&campid=5339154295&toolid=10001&customid=reimpression-30-ans) ou [Mewtwo](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30+ans+collection+figurine+mewtwo&campid=5339154295&toolid=10001&customid=reimpression-30-ans) | 5 | 37,99 € |
+| [Collection Premium Métamorph](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30+ans+collection+premium+metamorph&campid=5339154295&toolid=10001&customid=reimpression-30-ans) | 8 | 49,99 € |
+| [Coffret Dresseur d'élite](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30+ans+coffret+dresseur+elite+scelle&campid=5339154295&toolid=10001&customid=reimpression-30-ans) | 9 | 55,99 € |
+| Collection Ultra-Premium [Journée](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30+ans+ultra+premium+mentali&campid=5339154295&toolid=10001&customid=reimpression-30-ans) ou [Soirée](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30+ans+ultra+premium+noctali&campid=5339154295&toolid=10001&customid=reimpression-30-ans) | 29 + 1 booster Collection Classique | 229,99 € |
 
 <figure class="illustration">
   <img src="{{ '/assets/images/posts/reimpression-pokemon-30-ans-rupture/produits-30-anniversaire-fr.webp' | relative_url }}"

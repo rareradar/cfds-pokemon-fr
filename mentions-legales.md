@@ -23,10 +23,28 @@ permalink: /mentions-legales/
         RareRadar est un projet éditorial individuel indépendant.<br>
         Contact éditorial&nbsp;: <a href="mailto:contact@rareradar.fr">contact@rareradar.fr</a>
       </p>
+      <p>
+        rareradar.fr est édité à titre <strong>personnel et non-professionnel</strong>
+        sous le pseudonyme éditorial «&nbsp;<strong>RareRadar Lab</strong>&nbsp;», qui signe
+        l'ensemble des contenus sauf mention contraire.
+      </p>
+      <p>
+        Conformément à l'article 6-III-2° de la loi pour la confiance dans l'économie numérique
+        (LCEN n°&nbsp;2004-575 du 21 juin 2004), l'éditeur a choisi de conserver l'anonymat
+        vis-à-vis du public. Son identité civile complète a été communiquée à l'hébergeur du site
+        et reste <strong>divulgable à toute autorité judiciaire compétente sur
+        réquisition</strong>.
+      </p>
+      <p>
+        Le site basculera en régime d'éditeur professionnel, avec publication du numéro SIRET et
+        des mentions complètes correspondantes, dès le franchissement des seuils de chiffre
+        d'affaires du régime micro-BIC pour activité commerciale.
+      </p>
+      <p>Directeur de la publication&nbsp;: RareRadar Lab.</p>
 
       <h2>Hébergeur</h2>
       <p>
-        <strong>GitHub, Inc.</strong><br>
+        <strong>GitHub, Inc.</strong> (filiale de Microsoft Corporation), service GitHub Pages<br>
         88 Colin P Kelly Jr St<br>
         San Francisco, CA 94107<br>
         États-Unis<br>
