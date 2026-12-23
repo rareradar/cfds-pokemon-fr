@@ -12,7 +12,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 
-  {% seo %}
+  <title>{{ page.title | escape_once }}</title>
+  <meta name="description" content="{{ page.description | escape_once }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:title" content="{{ page.title | escape_once }}">
+  <meta property="og:description" content="{{ page.description | escape_once }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta name="twitter:card" content="summary">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta name="robots" content="noindex,follow">
