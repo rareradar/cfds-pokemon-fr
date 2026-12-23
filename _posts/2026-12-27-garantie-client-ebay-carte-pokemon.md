@@ -7,6 +7,7 @@ date: 2026-12-27 07:30:00 +0100
 last_modified_at: 2026-12-27 07:30:00 +0100
 n: 28
 slug: garantie-client-ebay-carte-pokemon
+sujet: acheter
 rarity: fa
 read_time: 8
 cover_image: /assets/images/posts/garantie-client-ebay-carte-pokemon-v2.png

@@ -1,0 +1,7 @@
+<form class="search" role="search" action="{{ '/articles/' | relative_url }}">
+  <label class="sr-only" for="q">Chercher un article</label>
+  <input type="search" id="q" autocomplete="off" placeholder="sleeve, Règne Delta…" aria-controls="resultats">
+  <button type="submit">Chercher</button>
+</form>
+<ul class="results" id="resultats" aria-live="polite" hidden></ul>
+<script type="application/json" id="articles-index">[{% for p in site.posts %}{"t":{{ p.title | jsonify }},"d":{{ p.description | jsonify }},"m":{{ p.tags | join: " " | jsonify }},"u":{{ p.url | relative_url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]</script>

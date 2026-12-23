@@ -7,6 +7,7 @@ date: 2026-12-03 07:30:00 +0100
 last_modified_at: 2026-12-03 07:30:00 +0100
 n: 17
 slug: poings-fluides-cartes
+sujet: sorties
 rarity: fa
 read_time: 4
 cover_image: /assets/images/posts/poings-fluides-cartes-v2.png

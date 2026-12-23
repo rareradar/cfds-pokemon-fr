@@ -7,6 +7,7 @@ date: 2027-01-08 07:30:00 +0100
 last_modified_at: 2027-01-08 07:30:00 +0100
 n: 34
 slug: cartes-mega-evolution-ex-regle-trois-recompenses
+sujet: identifier
 rarity: alt
 read_time: 4
 cover_image: /assets/images/posts/cartes-mega-evolution-ex-regle-trois-recompenses-v2.png

@@ -7,6 +7,7 @@ date: 2026-12-05 07:30:00 +0100
 last_modified_at: 2026-12-05 07:30:00 +0100
 n: 18
 slug: promos-play-pokemon-stores-decembre-2026
+sujet: sorties
 rarity: commun
 read_time: 3
 cover_image: /assets/images/posts/promos-play-pokemon-stores-decembre-2026-v2.png

@@ -3,29 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0d1018">
+  <meta name="theme-color" content="#141a2b">
   <meta name="color-scheme" content="dark">
   <link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | relative_url }}">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/favicon-32x32.png' | relative_url }}">
   <link rel="icon" type="image/png" sizes="16x16" href="{{ '/favicon-16x16.png' | relative_url }}">
   <link rel="apple-touch-icon" sizes="180x180" href="{{ '/apple-touch-icon.png' | relative_url }}">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  {%- comment -%}
-    Polices de la charte (celles que déclarent style.css et edito-preview.css) — 2026-11-12.
-    Avant : Source Serif 4 / Public Sans / Courier Prime étaient chargées sans être utilisées
-    nulle part, et aucune police déclarée n'arrivait (tout sortait en police système).
-    Plages limitées aux graisses réellement rendues :
-      · Space Grotesk (titres et corps) — Bricolage retirée le 03/12/2026, jugée peu lisible
-      · Space Grotesk (texte)         wght 400–700 (pas d'italique dans la famille)
-      · JetBrains Mono (mono/stats)   wght 400–800
-  {%- endcomment %}
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400..800&family=Space+Grotesk:wght@400..700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
-  {%- comment -%} v6 refonte holo-card portrait — chargé après style.css pour override (2026-06-08) {%- endcomment -%}
-  <link rel="stylesheet" href="{{ '/assets/css/edito-preview.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <link rel="preload" href="{{ '/assets/refonte/fonts/red-hat-display-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/refonte.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  {%- if page.layout == 'home-v6' %}
+  <link rel="preload" href="{{ '/assets/refonte/mur/mur1-p.webp' | relative_url }}" as="image" media="(max-width: 61.99rem)">
+  {%- endif %}
+  <script>document.documentElement.className = 'js';</script>
 
   {%- comment -%}
     og:image + twitter:card — AVANT {% seo %} pour que notre twitter:card soit lue en premier.
@@ -253,235 +243,22 @@
   {%- endif -%}
 </head>
 <body>
-
-<div class="ambient-grid" aria-hidden="true"></div>
-<div class="ambient-glow" aria-hidden="true"></div>
-<div class="ambient-radar" aria-hidden="true"></div>
-<div class="ambient-particles" aria-hidden="true"></div>
-
+<a class="skip" href="#main">Aller au contenu</a>
 {% include header.html %}
 
-<div class="statusbar">
-  <div class="shell statusbar__inner">
-    <div class="statusbar__group">
-      <span class="statusbar__pulse">Live</span>
-      <span>Sources vérifiées</span>
-    </div>
-    <div class="statusbar__group">
-      <span>{{ site.posts.size | prepend: '00' | slice: -3, 3 }} articles</span>
-      {% if site.posts.first %}
-      <span>Dernière publi · {% include date-fr.html date=site.posts.first.date style="court" %}</span>
-      {% endif %}
-      <span>FR</span>
-    </div>
-  </div>
-</div>
-
 <main id="main">
+{%- if page.layout == "default" and page.pleine_largeur != true %}
+  <div class="page"><div class="wrap">
   {{ content }}
+  </div></div>
+{%- else %}
+{{ content }}
+{%- endif %}
 </main>
 
 {% include footer.html %}
 
-<script>
-  /* Hero scanner — compteur DETECTING (Q1-E motion M005) */
-  (function () {
-    var el = document.querySelector('.hero__detect-count');
-    if (!el) return;
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      el.setAttribute('data-val', '042');
-      return;
-    }
-    var n = 0;
-    function tick() {
-      n = (n + 1) % 1000;
-      el.setAttribute('data-val', String(n).padStart(3, '0'));
-    }
-    tick();
-    setInterval(tick, 320);
-  }());
-
-  /* Articles search + filter + sort (vanilla, no framework) */
-  (function () {
-    var grid = document.getElementById('article-grid');
-    var search = document.getElementById('article-search');
-    var sortSel = document.getElementById('article-sort');
-    var chips = document.querySelectorAll('[data-tag-filter]');
-    var resetBtn = document.getElementById('article-reset');
-    var emptyMsg = document.querySelector('.article-controls__empty');
-    var counter = document.querySelector('[data-articles-visible]');
-    if (!grid) return;
-
-    var state = { q: '', tag: '', sort: 'n_desc' };
-    // n_desc: 20 → 1 (plus récent en haut à gauche, plus vieux en bas à droite)
-    var rarityRank = {
-      commun: 1, common: 1,
-      unco: 2, uncommon: 2,
-      ar: 3, rare: 3, holo: 3,
-      fa: 4, full_art: 4, holo_rare: 4,
-      alt: 5, alternative: 5, secret_rare: 5, gold: 5
-    };
-
-    function getCards() { return Array.prototype.slice.call(grid.querySelectorAll('.article-card')); }
-
-    function matches(card) {
-      var q = state.q.trim();
-      if (q) {
-        var hay = (card.dataset.title || '') + ' ' + (card.dataset.description || '') + ' ' + (card.dataset.tags || '');
-        if (hay.indexOf(q) === -1) return false;
-      }
-      if (state.tag) {
-        var tags = (card.dataset.tags || '').split(',');
-        if (tags.indexOf(state.tag) === -1) return false;
-      }
-      return true;
-    }
-
-    function sortCards(cards) {
-      var sorted = cards.slice();
-      sorted.sort(function (a, b) {
-        switch (state.sort) {
-          case 'n_asc':      return (+a.dataset.n || 999) - (+b.dataset.n || 999);
-          case 'n_desc':     return (+b.dataset.n || 0) - (+a.dataset.n || 0);
-          case 'date_asc':   return (+a.dataset.date) - (+b.dataset.date);
-          case 'title_asc':  return (a.dataset.title || '').localeCompare(b.dataset.title || '', 'fr');
-          case 'rarity_desc':return (rarityRank[b.dataset.rarity] || 0) - (rarityRank[a.dataset.rarity] || 0);
-          case 'date_desc':  return (+b.dataset.date) - (+a.dataset.date);
-          default:           return (+b.dataset.n || 0) - (+a.dataset.n || 0);
-        }
-      });
-      return sorted;
-    }
-
-    function render() {
-      var all = getCards();
-      var visible = 0;
-      all.forEach(function (c) {
-        if (matches(c)) { c.hidden = false; visible++; }
-        else { c.hidden = true; }
-      });
-      var sorted = sortCards(all);
-      sorted.forEach(function (c) { grid.appendChild(c); });
-      if (counter) counter.textContent = String(visible).padStart(3, '0');
-      if (emptyMsg) emptyMsg.hidden = visible !== 0;
-    }
-
-    if (search) {
-      search.addEventListener('input', function (e) {
-        state.q = (e.target.value || '').toLowerCase();
-        render();
-      });
-    }
-    if (sortSel) {
-      sortSel.addEventListener('change', function (e) {
-        state.sort = e.target.value;
-        render();
-      });
-    }
-    chips.forEach(function (chip) {
-      chip.addEventListener('click', function () {
-        chips.forEach(function (c) { c.classList.remove('chip--active'); });
-        chip.classList.add('chip--active');
-        state.tag = chip.dataset.tagFilter || '';
-        render();
-      });
-    });
-    if (resetBtn) {
-      resetBtn.addEventListener('click', function () {
-        state = { q: '', tag: '', sort: 'n_desc' };
-        if (search) search.value = '';
-        if (sortSel) sortSel.value = 'n_desc';
-        chips.forEach(function (c) { c.classList.remove('chip--active'); });
-        var defaultChip = document.querySelector('[data-tag-filter=""]');
-        if (defaultChip) defaultChip.classList.add('chip--active');
-        render();
-      });
-    }
-    render();
-  }());
-
-  /* Share buttons : Copy link + Web Share API natif (mobile-first) */
-  (function () {
-    var copyBtn = document.querySelector('.share-btn--copy');
-    if (copyBtn) {
-      copyBtn.addEventListener('click', function () {
-        var url = copyBtn.dataset.shareUrl;
-        var label = copyBtn.querySelector('[data-copy-label]');
-        var prev = label ? label.textContent : '';
-        var done = function () {
-          copyBtn.classList.add('is-copied');
-          if (label) label.textContent = 'Copié !';
-          setTimeout(function () {
-            copyBtn.classList.remove('is-copied');
-            if (label) label.textContent = prev;
-          }, 1800);
-        };
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(url).then(done);
-        } else {
-          var ta = document.createElement('textarea');
-          ta.value = url;
-          ta.style.position = 'fixed';
-          ta.style.opacity = '0';
-          document.body.appendChild(ta);
-          ta.select();
-          try { document.execCommand('copy'); done(); } catch (e) {}
-          document.body.removeChild(ta);
-        }
-      });
-    }
-
-    var nativeBtn = document.querySelector('.share-btn--native');
-    if (nativeBtn && navigator.share) {
-      nativeBtn.hidden = false;
-      nativeBtn.addEventListener('click', function () {
-        navigator.share({
-          title: nativeBtn.dataset.shareTitle,
-          text: nativeBtn.dataset.shareText,
-          url: nativeBtn.dataset.shareUrl
-        }).catch(function () { /* user cancelled */ });
-      });
-    }
-  }());
-</script>
-
-<script>
-  /* Liens affiliés et externes : nouvel onglet + attributs rel sécurité/SEO */
-  (function () {
-    document.addEventListener('DOMContentLoaded', function () {
-      var selector = 'a[href*="amazon."], a[href*="cardmarket."], a[href*="ebay."], a[href*="pokemon.com"], a[href*="pokebeach"], a[href*="bulbapedia"], a[href*="vaultx"], a[href*="ultrapro"]';
-      document.querySelectorAll(selector).forEach(function (a) {
-        a.setAttribute('target', '_blank');
-        var rel = (a.getAttribute('rel') || '').split(/\s+/).filter(Boolean);
-        var add = ['noopener', 'noreferrer'];
-        /* sponsored pour les liens à commission (Amazon tag=, eBay Partner Network campid=) */
-        if (/[?&]tag=/.test(a.href) || a.href.indexOf('campid=') !== -1) add.push('sponsored');
-        add.forEach(function (t) { if (rel.indexOf(t) === -1) rel.push(t); });
-        a.setAttribute('rel', rel.join(' '));
-      });
-    });
-  }());
-</script>
-
-<script>
-  /* Tableaux Markdown : enveloppe défilante (.table-wrap, déjà stylée) — sans elle un tableau
-     plus large que l'écran mobile était rogné par body{overflow-x:clip}, colonnes inaccessibles. */
-  (function () {
-    document.querySelectorAll('.prose table').forEach(function (t) {
-      if (t.parentElement && t.parentElement.classList.contains('table-wrap')) return;
-      var w = document.createElement('div');
-      w.className = 'table-wrap';
-      w.setAttribute('role', 'region');
-      w.setAttribute('tabindex', '0');
-      w.setAttribute('aria-label', 'Tableau — faire défiler horizontalement si besoin');
-      t.parentNode.insertBefore(w, t);
-      w.appendChild(t);
-    });
-  }());
-</script>
-
-<!-- Holo card tilt 3D + reflet pointeur (v6 2026-06-08) -->
-<script src="{{ '/assets/js/holo-card.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+<script src="{{ '/assets/js/refonte.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 
 <!-- Cloudflare Web Analytics -->
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js'

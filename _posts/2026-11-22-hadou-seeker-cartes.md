@@ -7,6 +7,7 @@ date: 2026-11-22 07:30:00 +0100
 last_modified_at: 2026-11-30 15:30:00 +0100
 n: 13
 slug: hadou-seeker-cartes
+sujet: sorties
 rarity: alt
 read_time: 4
 cover_image: /assets/images/posts/hadou-seeker-cartes-v2.png

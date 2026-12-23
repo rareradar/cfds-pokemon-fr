@@ -7,6 +7,7 @@ date: 2026-12-07 07:30:00 +0100
 last_modified_at: 2026-12-07 14:45:00 +0100
 n: 19
 slug: extensions-mega-evolution-ordre-equivalent-japonais
+sujet: sorties
 rarity: unco
 read_time: 4
 cover_image: /assets/images/posts/extensions-mega-evolution-ordre-equivalent-japonais-v2.png

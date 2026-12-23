@@ -3,6 +3,7 @@ layout: post
 title: "Vraie ou fausse carte Pokémon : ce que disent les sources officielles"
 seo_title: "Vraie ou fausse carte Pokémon : comment vérifier"
 slug: verifier-authenticite-carte-pokemon-sans-loupe-uv
+sujet: identifier
 date: 2026-05-21 11:00:00 +0200
 last_modified_at: "2026-12-11"
 n: 5

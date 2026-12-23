@@ -6,6 +6,7 @@ date: 2026-12-11 07:30:00 +0100
 last_modified_at: 2026-12-11 07:30:00 +0100
 n: 21
 slug: combien-vaut-ma-carte-pokemon
+sujet: identifier
 rarity: fa
 read_time: 5
 cover_image: /assets/images/posts/combien-vaut-ma-carte-pokemon-v2.png

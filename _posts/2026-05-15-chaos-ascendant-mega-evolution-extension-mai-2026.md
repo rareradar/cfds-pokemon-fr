@@ -7,6 +7,7 @@ date: 2026-05-15 09:00:00 +0200
 last_modified_at: "2026-12-11"
 n: 4
 slug: chaos-ascendant-mega-evolution-extension-mai-2026
+sujet: sorties
 rarity: unco
 read_time: 4
 cover_image: /assets/images/posts/chaos-ascendant-mega-evolution-extension-mai-2026-v2.png

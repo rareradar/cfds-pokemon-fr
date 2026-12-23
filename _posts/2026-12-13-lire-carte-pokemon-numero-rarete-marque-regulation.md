@@ -7,6 +7,7 @@ date: 2026-12-13 07:30:00 +0100
 last_modified_at: 2026-12-13 07:30:00 +0100
 n: 22
 slug: lire-carte-pokemon-numero-rarete-marque-regulation
+sujet: identifier
 rarity: commun
 read_time: 5
 cover_image: /assets/images/posts/lire-carte-pokemon-numero-rarete-marque-regulation-v2.png

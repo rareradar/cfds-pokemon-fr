@@ -7,6 +7,7 @@ date: 2026-12-09 07:30:00 +0100
 last_modified_at: 2026-12-09 07:30:00 +0100
 n: 20
 slug: glossaire-pokemon-vocabulaire-collectionneur
+sujet: identifier
 rarity: commun
 read_time: 6
 cover_image: /assets/images/posts/glossaire-pokemon-vocabulaire-collectionneur-v2.png

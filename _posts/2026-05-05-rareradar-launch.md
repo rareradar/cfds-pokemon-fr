@@ -7,6 +7,7 @@ date: 2026-05-05 09:00:00 +0200
 last_modified_at: "2026-12-11"
 n: 1
 slug: lancement-rareradar
+sujet: acheter
 author: RareRadar
 rarity: commun
 read_time: 2

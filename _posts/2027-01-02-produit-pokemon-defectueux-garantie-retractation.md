@@ -7,6 +7,7 @@ date: 2027-01-02 07:30:00 +0100
 last_modified_at: 2027-01-02 07:30:00 +0100
 n: 31
 slug: produit-pokemon-defectueux-garantie-retractation
+sujet: acheter
 rarity: commun
 read_time: 6
 cover_image: /assets/images/posts/produit-pokemon-defectueux-garantie-retractation-v2.png

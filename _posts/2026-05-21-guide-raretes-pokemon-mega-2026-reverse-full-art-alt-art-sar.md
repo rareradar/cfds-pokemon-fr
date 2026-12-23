@@ -3,6 +3,7 @@ layout: post
 title: "Raretés des cartes Pokémon : les symboles et leurs noms officiels"
 seo_title: "Raretés des cartes Pokémon : symboles et noms officiels"
 slug: guide-raretes-pokemon-mega-2026-reverse-full-art-alt-art-sar
+sujet: identifier
 date: 2026-11-26 07:30:00 +0100
 last_modified_at: "2026-12-11"
 n: 15

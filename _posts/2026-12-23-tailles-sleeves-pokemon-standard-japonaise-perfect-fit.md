@@ -7,6 +7,8 @@ date: 2026-12-23 07:30:00 +0100
 last_modified_at: 2026-12-23 07:30:00 +0100
 n: 26
 slug: tailles-sleeves-pokemon-standard-japonaise-perfect-fit
+reponse: "La taille standard. Dragon Shield donne 63 × 88 mm pour la carte, et Ultimate Guard 66 × 91 mm pour sa sleeve standard."
+sujet: ranger
 rarity: unco
 read_time: 4
 cover_image: /assets/images/posts/tailles-sleeves-pokemon-standard-japonaise-perfect-fit-v2.png

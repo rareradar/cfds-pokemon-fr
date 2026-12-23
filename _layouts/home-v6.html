@@ -1,123 +1,74 @@
 ---
 layout: default
 ---
-
-{%- comment -%}
-  Home v6 (2026-06-08) — promotion structure preview-edito vers vraie home.
-  4 sections : hero featured holo + Cette semaine (3 cartes) + GEAR (3 picks affiliés)
-                + Le fond (article-controls + grille 4 cols).
-  Header/footer prod conservés. Article-controls déplacés dans "Le fond".
-{%- endcomment -%}
-
-{%- comment -%}
-  Tri PAR DÉFAUT : frontmatter `n:` ascendant (1 = plus ancien validé).
-  Liquid `sort` est lexicographique → on pad les valeurs absentes à 999.
-  Fallback gracieux : posts sans `n:` finissent en fin de liste.
-{%- endcomment -%}
-{%- assign posts_sorted = site.posts | sort: 'n' | reverse -%}
-{%- if site.preview_wip -%}{%- assign posts_sorted = posts_sorted | where_exp: "p", "site.preview_wip contains p.slug" -%}{%- endif -%}
-{%- assign featured = posts_sorted | first -%}
-{%- assign rest = posts_sorted | slice: 1, 99 -%}
-{%- assign rest_size = rest | size -%}
-{%- assign drops_count = 3 -%}
-{%- if rest_size < drops_count -%}{%- assign drops_count = rest_size -%}{%- endif -%}
-{%- assign drops = rest | slice: 0, drops_count -%}
-{%- assign reviews = rest | slice: drops_count, 99 -%}
-
-<main class="home-v6 edito">
-
-  <section class="site-intro shell" aria-label="À propos de RareRadar">
-    <p class="site-intro__line">
-      <strong class="site-intro__brand">RareRadar</strong>
-      <span class="site-intro__sep">—</span>
-      <span class="site-intro__text">guides et dossiers indépendants sur les cartes Pokémon&nbsp;TCG<span class="site-intro__detail">&nbsp;: sorties, raretés, cotes de revente, accessoires, conservation, grading</span>.</span>
-    </p>
-  </section>
-
-  {% if featured %}
-    {%- assign f_rar = featured.rarity | default: "common" -%}
-    {%- assign f_tier = 1 -%}
-    {%- if f_rar == 'uncommon' or f_rar == 'reverse' or f_rar == 'unco' %}{% assign f_tier = 2 %}{% endif -%}
-    {%- if f_rar == 'rare' or f_rar == 'ar' or f_rar == 'holo' %}{% assign f_tier = 3 %}{% endif -%}
-    {%- if f_rar == 'holo_rare' or f_rar == 'art_rare' or f_rar == 'full_art' or f_rar == 'fa' %}{% assign f_tier = 4 %}{% endif -%}
-    {%- if f_rar == 'alternative' or f_rar == 'alt' or f_rar == 'secret_rare' or f_rar == 'gold' %}{% assign f_tier = 5 %}{% endif -%}
-
-    <section class="hero hero--featured">
-      <div class="hero__grid">
-        {%- assign hero_portrait = featured.cover_image_portrait | relative_url -%}
-        {%- assign hero_webp = hero_portrait | replace: "/portrait/", "/portrait/webp/" | replace: ".png", ".webp" -%}
-        {%- assign cb = site.time | date: '%s' -%}
-        <a href="{{ featured.url | relative_url }}" class="holo-card cardp cardp--native r-{{ f_rar }} tier-{{ f_tier }} hero__card" data-holo>
-          {% if featured.cover_image_portrait %}
-            <picture>
-              <source srcset="{{ hero_webp }}?v={{ cb }}" type="image/webp">
-              <img class="cardp__native-img"
-                   src="{{ hero_portrait }}?v={{ cb }}"
-                   alt="{{ featured.title | escape }}"
-                   width="720" height="1008"
-                   loading="eager" fetchpriority="high">
-            </picture>
-          {% elsif featured.cover_image %}
-            <img class="cardp__native-img"
-                 src="{{ featured.cover_image | relative_url }}"
-                 alt="{{ featured.title | escape }}"
-                 width="1200" height="675"
-                 loading="eager" fetchpriority="high">
-          {% endif %}
-        </a>
-
-        <div class="hero__copy">
-          {%- comment -%} H1 statique keyword-rich (SEO sprint 0 — entité thématique stable indexable) {%- endcomment -%}
-          <h1 class="site-h1 sr-only">Cartes Pokémon : guides, cotes et raretés FR</h1>
-          <span class="hero__kicker">À la une · {{ featured.date | date: "%d.%m.%Y" }}</span>
-          <h2 class="hero__title"><a href="{{ featured.url | relative_url }}">{{ featured.title | replace: " :", "&nbsp;:" | replace: " ?", "&nbsp;?" }}</a></h2>
-          {% if featured.description %}
-            <p class="hero__lede">{{ featured.description }}</p>
-          {% endif %}
-          <a href="{{ featured.url | relative_url }}" class="hero__cta">
-            Ouvrir le dossier <span class="hero__cta__arrow">→</span>
-          </a>
+{%- assign tries = site.posts | sort: 'n' | reverse -%}
+{%- assign h = '/assets/refonte/heros/' | relative_url -%}
+  <section class="ask" aria-labelledby="ask-title">{% include fond.html %}
+    <div class="wrap ask__in">
+      <div>
+        <h1 id="ask-title"><span class="sr-only">Cartes Pokémon, sorties et guides : </span>Qu'est-ce que tu cherches ?</h1>
+        {% include recherche.html %}
+        <div class="ask__freq">
+          <h2>Les questions qui reviennent</h2>
+          <ul>
+            <li><a href="{{ '/2026/combien-vaut-ma-carte-pokemon/' | relative_url }}">Combien vaut ma carte Pokémon&nbsp;?</a></li>
+            <li><a href="{{ '/2026/etat-carte-pokemon-mint-near-mint-excellent/' | relative_url }}">Mint, Near Mint ou Excellent&nbsp;?</a></li>
+            <li><a href="{{ '/2026/tailles-sleeves-pokemon-standard-japonaise-perfect-fit/' | relative_url }}">Quelle taille de sleeve pour une carte Pokémon&nbsp;?</a></li>
+            <li><a href="{{ '/2026/reimpression-pokemon-30-ans-rupture/' | relative_url }}">Le set 30ᵉ Anniversaire sera-t-il réimprimé&nbsp;?</a></li>
+          </ul>
         </div>
       </div>
-    </section>
-  {% endif %}
 
-  {% if drops.size > 0 %}
-  <section id="drops" class="home-v6__section">
-    <header class="s-head">
-      {%- comment -%} « Cette semaine · 3 sorties · mois courant » était faux dès qu'aucun article
-          n'était paru dans la semaine (2026-11-12) : libellé neutre. {%- endcomment -%}
-      <h2 class="s-head__title">Dossiers récents</h2>
-    </header>
-    <div class="cards-grid cards-grid--week">
-      {% for post in drops %}
-        <article class="card-tile">
-          {% include card-portrait.html post=post index=forloop.index size="mini" %}
-          {% include card-tile-text.html post=post %}
-        </article>
-      {% endfor %}
+      <figure class="spread">
+        <div class="spread__cards">
+          <a href="{{ '/2026/lire-carte-pokemon-numero-rarete-marque-regulation/' | relative_url }}"><img src="{{ h }}bulbizarre-001-132.webp" width="245" height="342" alt="Carte Bulbizarre 001/132, extension Méga-Évolution"></a>
+          <a href="{{ '/2026/poings-fluides-cartes/' | relative_url }}"><img src="{{ h }}mega-lucario-z-ex-058.webp" srcset="{{ h }}mega-lucario-z-ex-058-330.webp 330w, {{ h }}mega-lucario-z-ex-058.webp 660w" sizes="(min-width: 62rem) 21rem, 42vw" width="660" height="920" alt="Carte Méga-Lucario Z-ex en français, extension Poings Fluides" fetchpriority="high"></a>
+          <a href="{{ '/2026/me06-regne-delta-cartes-storm-emeralda/' | relative_url }}"><img src="{{ h }}mega-rayquaza-ex.webp" srcset="{{ h }}mega-rayquaza-ex-330.webp 330w, {{ h }}mega-rayquaza-ex.webp 660w" sizes="(min-width: 62rem) 21rem, 38vw" width="660" height="920" alt="Carte Méga-Rayquaza ex en japonais, set Storm Emeralda"></a>
+        </div>
+        <figcaption>Bulbizarre 001/132, Méga-Lucario Z-ex (Poings Fluides) et Méga-Rayquaza ex (Storm Emeralda). Chaque carte ouvre son article. © Pokémon / Nintendo / Creatures / GAME FREAK</figcaption>
+      </figure>
     </div>
   </section>
-  {% endif %}
+
+  <section class="band band--sheet" id="extensions" aria-labelledby="ext-title">
+    <div class="wrap">
+      <div class="band__head">
+        <h2 id="ext-title">Par extension</h2>
+        <p>Le bloc Méga-Évolution dans l'ordre de sortie en France.</p>
+      </div>
+      {% include extensions.html %}
+      <p class="credit">Logos © The Pokémon Company International, pokemon.com. Les extensions sans article dédié renvoient à <a href="{{ '/2026/extensions-mega-evolution-ordre-equivalent-japonais/' | relative_url }}">la liste dans l'ordre, avec leur équivalent japonais</a>.</p>
+    </div>
+  </section>
+
+  <section class="band" id="questions" aria-labelledby="q-title">
+    <div class="wrap">
+      <div class="band__head">
+        <h2 id="q-title">Par question</h2>
+        <p>Les articles rangés par sujet. La date est celle de la dernière vérification.</p>
+      </div>
+      {% include sujets.html limite=6 %}
+    </div>
+  </section>
+
+  <section class="band band--sheet" aria-labelledby="new-title">
+    <div class="wrap">
+      <div class="band__head"><h2 id="new-title">Derniers ajouts</h2></div>
+      {%- assign derniers = tries | slice: 0, 4 %}
+      {% include recents.html posts=derniers %}
+    </div>
+  </section>
 
   {% include gear-block.html %}
 
-  {%- comment -%}
-    Home v7 (2026-07-01) — la liste complète + recherche/filtres/aperçu vit désormais
-    sur la page dédiée /articles/ (verdict content-team : « Le fond » sur la home
-    dupliquait /articles/ et cassait le rythme visuel). On ne garde qu'un CTA texte
-    vers la bibliothèque, placé juste après GEAR.
-  {%- endcomment -%}
-  <nav class="home-v6__browse" aria-label="Accès à la bibliothèque complète">
-    <a href="{{ '/articles/' | relative_url }}" class="browse-all">
-      Explorer les {{ site.posts.size }} dossiers <span aria-hidden="true">→</span>
-    </a>
-  </nav>
-
-  <section class="home-v6__section">
-    {% include newsletter-cta.html %}
+  <section class="band" aria-labelledby="m-title">{% include fond.html %}
+    <div class="wrap">
+      <div class="band__head"><h2 id="m-title">Les infos et les liens</h2></div>
+      <div class="method">
+        <p>On part de ce que publient Pokémon et les fabricants, et on corrige quand on se trompe. <a href="{{ '/contact/' | relative_url }}">Signaler une erreur</a></p>
+        <p>Certains liens vers eBay sont partenaires : si tu achètes, RareRadar touche une commission, sans surcoût pour toi. <a href="{{ '/disclosure/' | relative_url }}">En savoir plus</a></p>
+        <p>Les nouveaux articles arrivent aussi par email. <a href="{{ '/newsletter/' | relative_url }}">S'inscrire à la newsletter</a></p>
+      </div>
+    </div>
   </section>
-
-</main>
-
 {{ content }}

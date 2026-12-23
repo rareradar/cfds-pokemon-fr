@@ -7,6 +7,7 @@ date: 2026-05-13 12:48:38 +0200
 last_modified_at: 2026-12-10 17:30:00 +0100
 n: 3
 slug: top-5-classeurs-pokemon-2026-comparatif-ultra-pro-uni-keep-v
+sujet: ranger
 rarity: unco
 read_time: 3
 cover_image: /assets/images/posts/top-5-classeurs-pokemon-2026-comparatif-ultra-pro-uni-keep-v-v2.png

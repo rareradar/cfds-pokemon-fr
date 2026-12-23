@@ -40,13 +40,6 @@ les remet dans l'ordre.</p>
 Si un mot t'échappe, il est sans doute dans le
 <a href="{% post_url 2026-12-09-glossaire-pokemon-vocabulaire-collectionneur %}">glossaire</a>.</p>
 
-<figure class="illustration">
-  <img src="{{ '/assets/images/posts/rareradar-launch-mosaique.webp' | relative_url }}"
-       alt="Six couvertures d'articles RareRadar : cadeaux de Noël, Poings Fluides, promos Play! Pokémon Stores, extensions Méga-Évolution, glossaire et valeur d'une carte"
-       width="972" height="894" loading="lazy">
-  <figcaption class="illustration__caption"><strong>Six articles de décembre 2026</strong> · le badge (Commun, Unco, AR, FA, ALT) est un clin d'œil aux raretés du jeu, pas un classement</figcaption>
-</figure>
-
 <h2>D'où viennent les informations</h2>
 
 <p>On part de ce que publie l'éditeur, sur <a href="https://www.pokemon.com/fr" rel="noopener">pokemon.com/fr</a>

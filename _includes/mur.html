@@ -1,0 +1,5 @@
+{%- comment -%} Mur de cartes d'un sujet. Params : cartes (6 noms), une_rangee (bannière d'article). {%- endcomment -%}
+{%- assign c = include.cartes -%}
+{%- if include.une_rangee -%}{%- assign rangees = "0,1,2,3,4,5,0,1,2,3" | split: "|" -%}{%- assign tailles = "(min-width: 62rem) 17vw, 8.5rem" -%}
+{%- else -%}{%- assign rangees = "0,1,2,3,4|3,5,4,0,2" | split: "|" -%}{%- assign tailles = "(min-width: 62rem) 17.5vw, 8.5rem" -%}{%- endif -%}
+<i class="mur">{%- for r in rangees -%}<b class="pile">{%- assign rangs = r | split: "," -%}{%- for k in rangs -%}{%- assign i = k | plus: 0 -%}{%- assign f = '/assets/refonte/cartes/' | append: c[i] | relative_url -%}<img src="{{ f }}.webp" srcset="{{ f }}-300.webp 300w, {{ f }}.webp 600w" sizes="{{ tailles }}" width="600" height="825" alt="" {% if include.une_rangee and forloop.index < 6 %}decoding="async"{% else %}loading="lazy" decoding="async"{% endif %}>{%- endfor -%}</b>{%- endfor -%}</i>

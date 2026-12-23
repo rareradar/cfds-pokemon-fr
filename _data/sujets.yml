@@ -1,0 +1,17 @@
+# Les sujets de l'accueil, dans l'ordre d'affichage. Un article se range avec `sujet: <id>` dans son en-tête
+# (sans sujet, il tombe dans « Sorties et extensions »). `cartes` : fichiers de assets/refonte/cartes/.
+- id: identifier
+  titre: Identifier et estimer
+  cartes: [me06-108, me04-090, me02.5-229, me02.5-247, me06-114, me04-119]
+- id: etat
+  titre: État et grading
+  cartes: [me06-111, me06-107, me05-086, me02.5-243, me02.5-223, me04-099]
+- id: ranger
+  titre: Protéger et ranger
+  cartes: [me06-105, me04-087, me04-095, me05-085, me06-104, me05-096]
+- id: sorties
+  titre: Sorties et extensions
+  cartes: [me05-087, me06-116, me04-089, me02.5-226, me06-113, me05-097]
+- id: acheter
+  titre: Acheter et vendre
+  cartes: [me04-093, me04-097, me02.5-233, me02.5-237, me06-110, me02.5-234]

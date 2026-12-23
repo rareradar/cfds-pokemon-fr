@@ -1,0 +1,6 @@
+{%- comment -%} Liste de vignettes. Param : posts. {%- endcomment -%}
+<ul class="latest">
+{%- for post in include.posts %}
+  <li class="s--{{ post.sujet | default: 'sorties' }}"><a href="{{ post.url | relative_url }}">{% include vignette.html post=post %}<span><b>{{ post.title | replace: " :", "&nbsp;:" | replace: " ?", "&nbsp;?" }}</b>{% include verifie.html post=post %}</span></a></li>
+{%- endfor %}
+</ul>

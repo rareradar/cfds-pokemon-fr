@@ -7,6 +7,7 @@ date: 2026-12-19 07:30:00 +0100
 last_modified_at: 2026-12-23 11:55:00 +0100
 n: 25
 slug: reimpression-pokemon-30-ans-rupture
+sujet: sorties
 rarity: ar
 read_time: 5
 cover_image: /assets/images/posts/reimpression-pokemon-30-ans-rupture-v2.png

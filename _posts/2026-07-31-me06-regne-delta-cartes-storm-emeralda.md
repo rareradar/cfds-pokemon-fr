@@ -7,6 +7,7 @@ date: 2026-11-12 07:30:00 +0100
 last_modified_at: 2026-11-11 15:00:00 +0100
 n: 8
 slug: me06-regne-delta-cartes-storm-emeralda
+sujet: sorties
 rarity: alt
 read_time: 3
 cover_image: /assets/images/posts/me06-regne-delta-cartes-storm-emeralda.png

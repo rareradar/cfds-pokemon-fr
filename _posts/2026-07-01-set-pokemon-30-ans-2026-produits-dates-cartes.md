@@ -6,6 +6,7 @@ date: 2026-07-01 09:00:00 +0200
 last_modified_at: 2026-12-02 09:00:00 +0100
 n: 6
 slug: set-pokemon-30-ans-2026-produits-dates-cartes
+sujet: sorties
 rarity: secret_rare
 read_time: 7
 cover_image: /assets/images/posts/set-pokemon-30-ans-2026-produits-dates-cartes-v2.png

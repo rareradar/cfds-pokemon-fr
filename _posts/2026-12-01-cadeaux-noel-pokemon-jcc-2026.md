@@ -7,6 +7,7 @@ date: 2026-12-01 07:30:00 +0100
 last_modified_at: 2026-12-10 17:45:00 +0100
 n: 16
 slug: cadeaux-noel-pokemon-jcc-2026
+sujet: acheter
 rarity: ar
 read_time: 5
 cover_image: /assets/images/posts/cadeaux-noel-pokemon-jcc-2026-v2.png

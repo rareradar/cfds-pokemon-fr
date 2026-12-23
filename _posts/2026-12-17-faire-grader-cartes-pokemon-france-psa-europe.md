@@ -7,6 +7,7 @@ date: 2026-12-17 07:30:00 +0100
 last_modified_at: 2026-12-17 07:30:00 +0100
 n: 24
 slug: faire-grader-cartes-pokemon-france-psa-europe
+sujet: etat
 rarity: unco
 read_time: 6
 cover_image: /assets/images/posts/faire-grader-cartes-pokemon-france-psa-europe-v2.png

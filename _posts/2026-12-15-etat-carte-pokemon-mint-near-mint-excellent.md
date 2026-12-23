@@ -6,6 +6,7 @@ date: 2026-12-15 07:30:00 +0100
 last_modified_at: 2026-12-15 07:30:00 +0100
 n: 23
 slug: etat-carte-pokemon-mint-near-mint-excellent
+sujet: etat
 rarity: alt
 read_time: 7
 cover_image: /assets/images/posts/etat-carte-pokemon-mint-near-mint-excellent-v2.png

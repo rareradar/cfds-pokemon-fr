@@ -1,0 +1,5 @@
+{%- comment -%} Vignette carrée d'un article : assets/refonte/vig/<slug>.webp, à défaut sa couverture. {%- endcomment -%}
+{%- assign vg = '/assets/refonte/vig/' | append: include.post.slug | append: '.webp' -%}
+{%- assign vf = site.static_files | where: "path", vg | first -%}
+{%- unless vf -%}{%- assign vg = include.post.cover_image_portrait | replace: "/portrait/", "/portrait/webp/" | replace: ".png", ".webp" -%}{%- endunless -%}
+<img class="{{ include.class }}" src="{{ vg | relative_url }}" width="288" height="288" alt="" loading="lazy" decoding="async">

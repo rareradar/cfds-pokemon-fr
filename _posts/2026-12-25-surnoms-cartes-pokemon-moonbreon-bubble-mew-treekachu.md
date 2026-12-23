@@ -7,6 +7,7 @@ date: 2026-12-25 07:30:00 +0100
 last_modified_at: 2026-12-25 07:30:00 +0100
 n: 27
 slug: surnoms-cartes-pokemon-moonbreon-bubble-mew-treekachu
+sujet: identifier
 rarity: commun
 read_time: 3
 cover_image: /assets/images/posts/surnoms-cartes-pokemon-moonbreon-bubble-mew-treekachu-v2.png

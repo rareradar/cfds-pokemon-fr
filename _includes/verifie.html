@@ -1,0 +1,3 @@
+{%- assign vd = include.post.last_modified_at | default: include.post.date -%}
+{%- assign vj = vd | date: "%Y-%m-%d" -%}{%- assign pj = include.post.date | date: "%Y-%m-%d" -%}
+<time datetime="{{ vj }}">{% if vj > pj %}Vérifié le{% else %}Publié le{% endif %} {% include date-fr.html date=vd style="court" %}</time>

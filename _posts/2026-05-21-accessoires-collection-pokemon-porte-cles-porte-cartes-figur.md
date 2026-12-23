@@ -8,6 +8,7 @@ date: 2026-11-21 07:30:00 +0100
 last_modified_at: "2026-12-11"
 n: 12
 slug: "accessoires-collection-pokemon-porte-cles-porte-cartes-figur"
+sujet: ranger
 rarity: ar
 read_time: 3
 tags:

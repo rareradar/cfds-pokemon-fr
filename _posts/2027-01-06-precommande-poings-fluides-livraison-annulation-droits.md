@@ -7,6 +7,7 @@ date: 2027-01-06 07:30:00 +0100
 last_modified_at: 2027-01-06 07:30:00 +0100
 n: 33
 slug: precommande-poings-fluides-livraison-annulation-droits
+sujet: acheter
 rarity: fa
 read_time: 5
 cover_image: /assets/images/posts/precommande-poings-fluides-livraison-annulation-droits-v2.png

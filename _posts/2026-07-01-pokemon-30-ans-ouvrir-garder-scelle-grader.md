@@ -5,6 +5,7 @@ description: "Set 30th Celebration (16/09/2026) : ouvrir, garder scellé ou fair
 date: 2026-07-02 09:00:00 +0200
 n: 7
 slug: pokemon-30-ans-ouvrir-garder-scelle-grader
+sujet: etat
 rarity: ir
 read_time: 5
 cover_image: /assets/images/posts/pokemon-30-ans-ouvrir-garder-scelle-grader-v2.png

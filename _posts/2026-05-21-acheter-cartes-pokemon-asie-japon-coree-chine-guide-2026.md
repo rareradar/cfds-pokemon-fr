@@ -3,6 +3,7 @@ layout: post
 title: "Acheter ses cartes Pokémon en Asie : Japon, Corée, Chine et douane"
 seo_title: "Acheter des cartes Pokémon en Asie : Japon, Corée, douane"
 slug: acheter-cartes-pokemon-asie-japon-coree-chine-guide-2026
+sujet: acheter
 date: 2026-11-24 07:30:00 +0100
 last_modified_at: "2026-12-11"
 n: 14

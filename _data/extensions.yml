@@ -1,0 +1,61 @@
+# Extensions françaises. Source unique du bloc « Par extension » : tri par date, « À venir » calculé tout seul,
+# lien vers l'article dès qu'il est publié. Une ligne = une extension annoncée sur pokemon.com/fr.
+# article : slug de l'article dédié (facultatif). logo : facultatif, sinon le nom s'affiche en grand.
+- code: "ME01"
+  nom: "Méga-Évolution"
+  date: 2025-10-10
+  logo: /assets/images/posts/extensions-mega-evolution/me01-mega-evolution.webp
+  largeur: 550
+  hauteur: 116
+- code: "ME02"
+  nom: "Flammes Fantasmagoriques"
+  date: 2025-11-14
+  logo: /assets/images/posts/extensions-mega-evolution/me02-flammes-fantasmagoriques.webp
+  largeur: 513
+  hauteur: 188
+- code: "ME02.5"
+  nom: "Héros Transcendants"
+  date: 2026-01-30
+  logo: /assets/images/posts/extensions-mega-evolution/me02-5-heros-transcendants.webp
+  largeur: 551
+  hauteur: 270
+- code: "ME03"
+  nom: "Équilibre Parfait"
+  date: 2026-03-27
+  logo: /assets/images/posts/extensions-mega-evolution/me03-equilibre-parfait.webp
+  largeur: 495
+  hauteur: 204
+- code: "ME04"
+  nom: "Chaos Ascendant"
+  date: 2026-05-22
+  logo: /assets/images/posts/extensions-mega-evolution/me04-chaos-ascendant.webp
+  largeur: 549
+  hauteur: 132
+  article: chaos-ascendant-mega-evolution-extension-mai-2026
+- code: "ME05"
+  nom: "Nuit Noire"
+  date: 2026-07-17
+  logo: /assets/images/posts/extensions-mega-evolution/me05-nuit-noire.webp
+  largeur: 536
+  hauteur: 153
+- code: ""
+  nom: "30ᵉ Anniversaire"
+  date: 2026-09-16
+  logo: /assets/images/posts/set-pokemon-30-ans/logo-30th-celebration.webp
+  largeur: 735
+  hauteur: 401
+  article: set-pokemon-30-ans-2026-produits-dates-cartes
+- code: "ME06"
+  nom: "Règne Delta"
+  date: 2026-11-06
+  logo: /assets/images/posts/extensions-mega-evolution/me06-regne-delta.webp
+  largeur: 521
+  hauteur: 237
+  article: me06-regne-delta-cartes-storm-emeralda
+- code: ""
+  nom: "Poings Fluides"
+  date: 2027-02-06
+  logo: /assets/images/posts/extensions-mega-evolution/poings-fluides.webp
+  largeur: 514
+  hauteur: 231
+  article: poings-fluides-cartes

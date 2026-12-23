@@ -8,6 +8,7 @@ date: 2026-11-19 07:30:00 +0100
 last_modified_at: "2026-12-11"
 n: 11
 slug: "conserver-cartes-pokemon-long-terme-humidite-lumiere-tempera"
+sujet: ranger
 rarity: unco
 read_time: 3
 tags:

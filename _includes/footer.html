@@ -1,23 +1,17 @@
-<footer class="site-footer">
-  <div class="shell site-footer__inner">
-    <div>
-      <span class="eyebrow">RareRadar — lab éditorial</span>
-      <p>
-        Guides et dossiers indépendants sur les cartes Pokémon TCG, leurs accessoires
-        et leur conservation. Produit en France, pour les collectionneurs francophones
-        adultes. Les liens partenaires sont signalés.
-      </p>
-    </div>
-    <div class="site-footer__legal">
-      © {{ site.time | date: '%Y' }} RareRadar &nbsp;·&nbsp;
-      Pokémon™ est une marque de Nintendo / Game Freak / Creatures&nbsp;Inc.
-      Site non affilié. &nbsp;·&nbsp;
-      <a href="{{ '/mentions-legales/' | relative_url }}">Mentions légales</a> &nbsp;·&nbsp;
-      <a href="{{ '/confidentialite/' | relative_url }}">Confidentialité</a> &nbsp;·&nbsp;
-      <a href="{{ '/contact/' | relative_url }}">Contact</a> &nbsp;·&nbsp;
-      <a href="{{ '/disclosure/' | relative_url }}">Transparence</a> &nbsp;·&nbsp;
-      <a href="{{ '/methode/' | relative_url }}">Méthode</a> &nbsp;·&nbsp;
-      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
-    </div>
+<footer class="site-foot">
+  <div class="wrap">
+    <ul>
+      <li><a href="{{ '/articles/' | relative_url }}">Articles</a></li>
+      <li><a href="{{ '/about/' | relative_url }}">À propos</a></li>
+      <li><a href="{{ '/methode/' | relative_url }}">Méthode</a></li>
+      <li><a href="{{ '/disclosure/' | relative_url }}">Transparence</a></li>
+      <li><a href="{{ '/mentions-legales/' | relative_url }}">Mentions légales</a></li>
+      <li><a href="{{ '/confidentialite/' | relative_url }}">Confidentialité</a></li>
+      <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+      <li><a href="{{ '/newsletter/' | relative_url }}">Newsletter</a></li>
+      <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
+    </ul>
+    <p>Guides et dossiers indépendants sur les cartes Pokémon TCG, leurs accessoires et leur conservation. Les liens partenaires sont signalés.</p>
+    <p>© {{ site.time | date: '%Y' }} RareRadar. Pokémon™ est une marque de Nintendo / Game Freak / Creatures Inc. Site non affilié. Illustrations de fond : cartes © Pokémon / Nintendo / Creatures / GAME FREAK.</p>
   </div>
 </footer>

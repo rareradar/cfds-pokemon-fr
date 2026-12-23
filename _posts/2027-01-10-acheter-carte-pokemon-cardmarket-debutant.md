@@ -7,6 +7,7 @@ date: 2027-01-10 07:30:00 +0100
 last_modified_at: 2027-01-10 07:30:00 +0100
 n: 35
 slug: acheter-carte-pokemon-cardmarket-debutant
+sujet: acheter
 rarity: unco
 read_time: 8
 cover_image: /assets/images/posts/acheter-carte-pokemon-cardmarket-debutant-v2.png

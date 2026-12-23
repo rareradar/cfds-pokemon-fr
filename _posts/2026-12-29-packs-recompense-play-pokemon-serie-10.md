@@ -7,6 +7,7 @@ date: 2026-12-29 07:30:00 +0100
 last_modified_at: 2026-12-29 07:30:00 +0100
 n: 29
 slug: packs-recompense-play-pokemon-serie-10
+sujet: sorties
 rarity: unco
 read_time: 3
 cover_image: /assets/images/posts/packs-recompense-play-pokemon-serie-10-v2.png

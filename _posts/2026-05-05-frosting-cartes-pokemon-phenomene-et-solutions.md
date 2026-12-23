@@ -7,6 +7,7 @@ date: 2026-05-05 19:55:13 +0200
 last_modified_at: 2026-12-10 16:00:00 +0100
 n: 2
 slug: frosting-cartes-pokemon-phenomene-et-solutions
+sujet: etat
 rarity: ar
 read_time: 3
 cover_image: /assets/images/posts/frosting-cartes-pokemon-phenomene-et-solutions-v2.png

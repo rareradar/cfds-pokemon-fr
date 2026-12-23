@@ -1,0 +1,14 @@
+{%- comment -%} Bloc « Par extension » : tout vient de _data/extensions.yml (les neuf plus récentes). {%- endcomment -%}
+{%- assign liste = site.data.extensions | sort: "date" -%}
+{%- assign trop = liste.size | minus: 9 -%}{%- if trop < 0 -%}{%- assign trop = 0 -%}{%- endif -%}
+{%- assign auj = site.time | date: "%Y-%m-%d" -%}
+{%- assign defaut = '/2026/extensions-mega-evolution-ordre-equivalent-japonais/' | relative_url %}
+<ul class="sets">
+{%- for x in liste offset: trop %}
+  {%- assign xj = x.date | date: "%Y-%m-%d" -%}{%- assign xa = nil -%}
+  {%- if x.article -%}{%- assign xa = site.posts | where: "slug", x.article | first -%}{%- endif %}
+  <li{% if xj > auj %} class="a-venir" data-date="{{ xj }}"{% endif %}><a href="{% if xa %}{{ xa.url | relative_url }}{% else %}{{ defaut }}{% endif %}">
+    {%- if x.logo %}<img src="{{ x.logo | relative_url }}" width="{{ x.largeur }}" height="{{ x.hauteur }}" alt="" loading="lazy" decoding="async">{% else %}<span class="sans-logo" aria-hidden="true">{{ x.nom }}</span>{% endif -%}
+    <span><b>{{ x.code }} {{ x.nom }}</b><span>{% if xj > auj %}<span class="mention">À venir, </span>{% endif %}{% include date-fr.html date=x.date style="court" %}{% if xa %}, à lire{% endif %}</span></span></a></li>
+{%- endfor %}
+</ul>

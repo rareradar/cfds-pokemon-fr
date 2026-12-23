@@ -2,6 +2,7 @@
 layout: post
 title: "Top 5 erreurs des nouveaux collectionneurs Pokémon en 2026"
 slug: top-5-erreurs-nouveaux-collectionneurs-pokemon-2026
+sujet: acheter
 date: 2026-11-14 07:30:00 +0100
 n: 9
 author: RareRadar

@@ -1,0 +1,20 @@
+{%- comment -%} Articles rangés par sujet (_data/sujets.yml). Param : limite (nombre par sujet, sinon tous). {%- endcomment -%}
+{%- assign tries = site.posts | sort: 'n' | reverse -%}
+<div class="rayons" id="index">
+{%- for s in site.data.sujets %}
+  {%- if s.id == "sorties" -%}{%- assign lot = tries | where_exp: "p", "p.sujet == s.id or p.sujet == nil" -%}
+  {%- else -%}{%- assign lot = tries | where_exp: "p", "p.sujet == s.id" -%}{%- endif -%}
+  {%- assign max = include.limite | default: 999 %}
+  <section class="rayon rayon--{{ s.id }}" aria-labelledby="r-{{ s.id }}">
+    <h3 id="r-{{ s.id }}"><i class="coupe" aria-hidden="true"><i class="cadre">{% include mur.html cartes=s.cartes %}</i></i><span class="tab">{{ s.titre }}</span></h3>
+    <ul>
+    {%- for post in lot limit: max %}
+      <li>{% include vignette.html post=post class="vig" %}<a class="fiche" href="{{ post.url | relative_url }}">{{ post.title | replace: " :", "&nbsp;:" | replace: " ?", "&nbsp;?" }}</a><p>{{ post.description | escape | replace: " :", "&nbsp;:" | replace: " ?", "&nbsp;?" }}</p>{% include verifie.html post=post %}</li>
+    {%- endfor %}
+    </ul>
+    {%- if lot.size > max %}
+    <a class="tous" href="{{ '/articles/' | relative_url }}#r-{{ s.id }}">Les {{ lot.size }} articles de ce sujet</a>
+    {%- endif %}
+  </section>
+{%- endfor %}
+</div>
