@@ -37,8 +37,7 @@ permalink: /disclosure/
       <h2>Ce que nous ne faisons pas</h2>
       <ul>
         <li>
-          <strong>Aucun publi-rédactionnel rémunéré.</strong> Aucun article n'est commandité.
-          Aucune marque ne paie pour figurer dans un comparatif ou un guide.
+          <strong>Aucun article payé par une marque.</strong>
         </li>
         <li>
           <strong>Aucun produit offert pour rédaction.</strong> Aucune marque n'envoie de produit

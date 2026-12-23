@@ -49,14 +49,13 @@ Si un mot t'échappe, il est sans doute dans le
 
 <h2>D'où viennent les informations</h2>
 
-<p>On n'écrit que ce qu'une source vérifiable confirme. L'éditeur passe en
-premier, avec <a href="https://www.pokemon.com/fr" rel="noopener">pokemon.com/fr</a>
+<p>On part de ce que publie l'éditeur, sur <a href="https://www.pokemon.com/fr" rel="noopener">pokemon.com/fr</a>
 pour la France et <a href="https://www.pokemon-card.com/" rel="noopener">pokemon-card.com</a>
-pour le Japon. Viennent ensuite
+pour le Japon. Pour les listes de cartes, on s'appuie sur
 <a href="https://www.pokecardex.com/" rel="noopener">Pokécardex</a> et
-<a href="https://tcgdex.dev/" rel="noopener">TCGdex</a> pour les listes de
-cartes, puis les fiches des fabricants pour les accessoires. Les sources sont
-citées dans chaque article.</p>
+<a href="https://tcgdex.dev/" rel="noopener">TCGdex</a>, et pour les accessoires
+sur les fiches des fabricants. Il reste des erreurs, et on les
+corrige quand on les trouve ou qu'on nous les signale.</p>
 
 <p>Aucun article ne repose sur un produit testé en main, et aucun ne le
 prétend. Une rumeur ne devient pas une date. Un prix est donné comme un
@@ -76,14 +75,12 @@ l'hébergeur sont dans les <a href="/mentions-legales/">mentions légales</a>.</
 
 <h2>Ce qui finance le site</h2>
 
-<p>Le seul revenu vient d'eBay Partner Network. Si tu achètes après avoir
-cliqué sur un lien eBay partenaire, RareRadar touche une commission et tu paies
+<p>Certains liens vers eBay sont partenaires. Si tu achètes après avoir
+cliqué dessus, RareRadar touche une commission et tu paies
 le même prix. Ces liens sont signalés dans les articles, et leur adresse
 contient <code>campid=</code>.</p>
 
-<p>Aucun article n'est commandité et aucune marque ne paie pour être citée.
-Quand la bonne adresse ne rapporte rien au site, comme Cardmarket ou une
-boutique spécialisée, on y renvoie quand même. Le détail est sur la page
+<p>Le détail est sur la page
 <a href="/disclosure/">Transparence</a>.</p>
 
 <h2>Tes données</h2>
