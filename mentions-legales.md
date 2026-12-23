@@ -35,11 +35,6 @@ permalink: /mentions-legales/
         et reste <strong>divulgable à toute autorité judiciaire compétente sur
         réquisition</strong>.
       </p>
-      <p>
-        Le site basculera en régime d'éditeur professionnel, avec publication du numéro SIRET et
-        des mentions complètes correspondantes, dès le franchissement des seuils de chiffre
-        d'affaires du régime micro-BIC pour activité commerciale.
-      </p>
       <p>Directeur de la publication&nbsp;: RareRadar Lab.</p>
 
       <h2>Hébergeur</h2>

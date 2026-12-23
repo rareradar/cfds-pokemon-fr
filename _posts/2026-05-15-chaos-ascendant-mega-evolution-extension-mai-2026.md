@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Chaos Ascendant : cartes, produits et prix conseillés de l'extension"
+seo_title: "Chaos Ascendant : cartes, produits et prix conseillés"
 description: "Méga-Évolution – Chaos Ascendant, sortie le 22 mai 2026 : 122 cartes, cinq Pokémon-ex Méga-Évolution, le contenu de chaque produit et les prix conseillés."
 date: 2026-05-15 09:00:00 +0200
 last_modified_at: "2026-12-11"

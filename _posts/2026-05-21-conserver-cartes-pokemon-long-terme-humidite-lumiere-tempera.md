@@ -1,6 +1,7 @@
 ---
 layout: "post"
 title: "Conserver ses cartes Pokémon : humidité, température, lumière"
+seo_title: "Conserver ses cartes Pokémon : humidité, chaleur, lumière"
 description: "Humidité, température, lumière, plastiques : les repères des institutions de conservation du papier, appliqués au rangement de tes cartes Pokémon."
 dek: "Pas d'étude sur les cartes à collectionner. Restent les repères publiés pour le papier et les fiches des fabricants de protections."
 date: 2026-11-19 07:30:00 +0100

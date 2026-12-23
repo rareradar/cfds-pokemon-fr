@@ -5,7 +5,7 @@ description: "Comment on analyse les cartes, fixe les cotes et choisit les acces
 permalink: /methode/
 ---
 
-<div class="shell" style="max-width: 64ch; margin: 4rem auto;">
+<div class="shell" style="max-width: 64ch; margin: 4rem auto;" markdown="1">
 
 # Méthode rareradar
 
@@ -30,6 +30,6 @@ Les accessoires cités dans la rubrique **Gear** sont choisis d'après les fiche
 
 ## Contact
 
-Une erreur de cote, une carte oubliée, un sujet à proposer ? Écrivez-nous via la page [Contact](/contact/).
+Une erreur de cote, une carte oubliée, un sujet à proposer ? Écris-nous via la page [Contact](/contact/).
 
 </div>

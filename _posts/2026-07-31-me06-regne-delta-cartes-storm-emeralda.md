@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "ME06 Règne Delta : les cartes de Storm Emeralda, sa version japonaise"
+seo_title: "Règne Delta (ME06) : cartes et version Storm Emeralda"
 description: "ME06 Règne Delta est sorti en France le 6 novembre 2026. Les cartes de Storm Emeralda (M6), sa version japonaise, en images : Méga-Rayquaza ex, AR et secrètes."
 date: 2026-11-12 07:30:00 +0100
 last_modified_at: 2026-11-11 15:00:00 +0100

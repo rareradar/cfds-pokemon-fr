@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Produit Pokémon abîmé ou incomplet reçu à Noël : vendeur ou éditeur, qui fait quoi"
+seo_title: "Produit Pokémon abîmé ou incomplet : qui contacter ?"
 description: "Carte mal coupée, coffret incomplet, code manquant : ce que doit le vendeur pendant deux ans, les 14 jours de l'achat en ligne, et ce que l'éditeur échange vraiment."
 date: 2027-01-02 07:30:00 +0100
 last_modified_at: 2027-01-02 07:30:00 +0100
@@ -178,6 +179,7 @@ R : Vérifier d'abord que l'emballage en annonçait une. Si c'est le cas, l'édi
 ## À lire aussi
 
 - [Pokémon 30ᵉ Anniversaire : y aura-t-il une réimpression ?]({% post_url 2026-12-19-reimpression-pokemon-30-ans-rupture %})
+- [Pokémon 30 ans : ETB, UPC, coffrets et dates]({% post_url 2026-07-01-set-pokemon-30-ans-2026-produits-dates-cartes %})
 - [État d'une carte Pokémon : Mint, Near Mint ou Excellent ?]({% post_url 2026-12-15-etat-carte-pokemon-mint-near-mint-excellent %})
 - [Vérifier l'authenticité d'une carte Pokémon]({% post_url 2026-05-21-verifier-authenticite-carte-pokemon-sans-loupe-uv %})
 - [Cadeaux de Noël Pokémon JCC 2026]({% post_url 2026-12-01-cadeaux-noel-pokemon-jcc-2026 %})

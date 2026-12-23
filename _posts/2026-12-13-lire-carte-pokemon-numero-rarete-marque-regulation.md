@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Lire une carte Pokémon : numéro, symbole de rareté, marque de régulation"
+seo_title: "Lire une carte Pokémon : numéro, rareté, régulation"
 description: "Illustrateur, marque de régulation, code d'extension, numéro sur total, rareté, copyright : les six mentions du bas d'une carte Pokémon, sur un schéma."
 date: 2026-12-13 07:30:00 +0100
 last_modified_at: 2026-12-13 07:30:00 +0100

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Cartes Méga-Évolution ex : trois cartes Récompense, et ce que change le « Z »"
+seo_title: "Cartes Méga-Évolution ex : la règle des trois Récompenses"
 description: "Un Pokémon-ex Méga-Évolution mis K.O. donne 3 cartes Récompense : la règle du livret officiel, l'écart avec les Méga de l'ère XY et ce que l'éditeur dit du Z."
 date: 2027-01-08 07:30:00 +0100
 last_modified_at: 2027-01-08 07:30:00 +0100

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Raretés des cartes Pokémon : les symboles et leurs noms officiels"
+seo_title: "Raretés des cartes Pokémon : symboles et noms officiels"
 slug: guide-raretes-pokemon-mega-2026-reverse-full-art-alt-art-sar
 date: 2026-11-26 07:30:00 +0100
 last_modified_at: "2026-12-11"
@@ -114,7 +115,7 @@ Aucun des communiqués lus n'emploie ces trois mots.
 
 ## Les raretés changent d'une série à l'autre
 
-Cette liste vaut pour Méga-Évolution. Les extensions Écarlate et Violet avaient des cartes « hyper rare », que les communiqués décrivent comme des « cartes texturées dorées », et certaines, comme [Couronne Stellaire](https://the-pokemon-company-international.prezly.com/la-nouvelle-extension-du-jeu-de-cartes-a-collectionner-pokemon-ecarlate-et-violet-couronne-stellaire-introduit-des-pokemon-ex-teracristal-avec-des-illustrations-sur-le-theme-des-cristaux), des cartes Dresseur « HIGH-TECH rare ». L'extension 30ᵉ Anniversaire introduit, d'après [son communiqué](https://the-pokemon-company-international.prezly.com/the-pokemon-company-international-devoile-sa-gamme-de-produits-celebrant-lextension-30-anniversaire-du-jeu-de-cartes-a-collectionner-pokemon), « une toute nouvelle rareté », la « futuriste rare ».
+Cette liste vaut pour Méga-Évolution. Les extensions Écarlate et Violet avaient des cartes « hyper rare », que les communiqués décrivent comme des « cartes texturées dorées », et certaines, comme [Couronne Stellaire](https://the-pokemon-company-international.prezly.com/la-nouvelle-extension-du-jeu-de-cartes-a-collectionner-pokemon-ecarlate-et-violet-couronne-stellaire-introduit-des-pokemon-ex-teracristal-avec-des-illustrations-sur-le-theme-des-cristaux), des cartes Dresseur « HIGH-TECH rare ». L'[extension 30ᵉ Anniversaire](/2026/set-pokemon-30-ans-2026-produits-dates-cartes/) introduit, d'après [son communiqué](https://the-pokemon-company-international.prezly.com/the-pokemon-company-international-devoile-sa-gamme-de-produits-celebrant-lextension-30-anniversaire-du-jeu-de-cartes-a-collectionner-pokemon), « une toute nouvelle rareté », la « futuriste rare ».
 
 ## Rare ne veut pas dire chère
 

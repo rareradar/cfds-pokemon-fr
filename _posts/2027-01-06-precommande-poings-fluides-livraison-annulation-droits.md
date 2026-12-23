@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Précommander Poings Fluides : livraison, débit, annulation, ce que dit la loi"
+seo_title: "Précommande Poings Fluides : livraison, annulation, droits"
 description: "Commander Poings Fluides avant sa sortie du 6 février 2027 : date de livraison, moment du débit, annulation, retard et rétractation, d'après service-public."
 date: 2027-01-06 07:30:00 +0100
 last_modified_at: 2027-01-06 07:30:00 +0100

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Packs Récompense Play! Pokémon – Série 10 : six cartes au logo, dès le 1ᵉʳ janvier 2027"
+seo_title: "Packs Récompense Play! Pokémon Série 10 : les six cartes"
 description: "Packs Récompense Play! Pokémon – Série 10 : six cartes par pack, sept cartes déjà montrées, distribution dès le 1ᵉʳ janvier 2027, et les Kits de Ligue de janvier."
 date: 2026-12-29 07:30:00 +0100
 last_modified_at: 2026-12-29 07:30:00 +0100

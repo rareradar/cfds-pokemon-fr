@@ -47,7 +47,23 @@
   <meta name="twitter:card" content="summary_large_image">
 
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  {%- comment -%}
+    Articles : <title> tiré de seo_title (à défaut title), suffixe de marque seulement s'il tient
+    en 60 caractères. Le JSON-LD BlogPosting de jekyll-seo-tag est retiré : le bloc Article plus bas
+    est plus complet, et deux déclarations avec deux auteurs différents se contredisaient.
+  {%- endcomment -%}
+  {%- if page.layout == "post" -%}
+    {%- assign _t = page.seo_title | default: page.title -%}
+    {%- assign _t_full = _t | append: " | " | append: site.title -%}
+    {%- if _t_full.size <= 60 -%}{%- assign _t = _t_full -%}{%- endif %}
+  <title>{{ _t | escape }}</title>
+    {%- capture _seo -%}{% seo title=false %}{%- endcapture -%}
+    {%- assign _seo_head = _seo | split: '<script type="application/ld+json">' -%}
+    {%- assign _seo_tail = _seo_head[1] | split: '</script>' %}
+  {{ _seo_head[0] }}{{ _seo_tail[1] }}
+  {%- else %}
   {% seo %}
+  {%- endif %}
   {% feed_meta %}
 
   {%- comment -%} Tâche 4 — Link RSS alternate explicite (après feed_meta) {%- endcomment -%}

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Vocabulaire du collectionneur Pokémon : le glossaire de l'ère Méga"
+seo_title: "Glossaire Pokémon : le vocabulaire du collectionneur"
 description: "ETB, display, slab, raw, pop report, pull rate, SAR : 61 mots du collectionneur Pokémon définis en une à trois phrases, avec un index alphabétique."
 date: 2026-12-09 07:30:00 +0100
 last_modified_at: 2026-12-09 07:30:00 +0100
@@ -71,7 +72,7 @@ Les exemples viennent de **Règne Delta**, dernière extension sortie en France 
 - **Bundle**{: #bundle} : nom courant du « lot de boosters » : une boîte de 6 boosters, sans accessoire.
 - **Tripack**{: #tripack} : pack de 3 boosters vendu avec une carte promo.
 - **Blister**{: #blister} : emballage sous coque plastique dans lequel les boosters se vendent à l'unité ou par trois.
-- **Collection Premium, Collection Ultra-Premium**{: #collection-premium} : coffrets à thème qui ajoutent aux boosters des cartes promo et des accessoires. Le contenu de ceux de la gamme 30ᵉ Anniversaire est détaillé dans [les cadeaux de Noël 2026](/2026/cadeaux-noel-pokemon-jcc-2026/).
+- **Collection Premium, Collection Ultra-Premium**{: #collection-premium} : coffrets à thème qui ajoutent aux boosters des cartes promo et des accessoires. Le contenu de ceux de la gamme 30ᵉ Anniversaire est détaillé dans [la fiche du set 30ᵉ Anniversaire](/2026/set-pokemon-30-ans-2026-produits-dates-cartes/), et [les cadeaux de Noël 2026](/2026/cadeaux-noel-pokemon-jcc-2026/) aident à choisir entre eux.
 - **Deck Combat**{: #deck-combat} : 60 cartes fixes, prêtes à jouer. Il ne contient aucun booster.
 - **Avant-première**{: #avant-premiere} : tournois organisés en boutique avant la sortie officielle d'une extension.
 - **Boîtier Stratégies et Combats**{: #boitier-strategies-et-combats} : le produit des Avant-premières. Il contient un deck de 40 cartes, 4 boosters et une carte promo parmi quatre.

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Cadeaux de Noël Pokémon JCC 2026 : quoi offrir selon le budget et la personne"
+seo_title: "Cadeaux de Noël Pokémon 2026 : quoi offrir selon le budget"
 description: "Cadeaux de Noël Pokémon JCC 2026 : le bon coffret pour un enfant, un joueur ou un collectionneur, de 6 à 230 €, avec le contenu officiel et le prix conseillé."
 date: 2026-12-01 07:30:00 +0100
 last_modified_at: 2026-12-10 17:45:00 +0100

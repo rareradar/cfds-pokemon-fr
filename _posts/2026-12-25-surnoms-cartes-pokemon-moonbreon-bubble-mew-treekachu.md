@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "« Moonbreon », « Bubble Mew », « Treekachu » : quelle carte se cache derrière le surnom ?"
+seo_title: "Moonbreon, Bubble Mew, Treekachu : quelles cartes ?"
 description: "Moonbreon, Sunbreon, Bubble Mew, Treekachu, Mewtube, ADP : le nom français officiel, l'extension et le numéro de chaque carte, relevés un par un."
 date: 2026-12-25 07:30:00 +0100
 last_modified_at: 2026-12-25 07:30:00 +0100

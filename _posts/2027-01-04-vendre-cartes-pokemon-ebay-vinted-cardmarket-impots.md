@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Vendre ses cartes Pokémon : eBay, Vinted, Cardmarket, et ce que voit le fisc"
+seo_title: "Vendre ses cartes Pokémon : eBay, Vinted et les impôts"
 description: "Vendre ses cartes Pokémon sur eBay, Vinted ou Cardmarket : les frais publiés par chaque plateforme, le seuil de 30 ventes ou 2 000 €, et ce qui est imposable."
 date: 2027-01-04 07:30:00 +0100
 last_modified_at: 2027-01-04 07:30:00 +0100

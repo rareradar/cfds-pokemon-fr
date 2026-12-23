@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Faire grader ses cartes Pokémon depuis la France : ce que change PSA Europe"
+seo_title: "Faire grader ses cartes Pokémon depuis la France (PSA)"
 description: "PSA note désormais à Francfort les cartes envoyées depuis l'Union européenne. Les changements de service de 2026 datés, les niveaux ouverts, le trajet du colis."
 date: 2026-12-17 07:30:00 +0100
 last_modified_at: 2026-12-17 07:30:00 +0100
@@ -192,6 +193,7 @@ R : Non. PSA parle de délais estimés et précise qu'ils ne sont pas garantis.
 {% assign pe2 = site.posts | where: "slug", "etat-carte-pokemon-mint-near-mint-excellent" | first %}{% if pe2 %}- [État d'une carte Pokémon : Mint, Near Mint ou Excellent ?]({{ pe2.url | relative_url }})
 {% endif %}{% assign pg = site.posts | where: "slug", "glossaire-pokemon-vocabulaire-collectionneur" | first %}{% if pg %}- [Le glossaire du collectionneur Pokémon]({{ pg.url | relative_url }})
 {% endif %}- [Pokémon 30 ans : ouvrir, garder scellé ou grader]({% post_url 2026-07-01-pokemon-30-ans-ouvrir-garder-scelle-grader %})
+- [Pokémon 30 ans : ETB, UPC, coffrets et dates]({% post_url 2026-07-01-set-pokemon-30-ans-2026-produits-dates-cartes %})
 - [Vérifier l'authenticité d'une carte Pokémon]({% post_url 2026-05-21-verifier-authenticite-carte-pokemon-sans-loupe-uv %})
 
 ---

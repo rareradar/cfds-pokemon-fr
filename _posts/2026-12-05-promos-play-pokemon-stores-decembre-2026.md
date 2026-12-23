@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Play! Pokémon Stores : les trois cartes promo de décembre 2026"
+seo_title: "Play! Pokémon Stores : les 3 cartes promo de décembre 2026"
 description: "Pyrobut, Séléroc et Méga Signal estampillées Play! Pokémon : quelle carte dans quel tournoi, à partir de quand, et comment trouver un magasin participant."
 date: 2026-12-05 07:30:00 +0100
 last_modified_at: 2026-12-05 07:30:00 +0100

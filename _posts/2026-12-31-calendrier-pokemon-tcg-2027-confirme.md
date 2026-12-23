@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Calendrier Pokémon TCG 2027 : les dates confirmées, et rien d'autre"
+seo_title: "Calendrier Pokémon TCG 2027 : les dates confirmées"
 description: "Calendrier Pokémon TCG 2027 : six dates confirmées par l'éditeur, ce qui est annoncé sans jour précis pour la France et ce qui n'est pas annoncé du tout."
 date: 2026-12-31 07:30:00 +0100
 last_modified_at: 2026-12-31 07:30:00 +0100

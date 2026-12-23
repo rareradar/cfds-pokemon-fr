@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Carte Pokémon achetée sur eBay : ce que couvre la Garantie client, et jusqu'à quand"
+seo_title: "Carte Pokémon sur eBay : ce que couvre la Garantie client"
 description: "Carte non reçue, mauvaise carte, carte abîmée : les délais de la Garantie client eBay cités mot à mot, les cas exclus et ce qui fait perdre la couverture."
 date: 2026-12-27 07:30:00 +0100
 last_modified_at: 2026-12-27 07:30:00 +0100

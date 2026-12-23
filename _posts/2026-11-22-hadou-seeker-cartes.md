@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Hadou Seeker (Aura Seeker, M7) : les cartes, et ce qu'on sait de Poings Fluides"
+seo_title: "Hadou Seeker (Aura Seeker, M7) : les cartes de l'extension"
 description: "Hadou Seeker, aussi appelée Aura Seeker, est sortie au Japon le 27 novembre 2026 : 114 cartes dont 36 secrètes, trois Méga « Z » ex menées par Méga-Lucario, une SAR signée Tetsuo Hara, et Poings Fluides annoncé en France pour février 2027."
 date: 2026-11-22 07:30:00 +0100
 last_modified_at: 2026-11-30 15:30:00 +0100

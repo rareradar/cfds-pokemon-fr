@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Acheter une carte Pokémon à l'unité sur Cardmarket : le premier achat, étape par étape"
+seo_title: "Acheter une carte Pokémon sur Cardmarket : premier achat"
 description: "Trouver la bonne version d'une carte, lire une offre, comprendre les frais de port et l'envoi suivi, réagir si la commande n'arrive pas : les règles de Cardmarket."
 date: 2027-01-10 07:30:00 +0100
 last_modified_at: 2027-01-10 07:30:00 +0100

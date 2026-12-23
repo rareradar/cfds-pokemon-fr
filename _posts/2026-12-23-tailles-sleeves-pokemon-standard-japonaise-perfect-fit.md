@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Tailles de sleeves Pokémon : standard, japonaise, perfect fit, jumbo"
+seo_title: "Tailles de sleeves Pokémon : standard, japonaise, jumbo"
 description: "Quelle taille de sleeve pour une carte Pokémon : les dimensions relevées sur les fiches Ultra PRO, Dragon Shield et Ultimate Guard, et le piège de la taille japonaise."
 date: 2026-12-23 07:30:00 +0100
 last_modified_at: 2026-12-23 07:30:00 +0100

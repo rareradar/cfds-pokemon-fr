@@ -1,6 +1,7 @@
 ---
 layout: "post"
 title: "Top-loader, semi-rigide, étui magnétique : quel porte-carte pour quoi"
+seo_title: "Top-loader, semi-rigide ou étui magnétique : que choisir"
 description: "Top-loader, Card Saver 1, étui magnétique, deck box : à quoi sert chaque porte-carte Pokémon, d'après les fiches Ultra PRO et Cardboard Gold."
 dek: "Quatre contenants, quatre usages. Ce que les fabricants écrivent sur leurs fiches, et rien d'autre."
 date: 2026-11-21 07:30:00 +0100
