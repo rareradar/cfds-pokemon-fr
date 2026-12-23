@@ -21,7 +21,7 @@
     og:image + twitter:card — AVANT {% seo %} pour que notre twitter:card soit lue en premier.
     jekyll-seo-tag produit twitter:card=summary (pas d'image détectée via page.image).
     Les crawlers Twitter/X lisent la première occurrence : la nôtre (summary_large_image) prime.
-    Fallback : rareradar-logo-2.png (835×212) en attendant un asset OG 1200×630 dédié.
+    Fallback : assets/refonte/partage.jpg (1200×630).
   {%- endcomment -%}
   {%- if page.og_image -%}
     {%- assign _og_image = page.og_image | absolute_url -%}
@@ -30,7 +30,7 @@
   {%- elsif site.logo -%}
     {%- assign _og_image = site.logo | absolute_url -%}
   {%- else -%}
-    {%- assign _og_image = "/assets/images/rareradar-logo-2.png" | absolute_url -%}
+    {%- assign _og_image = "/assets/refonte/partage.jpg" | absolute_url -%}
   {%- endif -%}
   <meta property="og:image" content="{{ _og_image }}">
   <meta name="twitter:image" content="{{ _og_image }}">
@@ -77,6 +77,7 @@
     "name": "RareRadar Lab",
     "alternateName": "RareRadar",
     "url": {{ site.url | append: site.baseurl | jsonify }},
+    "logo": {{ "/apple-touch-icon.png" | absolute_url | jsonify }},
     "description": "Guides et dossiers indépendants sur les cartes Pokémon TCG : raretés, cotes de revente, accessoires, conservation, grading.",
     "knowsAbout": ["Pokémon TCG", "cartes à collectionner", "grading PSA", "raretés Méga", "Pokécardex", "TCGdex"]
   }

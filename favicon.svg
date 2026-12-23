@@ -1,7 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect width="64" height="64" rx="12" ry="12" fill="#0d1018"/>
-  <text x="32" y="48" text-anchor="middle"
-        font-family="Arial Black, Helvetica, sans-serif"
-        font-weight="900" font-size="46" fill="#d97246"
-        letter-spacing="-2">R</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64"><rect width="64" height="64" rx="11" fill="#141a2b"/>
+<path fill-rule="evenodd" fill="#fff" d="M13 54V10h22a14 14 0 0 1 0 28H23.500V54ZM23.500 19.500v9H34a4.500 4.500 0 0 0 0-9Z"/><polygon points="29,41.500 41.500,41.500 52,54 39.500,54" fill="#ffd02e"/>
 </svg>

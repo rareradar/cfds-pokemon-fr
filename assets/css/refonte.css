@@ -691,3 +691,4 @@ main > section, main > .shell { color: #eef2fb; }
   .js .prose tbody td::before { position: static; float: left; margin: .1rem 0 0 -6.9rem; }
 }
 .page .rayon h2, .rayon--acheter .tab { color: #b57bfa; }
+.mark { display: inline-flex; align-items: center; } .mark img { height: 1.65rem; width: auto; margin-right: .6rem; } .mark small { align-self: baseline; padding-top: .3em; } .site-head__in { align-items: center; }
