@@ -6,6 +6,7 @@ date: 2026-07-02 09:00:00 +0200
 n: 7
 slug: pokemon-30-ans-ouvrir-garder-scelle-grader
 sujet: etat
+reponse: "Pour la plupart des acheteurs, mieux vaut ouvrir, ou acheter à l'unité la carte voulue. Garder une boîte scellée reste un pari, car rien ne garantit qu'elle prendra de la valeur. Le grading ne se justifie que si la carte gradée se vend nettement plus cher que la carte brute, frais compris."
 rarity: ir
 read_time: 5
 cover_image: /assets/images/posts/pokemon-30-ans-ouvrir-garder-scelle-grader-v2.png
@@ -33,9 +34,8 @@ _cfds:
 
 Pour la quasi-totalité des acheteurs, ouvrir est le bon choix. Voici pourquoi, au calcul.
 
-## La réponse courte (avant que vous achetiez)
+## Selon votre profil
 
-Trois profils, trois réponses directes :
 
 - **Collectionneur pur** : ouvrir pour les cartes, sans attente financière — ce set est fait pour ça.
 - **Investisseur scellé** : les UPC Journée et Soirée (6 nov.) sont le hold prioritaire — tirage plus limité, vague 4, prix d'entrée plus élevé. Une ETB scellée sur un set anniversaire reste un pari raisonnable (précédent : l'ETB Celebrations 25 ans, une cinquantaine d'euros à la sortie, se revend **650 € scellée aujourd'hui en France**), mais le 30th sort en release mondial massif — ne pas empiler sans surveiller le print run.

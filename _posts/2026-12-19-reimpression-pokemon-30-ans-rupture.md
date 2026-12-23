@@ -8,6 +8,7 @@ last_modified_at: 2026-12-23 11:55:00 +0100
 n: 25
 slug: reimpression-pokemon-30-ans-rupture
 sujet: sorties
+reponse: "Aucune réimpression n'est annoncée pour cette gamme au 2 décembre 2026. Le service client Pokémon écrit seulement, pour le JCC en général, que les produits réimprimés reviennent en magasin « aussi vite que possible », sans donner de date."
 rarity: ar
 read_time: 5
 cover_image: /assets/images/posts/reimpression-pokemon-30-ans-rupture-v2.png

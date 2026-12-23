@@ -4,6 +4,7 @@ title: "Vraie ou fausse carte Pokémon : ce que disent les sources officielles"
 seo_title: "Vraie ou fausse carte Pokémon : comment vérifier"
 slug: verifier-authenticite-carte-pokemon-sans-loupe-uv
 sujet: identifier
+reponse: "Devant une lumière vive, une fausse carte laisse souvent voir à travers, d'après Pokémon. Il faut aussi la comparer à la photo officielle : si le « e » de Pokémon n'a pas d'accent, Cardmarket la considère comme fausse. Une carte opaque n'est pas authentique pour autant."
 date: 2026-05-21 11:00:00 +0200
 last_modified_at: "2026-12-11"
 n: 5

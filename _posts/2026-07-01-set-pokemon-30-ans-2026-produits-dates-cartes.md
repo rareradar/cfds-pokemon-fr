@@ -7,6 +7,7 @@ last_modified_at: 2026-12-02 09:00:00 +0100
 n: 6
 slug: set-pokemon-30-ans-2026-produits-dates-cartes
 sujet: sorties
+reponse: "Toute la gamme 30ᵉ Anniversaire est sortie en France, de l'ETB le 16 septembre à l'UPC Journée le 27 novembre. Elle se vend dans les grandes enseignes culturelles et les boutiques spécialisées, qui gèrent chacune leur stock. Pokécardex relève un prix conseillé de 55,99 € pour l'ETB et de 229,99 € pour l'UPC."
 rarity: secret_rare
 read_time: 7
 cover_image: /assets/images/posts/set-pokemon-30-ans-2026-produits-dates-cartes-v2.png

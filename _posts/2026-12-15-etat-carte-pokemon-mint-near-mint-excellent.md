@@ -7,6 +7,7 @@ last_modified_at: 2026-12-15 07:30:00 +0100
 n: 23
 slug: etat-carte-pokemon-mint-near-mint-excellent
 sujet: etat
+reponse: "Une carte est Near Mint si ses marques blanches sont très rares et très petites, sans éraflure ni voile visible. Avec quelques marques sur les bords, ou des éraflures qu'on ne voit que de près, elle passe en Excellent. Mint suppose qu'elle ait l'air de sortir du booster à l'instant."
 rarity: alt
 read_time: 7
 cover_image: /assets/images/posts/etat-carte-pokemon-mint-near-mint-excellent-v2.png

@@ -8,6 +8,7 @@ last_modified_at: 2026-12-03 07:30:00 +0100
 n: 17
 slug: poings-fluides-cartes
 sujet: sorties
+reponse: "Poings Fluides sort en France le samedi 6 février 2027, avec des tournois d'Avant-première à partir du 23 janvier. L'éditeur annonce plus de 110 cartes et en a montré quatre en français, toutes des Méga-ex."
 rarity: fa
 read_time: 4
 cover_image: /assets/images/posts/poings-fluides-cartes-v2.png

@@ -7,6 +7,7 @@ last_modified_at: 2026-12-11 07:30:00 +0100
 n: 21
 slug: combien-vaut-ma-carte-pokemon
 sujet: identifier
+reponse: "Elle vaut ce que des acheteurs viennent de payer pour la même carte, avec le même numéro, la même langue, la même finition et le même état. Les ventes terminées d'eBay donnent ce prix, alors qu'une annonce en cours ne montre que ce que le vendeur demande."
 rarity: fa
 read_time: 5
 cover_image: /assets/images/posts/combien-vaut-ma-carte-pokemon-v2.png
