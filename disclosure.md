@@ -40,11 +40,6 @@ permalink: /disclosure/
           <strong>Aucun article payé par une marque.</strong>
         </li>
         <li>
-          <strong>Aucun produit offert pour rédaction.</strong> Aucune marque n'envoie de produit
-          à RareRadar. Si un lecteur nous en confie un pour analyse, la source est mentionnée
-          dans l'article.
-        </li>
-        <li>
           <strong>Aucune publicité native déguisée.</strong> Pas de "sponsorisé" sans étiquette.
           Pas de classement biaisé par une commission supérieure d'un marchand.
         </li>
