@@ -43,7 +43,7 @@ Aucun article ne repose sur un produit testé en main, et aucun ne le prétend. 
 
 RareRadar participe au programme eBay Partner Network. Certains liens eBay sont des liens partenaires : si tu achètes après un clic, le site touche une commission, et tu paies le même prix. Tu les reconnais à leur adresse, qui contient `campid=`.
 
-C'est le seul programme. Le site ne participe plus au programme Amazon Partenaires, et les liens Amazon qui restent dans d'anciens articles ne lui rapportent rien. Cardmarket est cité comme source, sans affiliation. Aucun article n'est commandité et aucune marque n'envoie de produit. Tout est détaillé sur la page [Transparence](/disclosure/).
+C'est le seul programme. Le site ne participe plus au programme Amazon Partenaires, et les liens Amazon qui restent dans d'anciens articles ne lui rapportent rien. Cardmarket est cité comme source, sans affiliation. Tout est détaillé sur la page [Transparence](/disclosure/).
 
 ## Le badge de rareté
 

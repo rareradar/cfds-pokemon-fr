@@ -54,14 +54,6 @@ permalink: /disclosure/
         </li>
       </ul>
 
-      <h2>Le cas Poké Korean</h2>
-      <p>
-        Poké Korean apparaît dans nos contenus comme référence boutique non monétisée&nbsp;:
-        <strong>aucune commission, aucun reversement, aucun contrat d'affiliation</strong>. Les liens vers
-        <a href="https://poke-korean.fr" rel="noopener">poke-korean.fr</a> sont des références
-        éditoriales informant le lecteur, pas des liens publicitaires.
-      </p>
-
       <h2>Vérifier un lien</h2>
       <p>
         Tu peux vérifier la présence du tag affilié dans n'importe quel lien sortant en
