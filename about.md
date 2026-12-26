@@ -79,8 +79,7 @@ contient <code>campid=</code>.</p>
 <h2>Tes données</h2>
 
 <p>Il n'y a ni publicité ni compte à créer. La mesure d'audience passe par
-Cloudflare Web Analytics, et ton adresse e-mail n'est demandée que si tu
-t'inscris à la newsletter. Comme sur tout site, quelques prestataires
+Cloudflare Web Analytics, et le site ne te demande pas ton adresse e-mail. Comme sur tout site, quelques prestataires
 techniques voient passer ton adresse IP&nbsp;: la
 <a href="/confidentialite/">politique de confidentialité</a> dit lesquels et
 pourquoi.</p>
@@ -89,8 +88,8 @@ pourquoi.</p>
 
 <p>Écris à <a href="mailto:contact@rareradar.fr"><strong>contact@rareradar.fr</strong></a>
 avec l'adresse de l'article et le passage concerné. C'est aussi la bonne
-adresse pour proposer un sujet. Pour suivre les nouveaux articles, il y a la
-<a href="/newsletter/">newsletter</a> et le <a href="/feed.xml">flux RSS</a>.</p>
+adresse pour proposer un sujet. Pour suivre les nouveaux articles, il y a le
+<a href="/feed.xml">flux RSS</a>.</p>
 
     </div>
   </section>

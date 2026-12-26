@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Politique de confidentialité
-description: "Quelles données RareRadar.fr envoie, à quels prestataires et pourquoi : GitHub, Cloudflare, Google Fonts, Brevo. Aucun cookie publicitaire."
+description: "Quelles données RareRadar.fr envoie, à quels prestataires et pourquoi : GitHub et Cloudflare, Google Fonts sur quelques pages. Aucun cookie publicitaire."
 permalink: /confidentialite/
 ---
 
@@ -10,8 +10,8 @@ permalink: /confidentialite/
     <header class="article__head">
       <h1 class="article__title h-1">Politique de confidentialité.</h1>
       <p class="article__dek lede">
-        RareRadar.fr n'affiche pas de publicité et ne demande pas de compte. Ton adresse e-mail n'est
-        demandée que pour la newsletter. Quelques prestataires techniques reçoivent ton adresse IP
+        RareRadar.fr n'affiche pas de publicité et ne demande ni compte ni adresse e-mail.
+        Quelques prestataires techniques reçoivent ton adresse IP
         quand tu ouvres une page&nbsp;: ils sont tous listés ici.
       </p>
     </header>
@@ -21,7 +21,7 @@ permalink: /confidentialite/
       <h2>Données collectées</h2>
       <p>
         Aucun compte n'est requis et aucun cookie publicitaire (Google Ads, Facebook Pixel, etc.)
-        n'est posé. Le seul formulaire du site est celui de la newsletter.
+        n'est posé. Le site ne contient aucun formulaire d'inscription.
       </p>
       <p>
         <strong>Mesure d'audience.</strong> Seul <strong>Cloudflare Web Analytics</strong> est utilisé. Ce
@@ -35,9 +35,9 @@ permalink: /confidentialite/
       </ul>
 
       <p>
-        <strong>Newsletter.</strong> Si tu t'inscris, ton adresse e-mail est envoyée à Brevo, qui
-        gère la liste et les envois. L'inscription repose sur ton consentement et doit être confirmée
-        par e-mail. Chaque envoi contient un lien de désinscription.
+        <strong>Ancienne newsletter.</strong> L'inscription n'est plus proposée depuis le 26 décembre 2026. Si tu
+        t'étais inscrit, ton adresse avait été envoyée à Brevo, qui gérait la liste&nbsp;: écris à
+        l'adresse du site pour la faire supprimer.
       </p>
       <p>
         <strong>E-mail de contact.</strong> Si tu écris à l'adresse du site, ton message et ton
@@ -68,18 +68,16 @@ permalink: /confidentialite/
 
       <h2>Prestataires qui reçoivent des données</h2>
       <p>
-        Afficher une page oblige ton navigateur à contacter ces services, qui reçoivent alors ton
-        adresse IP. GitHub, Cloudflare et Google sont des entreprises américaines.
+        Quand tu affiches une page, ton navigateur contacte les services dont elle a besoin. Ils
+        reçoivent alors ton adresse IP. GitHub, Cloudflare et Google sont des entreprises américaines.
       </p>
       <ul>
         <li><strong>GitHub, Inc.</strong> héberge le site avec GitHub Pages. GitHub
         <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages" rel="noopener">indique</a>
         enregistrer l'adresse IP des visiteurs pour des raisons de sécurité.</li>
         <li><strong>Cloudflare, Inc.</strong> gère le nom de domaine (DNS) et la mesure d'audience.</li>
-        <li><strong>Google Fonts</strong> fournit les polices de caractères, chargées depuis les
-        serveurs de Google.</li>
-        <li><strong>Brevo</strong> fournit le formulaire de la newsletter. Son script est chargé sur
-        les pages où le formulaire apparaît, même si tu ne t'inscris pas.</li>
+        <li><strong>Google Fonts</strong> fournit les polices de quelques pages annexes.
+        Les autres pages utilisent des polices hébergées sur le site.</li>
       </ul>
       <p>RareRadar ne vend aucune donnée et n'en partage pas à des fins commerciales.</p>
 
