@@ -19,17 +19,13 @@
   CSS : voir assets/css/style.css section .newsletter-cta
 {%- endcomment -%}
 
-<aside class="newsletter-cta" aria-labelledby="newsletter-cta-title">
+<aside class="newsletter-cta" aria-label="Inscription à la newsletter">
   <div class="newsletter-cta__inner">
+    {%- unless page.url == "/newsletter/" %}
     <p class="newsletter-cta__eyebrow">Newsletter RareRadar</p>
-    <h3 id="newsletter-cta-title" class="newsletter-cta__title">
-      Les nouveaux articles RareRadar, par email
-    </h3>
-    <p class="newsletter-cta__lede">
-      Chaque nouveau dossier — authenticité, conservation, sorties
-      ère Méga, repérage de fakes — part aussi par email. Pas de cadence fixe,
-      pas de cotes, pas de spam, désinscription en 1 clic.
-    </p>
+    <h3 id="newsletter-cta-title" class="newsletter-cta__title">Les nouveaux articles par e-mail</h3>
+    <p class="newsletter-cta__lede">Les sorties Pokémon en France et les guides pour collectionneurs. Il n'y a pas de rythme fixe, et tu te désinscris en un clic.</p>
+    {%- endunless %}
 
     {%- comment -%} Messages succès / erreur Brevo (IDs requis par main.js) {%- endcomment -%}
     <div id="error-message" class="sib-form-message-panel newsletter-cta__msg newsletter-cta__msg--error" role="alert">
@@ -50,7 +46,7 @@
           data-type="subscription"
           novalidate>
 
-      <label class="newsletter-cta__label" for="EMAIL">Ton email</label>
+      <label class="newsletter-cta__label" for="EMAIL">Ton e-mail</label>
       <div class="newsletter-cta__row">
         <input type="email"
                id="EMAIL"

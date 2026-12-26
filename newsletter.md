@@ -1,20 +1,16 @@
 ---
 layout: default
 title: "Newsletter : les nouveaux articles par e-mail"
-description: "Reçois par email les nouveaux dossiers RareRadar sur les cartes Pokémon TCG : authenticité, conservation, sorties ère Méga. Cadence libre, pas de spam, désinscription en 1 clic."
+description: "Reçois par e-mail les nouveaux articles de RareRadar : sorties Pokémon en France et guides pour les collectionneurs. Désinscription en un clic."
 permalink: /newsletter/
 ---
 
 <section class="shell newsletter-page">
   <div class="newsletter-page__intro">
-    <p class="eyebrow">Newsletter</p>
-    <h1>Les nouveaux articles RareRadar, directement par email</h1>
+    <h1>Les nouveaux articles par e-mail</h1>
     <p class="lede">
-      Chaque nouveau dossier — authenticité, conservation, sorties
-      ère Méga, repérage de fakes — part aussi par email à ceux qui ne
-      suivent pas le site au quotidien. Pas de cadence fixe, pas de cotes
-      bidon, pas de spam. Juste les publis utiles, à la fréquence où elles
-      sortent.
+      Les sorties Pokémon en France et les guides pour estimer, protéger ou faire
+      grader ses cartes, sans avoir à surveiller le site.
     </p>
   </div>
 
@@ -23,20 +19,20 @@ permalink: /newsletter/
   </div>
 
   <div class="newsletter-page__faq">
-    <h2>À quoi tu t'inscris exactement</h2>
+    <h2>Ce que tu reçois</h2>
     <ul>
-      <li><strong>1 email à chaque publi marquante</strong> — fréquence variable, dépend du calendrier de publication.</li>
-      <li><strong>Sujets traités</strong> — authenticité, conservation, repérage de fakes, sorties de set ère Méga, dossiers collectionneur.</li>
-      <li><strong>Pas de cotes</strong> — RareRadar n'est pas un service de pricing : seul ce qui est vérifié est publié.</li>
-      <li><strong>Pas d'affiliation forcée</strong> — les liens Amazon ou eBay apparaissent uniquement si l'article en parle, jamais en bandeau publicitaire.</li>
-      <li><strong>Désinscription en 1 clic</strong> — RGPD-compliant, lien dans chaque email.</li>
+      <li>Un e-mail quand un article vaut le détour. Il n'y a pas de rythme fixe.</li>
+      <li>Aucune publicité. Certains articles contiennent des liens eBay partenaires, toujours signalés.</li>
+      <li>Un lien de désinscription dans chaque envoi.</li>
     </ul>
 
-    <h2>Qui écrit cette newsletter</h2>
+    <h2>Ton adresse</h2>
     <p>
-      RareRadar est un projet éditorial indépendant sur les cartes Pokémon TCG en
-      français. Pas d'équipe marketing, pas de sponsor caché — juste un
-      collectionneur qui partage ce qu'il vérifie au fil des publications.
+      Elle est envoyée à Brevo, le prestataire qui gère la liste, et ne sert qu'à la
+      newsletter. Après l'inscription, un premier e-mail te demande de confirmer.
+      Le reste est dans la <a href="/confidentialite/">politique de confidentialité</a>.
     </p>
+
+    <p>Tu préfères ne pas donner ton adresse ? Le <a href="/feed.xml">flux RSS</a> annonce les mêmes articles.</p>
   </div>
 </section>
