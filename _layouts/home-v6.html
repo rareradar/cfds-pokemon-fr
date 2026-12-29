@@ -1,7 +1,6 @@
 ---
 layout: default
 ---
-{%- assign tries = site.posts | sort: 'n' | reverse -%}
 {%- assign h = '/assets/refonte/heros/' | relative_url -%}
   <section class="ask" aria-labelledby="ask-title">{% include fond.html %}
     <div class="wrap ask__in">
@@ -30,6 +29,18 @@ layout: default
     </div>
   </section>
 
+  <section class="band" id="derniers" aria-labelledby="new-title">
+    <div class="wrap">
+      <div class="band__head">
+        <h2 id="new-title">Derniers articles</h2>
+        <p>Un nouvel article tous les deux jours environ.</p>
+      </div>
+      {%- assign derniers = site.posts | slice: 0, 4 %}
+      {% include recents.html posts=derniers publie=true %}
+      <p class="derniers__tous"><a href="{{ '/articles/' | relative_url }}">Voir les {{ site.posts.size }} articles</a></p>
+    </div>
+  </section>
+
   <section class="band band--sheet" id="extensions" aria-labelledby="ext-title">
     <div class="wrap">
       <div class="band__head">
@@ -48,14 +59,6 @@ layout: default
         <p>Les articles rangés par sujet. La date est celle de la dernière vérification.</p>
       </div>
       {% include sujets.html limite=6 %}
-    </div>
-  </section>
-
-  <section class="band band--sheet" aria-labelledby="new-title">
-    <div class="wrap">
-      <div class="band__head"><h2 id="new-title">Derniers ajouts</h2></div>
-      {%- assign derniers = tries | slice: 0, 4 %}
-      {% include recents.html posts=derniers %}
     </div>
   </section>
 

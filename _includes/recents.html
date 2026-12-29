@@ -1,6 +1,6 @@
-{%- comment -%} Liste de vignettes. Param : posts. {%- endcomment -%}
+{%- comment -%} Liste de vignettes. Params : posts, publie (true = date de publication au lieu de la dernière vérification). {%- endcomment -%}
 <ul class="latest">
 {%- for post in include.posts %}
-  <li class="s--{{ post.sujet | default: 'sorties' }}"><a href="{{ post.url | relative_url }}">{% include vignette.html post=post %}<span><b>{{ post.title | replace: " :", "&nbsp;:" | replace: " ?", "&nbsp;?" }}</b>{% include verifie.html post=post %}</span></a></li>
+  <li class="s--{{ post.sujet | default: 'sorties' }}"><a href="{{ post.url | relative_url }}">{% include vignette.html post=post %}<span><b>{{ post.title | replace: "« ", "«&nbsp;" | replace: " »", "&nbsp;»" | replace: " :", "&nbsp;:" | replace: " ?", "&nbsp;?" }}</b>{% if include.publie %}<time datetime="{{ post.date | date: '%Y-%m-%d' }}">Publié le {% include date-fr.html date=post.date style="court" %}</time>{% else %}{% include verifie.html post=post %}{% endif %}</span></a></li>
 {%- endfor %}
 </ul>

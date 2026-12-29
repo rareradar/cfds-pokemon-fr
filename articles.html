@@ -8,5 +8,10 @@ description: La bibliothèque complète des guides et dossiers RareRadar sur les
 <div class="page page--liste"><div class="wrap">
   <h1>Tous les articles</h1>
   {% include recherche.html %}
+  <section class="derniers-liste" aria-labelledby="new-title">
+    <h2 id="new-title">Derniers articles</h2>
+    {%- assign derniers = site.posts | slice: 0, 4 %}
+    {% include recents.html posts=derniers publie=true %}
+  </section>
   {% include sujets.html %}
 </div></div>
