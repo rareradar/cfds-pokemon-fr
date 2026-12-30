@@ -119,6 +119,48 @@ Les parties se jouent avec un deck de 40 cartes et 4 cartes Récompense, contre 
 | Hexadron | MEP 123 | Depuis le Poste Actif, son talent Brigade Unie attache une Énergie Combat de base du deck à chaque Hexadron du Banc |
 | Persian | MEP 124 | Tranche Cupide inflige 20 dégâts par carte en main |
 
+<figure class="illustration">
+  <div style="width:100%; display:grid; grid-template-columns:repeat(auto-fit, minmax(150px,1fr)); gap:0.75rem; justify-items:center; align-items:start; padding:1rem 0;">
+    <div style="text-align:center;">
+      <img src="{{ '/assets/images/posts/avant-premieres-poings-fluides-boitier-strategies-combats/tortank-mep-121.webp' | relative_url }}"
+           alt="Carte promo française Tortank, 170 PV, numéro MEP 121, logo Poings Fluides estampillé sur l'illustration, talent Pompe Jaillissante et attaque Éclaboussure Massive"
+           width="660" height="920"
+           loading="lazy" decoding="async"
+           style="width:100%; max-width:220px; height:auto; border-radius:6px;">
+      <p style="font-family:'JetBrains Mono', monospace; font-size:9px; color:#9b9789; letter-spacing:1.2px; margin-top:0.4rem;">TORTANK · MEP 121</p>
+    </div>
+    <div style="text-align:center;">
+      <img src="{{ '/assets/images/posts/avant-premieres-poings-fluides-boitier-strategies-combats/mackogneur-mep-122.webp' | relative_url }}"
+           alt="Carte promo française Mackogneur, 180 PV, numéro MEP 122, logo Poings Fluides estampillé sur l'illustration, talent Bras Bien Entraînés et attaque Combat Courageux"
+           width="660" height="920"
+           loading="lazy" decoding="async"
+           style="width:100%; max-width:220px; height:auto; border-radius:6px;">
+      <p style="font-family:'JetBrains Mono', monospace; font-size:9px; color:#9b9789; letter-spacing:1.2px; margin-top:0.4rem;">MACKOGNEUR · MEP 122</p>
+    </div>
+    <div style="text-align:center;">
+      <img src="{{ '/assets/images/posts/avant-premieres-poings-fluides-boitier-strategies-combats/hexadron-mep-123.webp' | relative_url }}"
+           alt="Carte promo française Hexadron, 90 PV, numéro MEP 123, logo Poings Fluides estampillé sur l'illustration, talent Brigade Unie et attaque Attaque Puissante"
+           width="660" height="920"
+           loading="lazy" decoding="async"
+           style="width:100%; max-width:220px; height:auto; border-radius:6px;">
+      <p style="font-family:'JetBrains Mono', monospace; font-size:9px; color:#9b9789; letter-spacing:1.2px; margin-top:0.4rem;">HEXADRON · MEP 123</p>
+    </div>
+    <div style="text-align:center;">
+      <img src="{{ '/assets/images/posts/avant-premieres-poings-fluides-boitier-strategies-combats/persian-mep-124.webp' | relative_url }}"
+           alt="Carte promo française Persian, 100 PV, numéro MEP 124, logo Poings Fluides estampillé sur l'illustration, talent Gros Sous, Petits Sous et attaque Tranche Cupide"
+           width="660" height="920"
+           loading="lazy" decoding="async"
+           style="width:100%; max-width:220px; height:auto; border-radius:6px;">
+      <p style="font-family:'JetBrains Mono', monospace; font-size:9px; color:#9b9789; letter-spacing:1.2px; margin-top:0.4rem;">PERSIAN · MEP 124</p>
+    </div>
+  </div>
+  <figcaption>
+    Les quatre promos d'Avant-première, visuels de pokemon.com/fr · © The Pokémon Company / Creatures / Nintendo
+  </figcaption>
+</figure>
+
+{% assign ap = site.posts | where: "slug", "avant-premieres-poings-fluides-boitier-strategies-combats" | first %}{% if ap %}Le format, le jeu de chaque promo et le choix entre janvier et février sont détaillés dans [l'article sur les Avant-premières]({{ ap.url | relative_url }}).{% endif %}
+
 L'annonce ne dit pas si la promo est visible avant l'achat, et elle ne donne pas de prix. Ceux qui ne vont pas en Avant-première pourront acheter le boîtier à la sortie de l'extension.
 
 ## Les chiffres du set
@@ -180,7 +222,7 @@ Le communiqué présente aussi Poings Fluides comme la première extension à ac
 La page produit affiche quatre cartes, toutes en version double rare.
 
 <figure class="illustration" style="max-width:none;">
-  <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(150px,1fr)); gap:0.75rem; justify-items:center; align-items:start; padding:1rem 0;">
+  <div style="width:100%; display:grid; grid-template-columns:repeat(auto-fit, minmax(150px,1fr)); gap:0.75rem; justify-items:center; align-items:start; padding:1rem 0;">
     <div style="text-align:center;">
       <img src="{{ '/assets/images/posts/poings-fluides-cartes/mega-lucario-z-ex-058.webp' | relative_url }}"
            alt="Carte française Méga-Lucario Z-ex, 330 PV, numéro 058/080, extension Poings Fluides, avec le talent Chercheur d'Aura et l'attaque Poing Dansant"
