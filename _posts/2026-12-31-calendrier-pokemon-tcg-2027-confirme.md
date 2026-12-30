@@ -29,6 +29,7 @@ _cfds:
     - "https://the-pokemon-company-international.prezly.com/les-pokemon-mega-evolution-z-font-leurs-debuts-dans-la-nouvelle-extension-du-jcc-pokemon-bientot-disponible-mega-evolution-poings-fluide"
     - "https://www.pokemon.com/fr/actualites/lextension-mega-evolution-poings-fluides-du-jcc-pokemon-arrive-le-6-fevrier-2027"
     - "https://www.pokemon.com/fr/jcc-pokemon/mega-evolution-poings-fluides"
+    - "https://www.pokemon.com/fr/actualites/participez-a-un-evenement-davant-premiere-pour-lextension-mega-evolution-poings-fluides-du-jcc-pokemon"
     - "https://www.pokemon.com/fr/actualites/recevez-des-packs-recompense-play-pokemon-serie-10-dans-un-play-pokemon-store-pres-de-chez-vous"
     - "https://www.pokemon.com/fr/actualites/de-nouveaux-kits-de-ligue-pokemon-arrivent-dans-les-play-pokemon-stores-en-janvier-2027"
     - "https://www.pokemon.com/fr/actualites/les-inscriptions-pour-les-championnats-internationaux-deurope-2027-ouvrent-bientot"
@@ -47,7 +48,7 @@ byline_kind: data
 ---
 Les calendriers 2027 qui circulent mélangent les annonces de l'éditeur et les dates reprises de site en site. Celui-ci ne garde que ce qui se lit sur une page officielle, avec le lien sur chaque ligne, et il range le reste en deux tas : ce qui est annoncé sans jour précis pour la France, et ce qui n'est pas annoncé du tout.
 
-Une date qui n'a aucune source officielle n'apparaît pas ici, même au conditionnel. **État au 22 décembre 2026 ; les principales pages françaises ont été relues le 28 décembre, sans changement.**
+Une date qui n'a aucune source officielle n'apparaît pas ici, même au conditionnel. **État au 22 décembre 2026 ; les principales pages françaises ont été relues le 28 décembre, et l'annonce des Avant-premières de Poings Fluides, parue ce jour-là, a été ajoutée le 30.**
 
 ## Les dates confirmées
 
@@ -56,8 +57,8 @@ Six dates sont écrites noir sur blanc par The Pokémon Company International, s
 | Date | Quoi | Source officielle |
 |---|---|---|
 | À partir du 1ᵉʳ janvier | Packs Récompense Play! Pokémon – Série 10, dans les Play! Pokémon Stores participants | [pokemon.com/fr, 17 déc. 2026](https://www.pokemon.com/fr/actualites/recevez-des-packs-recompense-play-pokemon-serie-10-dans-un-play-pokemon-store-pres-de-chez-vous) |
-| À partir du 23 janvier | Tournois d'Avant-première de Poings Fluides, dans les magasins indépendants participants | [communiqué du 19 nov. 2026](https://the-pokemon-company-international.prezly.com/les-pokemon-mega-evolution-z-font-leurs-debuts-dans-la-nouvelle-extension-du-jcc-pokemon-bientot-disponible-mega-evolution-poings-fluide) |
-| 4 février | Poings Fluides dans l'application JCC Pokémon Live | [même communiqué](https://the-pokemon-company-international.prezly.com/les-pokemon-mega-evolution-z-font-leurs-debuts-dans-la-nouvelle-extension-du-jcc-pokemon-bientot-disponible-mega-evolution-poings-fluide) |
+| À partir du 23 janvier | Avant-premières de Poings Fluides et vente du Boîtier Stratégies et Combats, dans les Play! Pokémon Stores participants | [pokemon.com/fr, 28 déc. 2026](https://www.pokemon.com/fr/actualites/participez-a-un-evenement-davant-premiere-pour-lextension-mega-evolution-poings-fluides-du-jcc-pokemon) |
+| 4 février | Poings Fluides dans l'application JCC Pokémon Live | [communiqué du 19 nov. 2026](https://the-pokemon-company-international.prezly.com/les-pokemon-mega-evolution-z-font-leurs-debuts-dans-la-nouvelle-extension-du-jcc-pokemon-bientot-disponible-mega-evolution-poings-fluide) |
 | Samedi 6 février | Sortie de Méga-Évolution – Poings Fluides en magasin | [page de l'extension](https://www.pokemon.com/fr/jcc-pokemon/mega-evolution-poings-fluides) |
 | 19 au 21 février | Championnats Internationaux d'Europe, Excel London (Londres) | [pokemon.com/fr, 7 déc. 2026](https://www.pokemon.com/fr/actualites/les-inscriptions-pour-les-championnats-internationaux-deurope-2027-ouvrent-bientot) |
 | 13 au 15 août | Championnats du Monde Pokémon 2027, Singapore EXPO (Singapour) | [pokemon.com/fr, 30 août 2026](https://www.pokemon.com/fr/actualites/ceremonie-de-cloture-de-pokemonxp-et-des-championnats-du-monde-pokemon-2026-recapitulatif) |
@@ -126,10 +127,10 @@ Une date japonaise ne donne pas la date française. L'écart entre les deux, ext
 
 ## Ce qui n'est pas annoncé
 
-Sur quatre points, les pages officielles ne disent rien au 22 décembre :
+Quatre points restent sans réponse officielle :
 
 - **La rotation 2027 du format Standard.** Aucune annonce n'est parue. Quelle [marque de régulation](/2026/lire-carte-pokemon-numero-rarete-marque-regulation/) sortira du format, et à quelle date, personne ne peut l'écrire aujourd'hui.
-- **Les produits de Poings Fluides.** Le communiqué du 19 novembre cite seulement « les boosters, les Coffrets Dresseur d'élite et diverses collections ». L'éditeur n'a publié ni la liste de ces produits ni leur contenu, et son annonce du même jour sur pokemon.com/fr promet de « nouvelles informations » sans les dater.
+- **La liste complète des produits de Poings Fluides.** Seul le Boîtier Stratégies et Combats est décrit : quatre boosters et un deck de 40 cartes, dont une carte promo parmi quatre ([pokemon.com/fr, 28 déc. 2026](https://www.pokemon.com/fr/actualites/participez-a-un-evenement-davant-premiere-pour-lextension-mega-evolution-poings-fluides-du-jcc-pokemon)). Pour les Coffrets Dresseur d'élite et les « diverses collections » citées par le communiqué du 19 novembre, l'éditeur n'a pas encore publié le contenu.
 - **Une page « produits de janvier 2027 »** comme pokemon.com/fr en publie certains mois : il n'y en a pas.
 - **Le nom et la date de l'extension qui suivra Poings Fluides.**
 
@@ -144,7 +145,7 @@ Une ligne change de section quand l'éditeur publie : la Collection Journée Pok
 ## FAQ
 
 **Q : Quelle est la prochaine extension Pokémon en France ?**
-R : Méga-Évolution – Poings Fluides, le samedi 6 février 2027. Les tournois d'Avant-première commencent le 23 janvier dans les magasins indépendants participants.
+R : Méga-Évolution – Poings Fluides, le samedi 6 février 2027. Les tournois d'Avant-première commencent le 23 janvier dans les Play! Pokémon Stores participants.
 
 **Q : Quelles extensions Pokémon sortent en 2027 après Poings Fluides ?**
 R : Aucune n'est nommée ni datée au 22 décembre 2026. L'éditeur a seulement écrit que les extensions suivantes sortiront le samedi.
@@ -160,6 +161,6 @@ R : Le 29 janvier est la date de la page américaine. La page française indique
 
 ---
 
-*Pages lues le 22 décembre 2026. Relues le 28 décembre : la page de Poings Fluides, celle de la Collection Journée Pokémon, l'annonce des Packs Récompense, les actualités de pokemon.com/fr, la salle de presse française et pokemon-card.com. Poings Fluides : [communiqué du 19 novembre 2026](https://the-pokemon-company-international.prezly.com/les-pokemon-mega-evolution-z-font-leurs-debuts-dans-la-nouvelle-extension-du-jcc-pokemon-bientot-disponible-mega-evolution-poings-fluide), [annonce](https://www.pokemon.com/fr/actualites/lextension-mega-evolution-poings-fluides-du-jcc-pokemon-arrive-le-6-fevrier-2027) et [page de l'extension](https://www.pokemon.com/fr/jcc-pokemon/mega-evolution-poings-fluides) sur pokemon.com/fr. Play! Pokémon : [Packs Récompense – Série 10](https://www.pokemon.com/fr/actualites/recevez-des-packs-recompense-play-pokemon-serie-10-dans-un-play-pokemon-store-pres-de-chez-vous), [Kits de Ligue](https://www.pokemon.com/fr/actualites/de-nouveaux-kits-de-ligue-pokemon-arrivent-dans-les-play-pokemon-stores-en-janvier-2027). Tournois : [inscriptions aux Championnats d'Europe](https://www.pokemon.com/fr/actualites/les-inscriptions-pour-les-championnats-internationaux-deurope-2027-ouvrent-bientot), [page de l'évènement](https://championships.pokemon.com/en-us/events/internationals/2027/london), [saison 2027](https://championships.pokemon.com/en-us/about/2027-season-changes), [clôture des Championnats du Monde 2026](https://www.pokemon.com/fr/actualites/ceremonie-de-cloture-de-pokemonxp-et-des-championnats-du-monde-pokemon-2026-recapitulatif). Produits : galeries de pokemon.com/fr et de pokemon.com/us. Listes relues sans autre annonce de JCC physique : [actualités de pokemon.com/fr](https://www.pokemon.com/fr/actualites), [salle de presse française](https://the-pokemon-company-international.prezly.com/), [pokemon-card.com](https://www.pokemon-card.com/info/). Cette page est mise à jour à chaque annonce de l'éditeur.*
+*Pages lues le 22 décembre 2026. Relues le 28 décembre : la page de Poings Fluides, celle de la Collection Journée Pokémon, l'annonce des Packs Récompense, les actualités de pokemon.com/fr, la salle de presse française et pokemon-card.com. Ajoutée le 30 décembre : l'[annonce des Avant-premières](https://www.pokemon.com/fr/actualites/participez-a-un-evenement-davant-premiere-pour-lextension-mega-evolution-poings-fluides-du-jcc-pokemon) du 28 décembre. Poings Fluides : [communiqué du 19 novembre 2026](https://the-pokemon-company-international.prezly.com/les-pokemon-mega-evolution-z-font-leurs-debuts-dans-la-nouvelle-extension-du-jcc-pokemon-bientot-disponible-mega-evolution-poings-fluide), [annonce](https://www.pokemon.com/fr/actualites/lextension-mega-evolution-poings-fluides-du-jcc-pokemon-arrive-le-6-fevrier-2027) et [page de l'extension](https://www.pokemon.com/fr/jcc-pokemon/mega-evolution-poings-fluides) sur pokemon.com/fr. Play! Pokémon : [Packs Récompense – Série 10](https://www.pokemon.com/fr/actualites/recevez-des-packs-recompense-play-pokemon-serie-10-dans-un-play-pokemon-store-pres-de-chez-vous), [Kits de Ligue](https://www.pokemon.com/fr/actualites/de-nouveaux-kits-de-ligue-pokemon-arrivent-dans-les-play-pokemon-stores-en-janvier-2027). Tournois : [inscriptions aux Championnats d'Europe](https://www.pokemon.com/fr/actualites/les-inscriptions-pour-les-championnats-internationaux-deurope-2027-ouvrent-bientot), [page de l'évènement](https://championships.pokemon.com/en-us/events/internationals/2027/london), [saison 2027](https://championships.pokemon.com/en-us/about/2027-season-changes), [clôture des Championnats du Monde 2026](https://www.pokemon.com/fr/actualites/ceremonie-de-cloture-de-pokemonxp-et-des-championnats-du-monde-pokemon-2026-recapitulatif). Produits : galeries de pokemon.com/fr et de pokemon.com/us. Listes relues sans autre annonce de JCC physique : [actualités de pokemon.com/fr](https://www.pokemon.com/fr/actualites), [salle de presse française](https://the-pokemon-company-international.prezly.com/), [pokemon-card.com](https://www.pokemon-card.com/info/). Cette page est mise à jour à chaque annonce de l'éditeur.*
 
 *En couverture : carte promo Pikachu estampillée « 2027 Journée Pokémon », visuel de pokemon.com/fr · © The Pokémon Company / Creatures / Nintendo.*

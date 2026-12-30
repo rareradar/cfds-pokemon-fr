@@ -29,6 +29,7 @@ _cfds:
     - "https://www.service-public.gouv.fr/particuliers/vosdroits/F10486"
     - "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485"
     - "https://www.pokemon.com/fr/jcc-pokemon/mega-evolution-poings-fluides"
+    - "https://www.pokemon.com/fr/actualites/participez-a-un-evenement-davant-premiere-pour-lextension-mega-evolution-poings-fluides-du-jcc-pokemon"
     - "https://support.pokemon.com/hc/fr/articles/360056644571"
     - "https://the-pokemon-company-international.prezly.com/les-pokemon-mega-evolution-z-font-leurs-debuts-dans-la-nouvelle-extension-du-jcc-pokemon-bientot-disponible-mega-evolution-poings-fluide"
 byline_kind: data
@@ -47,9 +48,9 @@ Le mot « précommande » n'apparaît dans aucune des trois fiches de service-pu
 
 ## Ce que l'éditeur a daté, et ce qu'il n'a pas publié
 
-Le [communiqué du 19 novembre 2026](https://the-pokemon-company-international.prezly.com/les-pokemon-mega-evolution-z-font-leurs-debuts-dans-la-nouvelle-extension-du-jcc-pokemon-bientot-disponible-mega-evolution-poings-fluide) fixe la sortie au 6 février 2027 « dans les magasins participants » et les tournois d'Avant-première à partir du 23 janvier. Il annonce l'extension en boosters, en [Coffrets Dresseur d'élite](/2026/glossaire-pokemon-vocabulaire-collectionneur/#etb) et en « diverses collections », sans rien dire du contenu de ces boîtes ni de leur prix. La [page de l'extension](https://www.pokemon.com/fr/jcc-pokemon/mega-evolution-poings-fluides), relue le 22 décembre, donne la même date et « plus de 110 cartes », sans liste de produits. Le reste est suivi dans [la page Poings Fluides](/2026/poings-fluides-cartes/).
+Le [communiqué du 19 novembre 2026](https://the-pokemon-company-international.prezly.com/les-pokemon-mega-evolution-z-font-leurs-debuts-dans-la-nouvelle-extension-du-jcc-pokemon-bientot-disponible-mega-evolution-poings-fluide) fixe la sortie au 6 février 2027 « dans les magasins participants » et les tournois d'Avant-première à partir du 23 janvier. Il annonce l'extension en boosters, en [Coffrets Dresseur d'élite](/2026/glossaire-pokemon-vocabulaire-collectionneur/#etb) et en « diverses collections », sans rien dire du contenu de ces boîtes ni de leur prix. Un seul produit a été décrit depuis, le [Boîtier Stratégies et Combats](https://www.pokemon.com/fr/actualites/participez-a-un-evenement-davant-premiere-pour-lextension-mega-evolution-poings-fluides-du-jcc-pokemon) : quatre boosters et un deck de 40 cartes, dont une carte promo parmi quatre. Les Play! Pokémon Stores participants le vendent à partir du 23 janvier, avant sa disponibilité générale à la sortie de l'extension. La [page de l'extension](https://www.pokemon.com/fr/jcc-pokemon/mega-evolution-poings-fluides), relue le 22 décembre, donne la même date et « plus de 110 cartes », sans liste de produits. Le reste est suivi dans [la page Poings Fluides](/2026/poings-fluides-cartes/).
 
-À cette date, une fiche produit qui affiche un prix ou un contenu s'appuie donc sur autre chose qu'une annonce de l'éditeur, et c'est le vendeur qui s'engage sur ce qu'il écrit.
+Pour les autres boîtes, une fiche produit qui affiche un contenu s'appuie donc sur autre chose qu'une annonce de l'éditeur. C'est vrai aussi de tous les prix, et c'est le vendeur qui s'engage sur ce qu'il écrit.
 
 ## La date de livraison : elle doit être écrite avant la commande
 
@@ -110,7 +111,7 @@ La liste des exceptions de la fiche ne cite pas les cartes à collectionner. Ell
 1. **La date ou le délai de livraison** figure sur la page et dans la confirmation, et une copie est conservée.
 2. **Le moment du débit** est précisé dans les conditions générales de vente.
 3. **Le vendeur est un professionnel identifié.** Les trois fiches décrivent les achats auprès d'un professionnel, et elles ne traitent pas de l'achat à un particulier.
-4. **Le produit est décrit avec prudence.** Tant que l'éditeur n'a publié ni contenu ni prix, une fiche très détaillée n'engage que celui qui l'a rédigée.
+4. **Le produit est décrit avec prudence.** L'éditeur n'a donné aucun prix, et il n'a détaillé que le Boîtier Stratégies et Combats. Pour le reste, une fiche très précise n'engage que celui qui l'a rédigée.
 
 En cas de difficulté, les fiches renvoient vers RéponseConso, le service de la DGCCRF, au 0809 540 550 (numéro non surtaxé), et vers le médiateur de la consommation.
 
@@ -129,8 +130,8 @@ R : Exiger par écrit la livraison dans un délai supplémentaire raisonnable, p
 R : Il doit livrer au plus tard 30 jours après la commande.
 
 **Q : Les prix et le contenu des produits Poings Fluides sont-ils connus ?**
-R : Pas par l'éditeur au 22 décembre 2026 : ni le communiqué ni la page de l'extension ne les donnent.
+R : Au 30 décembre 2026, l'éditeur n'a décrit que le Boîtier Stratégies et Combats (quatre boosters et un deck de 40 cartes, dont une promo parmi quatre). Les prix et le contenu des autres boîtes ne sont pas publiés.
 
 ---
 
-*Droit de la consommation : fiches [F10037](https://www.service-public.gouv.fr/particuliers/vosdroits/F10037) (livraison), [F10486](https://www.service-public.gouv.fr/particuliers/vosdroits/F10486) (paiement) et [F10485](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485) (rétractation) de service-public.gouv.fr, lues le 22 décembre 2026 avec leurs dates de vérification. Dates de l'extension : [communiqué de The Pokémon Company International](https://the-pokemon-company-international.prezly.com/les-pokemon-mega-evolution-z-font-leurs-debuts-dans-la-nouvelle-extension-du-jcc-pokemon-bientot-disponible-mega-evolution-poings-fluide) du 19 novembre 2026 et [page de l'extension](https://www.pokemon.com/fr/jcc-pokemon/mega-evolution-poings-fluides). Cet article résume des fiches d'information publiques et ne remplace pas un conseil juridique ; il sera relu si une fiche est mise à jour.*
+*Droit de la consommation : fiches [F10037](https://www.service-public.gouv.fr/particuliers/vosdroits/F10037) (livraison), [F10486](https://www.service-public.gouv.fr/particuliers/vosdroits/F10486) (paiement) et [F10485](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485) (rétractation) de service-public.gouv.fr, lues le 22 décembre 2026 avec leurs dates de vérification. Dates de l'extension : [communiqué de The Pokémon Company International](https://the-pokemon-company-international.prezly.com/les-pokemon-mega-evolution-z-font-leurs-debuts-dans-la-nouvelle-extension-du-jcc-pokemon-bientot-disponible-mega-evolution-poings-fluide) du 19 novembre 2026, [page de l'extension](https://www.pokemon.com/fr/jcc-pokemon/mega-evolution-poings-fluides) et [annonce des Avant-premières](https://www.pokemon.com/fr/actualites/participez-a-un-evenement-davant-premiere-pour-lextension-mega-evolution-poings-fluides-du-jcc-pokemon) du 28 décembre 2026. Cet article résume des fiches d'information publiques et ne remplace pas un conseil juridique ; il sera relu si une fiche est mise à jour.*

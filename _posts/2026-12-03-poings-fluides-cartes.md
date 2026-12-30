@@ -4,11 +4,11 @@ title: "Poings Fluides : date de sortie, cartes montrées et ce qui reste à ann
 seo_title: "Poings Fluides Pokémon : date de sortie et cartes montrées"
 description: "Poings Fluides sort le samedi 6 février 2027 : avant-premières, chiffres officiels du set, les quatre Méga-ex montrées en français et ce qui reste à annoncer."
 date: 2026-12-03 07:30:00 +0100
-last_modified_at: 2026-12-03 07:30:00 +0100
+last_modified_at: 2026-12-30 10:00:00 +0100
 n: 17
 slug: poings-fluides-cartes
 sujet: sorties
-reponse: "Poings Fluides sort en France le samedi 6 février 2027, avec des tournois d'Avant-première à partir du 23 janvier. L'éditeur annonce plus de 110 cartes et en a montré quatre en français, toutes des Méga-ex."
+reponse: "Poings Fluides sort en France le samedi 6 février 2027, avec des tournois d'Avant-première à partir du 23 janvier. L'éditeur annonce plus de 110 cartes et a montré quatre Méga-ex en français."
 rarity: fa
 read_time: 4
 cover_image: /assets/images/posts/poings-fluides-cartes-v2.png
@@ -30,6 +30,7 @@ _cfds:
     - "https://www.pokemon.com/fr/jcc-pokemon/mega-evolution-poings-fluides"
     - "https://www.pokemon.com/fr/actualites/lextension-mega-evolution-poings-fluides-du-jcc-pokemon-arrive-le-6-fevrier-2027"
     - "https://the-pokemon-company-international.prezly.com/les-pokemon-mega-evolution-z-font-leurs-debuts-dans-la-nouvelle-extension-du-jcc-pokemon-bientot-disponible-mega-evolution-poings-fluide"
+    - "https://www.pokemon.com/fr/actualites/participez-a-un-evenement-davant-premiere-pour-lextension-mega-evolution-poings-fluides-du-jcc-pokemon"
     - "https://www.pokemon-card.com/ex/m7/"
     - "https://www.pokemon-card.com/card-search/"
     - "https://www.pokecardex.com/forums/viewtopic.php?t=50543"
@@ -38,7 +39,7 @@ byline_kind: data
 
 **Méga-Évolution – Poings Fluides** est la prochaine extension française du JCC Pokémon. The Pokémon Company International l'a annoncée le 19 novembre 2026 et fixe sa sortie au **samedi 6 février 2027**.
 
-Cette page rassemble ce que l'éditeur a publié : les dates, les chiffres du set, les quatre cartes déjà montrées en français. Elle sera complétée à chaque annonce jusqu'à la sortie. **État au 24 novembre 2026.**
+Cette page rassemble ce que l'éditeur a publié : les dates, les chiffres du set, les quatre Méga-ex montrées en français, le contenu du boîtier d'Avant-première. Elle sera complétée à chaque annonce jusqu'à la sortie. **État au 24 novembre 2026, complété le 30 décembre avec l'annonce des Avant-premières.**
 
 ## Les dates officielles
 
@@ -105,7 +106,20 @@ Le communiqué du 19 novembre en donne trois.
 
 La sortie tombe un samedi, et le communiqué précise que les extensions suivantes sortiront elles aussi le samedi. La précédente, [Règne Delta (ME06)](/2026/me06-regne-delta-cartes-storm-emeralda/), était sortie le 6 novembre 2026, un vendredi.
 
-Aucune page ne détaille encore les avant-premières : ni liste de magasins, ni déroulement.
+## Les Avant-premières et leur boîtier
+
+Le 28 décembre, [pokemon.com/fr](https://www.pokemon.com/fr/actualites/participez-a-un-evenement-davant-premiere-pour-lextension-mega-evolution-poings-fluides-du-jcc-pokemon) a détaillé les Avant-premières. À partir du 23 janvier, les Play! Pokémon Stores participants vendent le **Boîtier Stratégies et Combats** et organisent des combats avec son contenu. Pour savoir lesquels participent près de chez soi, l'éditeur renvoie à son localisateur d'évènements.
+
+Les parties se jouent avec un deck de 40 cartes et 4 cartes Récompense, contre 60 et 6 d'habitude. Chaque boîtier contient quatre boosters Poings Fluides et un deck de 40 cartes prêt à jouer, où se trouve l'une de ces quatre cartes promo brillantes :
+
+| Carte promo | Numéro | Ce qu'elle fait |
+|---|---|---|
+| Tortank | MEP 121 | Son talent Pompe Jaillissante ajoute 30 dégâts aux attaques de vos Pokémon Eau contre les Pokémon de Banc |
+| Mackogneur | MEP 122 | Combat Courageux inflige 250 dégâts |
+| Hexadron | MEP 123 | Depuis le Poste Actif, son talent Brigade Unie attache une Énergie Combat de base du deck à chaque Hexadron du Banc |
+| Persian | MEP 124 | Tranche Cupide inflige 20 dégâts par carte en main |
+
+L'annonce ne dit pas si la promo est visible avant l'achat, et elle ne donne pas de prix. Ceux qui ne vont pas en Avant-première pourront acheter le boîtier à la sortie de l'extension.
 
 ## Les chiffres du set
 
@@ -163,7 +177,7 @@ Le communiqué présente aussi Poings Fluides comme la première extension à ac
 
 ## Les quatre Méga-ex montrées en français
 
-La page produit affiche quatre cartes, toutes en version double rare. Ce sont les seuls visuels français publiés à ce jour.
+La page produit affiche quatre cartes, toutes en version double rare.
 
 <figure class="illustration" style="max-width:none;">
   <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(150px,1fr)); gap:0.75rem; justify-items:center; align-items:start; padding:1rem 0;">
@@ -241,19 +255,18 @@ Le communiqué cite des boosters, des Coffrets Dresseur d'élite et « diverses 
 
 - quatre emballages de booster, un par Méga ;
 - un Coffret Dresseur d'élite à l'effigie de Méga-Lucario Z ;
-- un boîtier « Stratégies et Combats », lui aussi avec Méga-Lucario Z en façade.
+- un boîtier « Stratégies et Combats », lui aussi avec Méga-Lucario Z en façade, dont le contenu est [détaillé plus haut](#les-avant-premières-et-leur-boîtier).
 
 La page produit, de son côté, ne liste encore aucun produit.
 
 ## Ce qui n'est pas encore annoncé
 
 - Le contenu du Coffret Dresseur d'élite et sa carte promo.
-- Le contenu du boîtier « Stratégies et Combats » et des « diverses collections ».
+- Le contenu des « diverses collections ».
 - Les prix, pour tous les produits.
 - La liste complète des cartes et leur nombre exact.
 - Le nom de la cinquième Méga-ex.
 - Les illustrations rares, ultra rares et illustrations spéciales rares en français.
-- Les magasins et le déroulement des avant-premières.
 
 L'article d'annonce de pokemon.com/fr promet « de nouvelles informations bientôt ». Cette page sera mise à jour à mesure qu'elles arrivent.
 
@@ -263,10 +276,13 @@ L'article d'annonce de pokemon.com/fr promet « de nouvelles informations bient�
 R : Le samedi 6 février 2027, dans les magasins participants. L'extension arrive deux jours plus tôt, le 4 février, dans l'application JCC Pokémon Live.
 
 **Q : Quand ont lieu les avant-premières de Poings Fluides ?**
-R : À partir du 23 janvier 2027, dans les magasins indépendants participants du programme Play! Pokémon. La liste des magasins n'est pas encore publiée.
+R : À partir du 23 janvier 2027, dans les Play! Pokémon Stores participants. L'éditeur renvoie à son localisateur d'évènements pour trouver un magasin.
+
+**Q : Que contient le Boîtier Stratégies et Combats Poings Fluides ?**
+R : Quatre boosters et un deck de 40 cartes prêt à jouer, avec une carte promo brillante parmi quatre : Tortank, Mackogneur, Hexadron ou Persian.
 
 **Q : Combien de cartes compte Poings Fluides ?**
-R : L'éditeur annonce « plus de 110 cartes », sans total exact. Les quatre cartes montrées sont numérotées sur 080.
+R : L'éditeur annonce « plus de 110 cartes », sans total exact. Les quatre Méga-ex montrées sont numérotées sur 080.
 
 **Q : Quel est le code de l'extension Poings Fluides ?**
 R : FLO. Il est imprimé en bas à gauche des quatre cartes françaises publiées sur pokemon.com/fr.
@@ -279,6 +295,6 @@ R : L'éditeur ne l'écrit pas. Les quatre Méga-ex montrées en français porte
 
 ---
 
-*Informations relevées le 24 novembre 2026 sur la [page produit de pokemon.com/fr](https://www.pokemon.com/fr/jcc-pokemon/mega-evolution-poings-fluides), l'[annonce du 19 novembre 2026](https://www.pokemon.com/fr/actualites/lextension-mega-evolution-poings-fluides-du-jcc-pokemon-arrive-le-6-fevrier-2027) et le [communiqué de The Pokémon Company International](https://the-pokemon-company-international.prezly.com/les-pokemon-mega-evolution-z-font-leurs-debuts-dans-la-nouvelle-extension-du-jcc-pokemon-bientot-disponible-mega-evolution-poings-fluide). Cartes japonaises : [page officielle de Hadou Seeker](https://www.pokemon-card.com/ex/m7/) et [recherche de cartes officielle](https://www.pokemon-card.com/card-search/).*
+*Avant-premières et boîtier : [annonce de pokemon.com/fr du 28 décembre 2026](https://www.pokemon.com/fr/actualites/participez-a-un-evenement-davant-premiere-pour-lextension-mega-evolution-poings-fluides-du-jcc-pokemon), lue le 30 décembre. Autres informations relevées le 24 novembre 2026 sur la [page produit de pokemon.com/fr](https://www.pokemon.com/fr/jcc-pokemon/mega-evolution-poings-fluides), l'[annonce du 19 novembre 2026](https://www.pokemon.com/fr/actualites/lextension-mega-evolution-poings-fluides-du-jcc-pokemon-arrive-le-6-fevrier-2027) et le [communiqué de The Pokémon Company International](https://the-pokemon-company-international.prezly.com/les-pokemon-mega-evolution-z-font-leurs-debuts-dans-la-nouvelle-extension-du-jcc-pokemon-bientot-disponible-mega-evolution-poings-fluide). Cartes japonaises : [page officielle de Hadou Seeker](https://www.pokemon-card.com/ex/m7/) et [recherche de cartes officielle](https://www.pokemon-card.com/card-search/).*
 
 *Visuels des cartes : © The Pokémon Company / Creatures / Nintendo, tirés de pokemon.com/fr. Reproduits à des fins d'illustration éditoriale.*
