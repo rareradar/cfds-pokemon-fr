@@ -685,6 +685,8 @@ main > section, main > .shell { color: #eef2fb; }
 .fiche-grid > * { min-width: 0; }
 @media (max-width: 61.99rem) { .fiche-grid { grid-template-columns: minmax(0, 1fr); } }
 .prose .illustration { grid-template-columns: minmax(0, 1fr); }
+/* une rangée de cartes prend toute la largeur, sinon elle se replie sur une colonne */
+.prose .illustration > div[style*="grid"] { width: 100%; }
 @media (max-width: 43.99rem) {
   .prose .illustration img { max-width: 100% !important; }
   .js .prose tbody td, .js .prose tbody tr:nth-child(odd) td { display: flow-root; }
