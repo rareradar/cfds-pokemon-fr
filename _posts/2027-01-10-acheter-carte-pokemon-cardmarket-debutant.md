@@ -220,6 +220,8 @@ Pour un colis arrivé abîmé, la [page sur les envois suivis](https://help.card
 
 Une carte qui paraît fausse relève d'une autre procédure, décrite dans [vérifier l'authenticité d'une carte Pokémon](/2026/verifier-authenticite-carte-pokemon-sans-loupe-uv/).
 
+Ces règles sont celles de Cardmarket. Pour un achat sur eBay, les délais et les cas couverts sont différents : ils sont dans [la Garantie client eBay](/2026/garantie-client-ebay-carte-pokemon/).
+
 ## FAQ
 
 **Q : Comment trouver une carte Pokémon précise sur Cardmarket ?**

@@ -112,7 +112,7 @@ Aucun des communiqués lus n'emploie ces trois mots.
 
 - **Reverse.** L'éditeur parle de « set parallèle brillant » et de « cartes brillantes parallèles », par exemple dans le [communiqué de Fable Nébuleuse](https://the-pokemon-company-international.prezly.com/la-nouvelle-extension-ecarlate-et-violet-fable-nebuleuse-du-jeu-de-cartes-a-collectionner-pokemon-sort-aujourdhui-et-marque-lentree-de-pechaminus-dans-le-jcc-pokemon). Ce n'est pas une rareté de plus : Pokécardex range la Reverse parmi les versions d'une même carte, sous le même numéro. Sur les cartes du tableau, Bulbizarre 001, Noadkoko 005 et Pyrobut 028 en ont une. Les cinq autres n'en ont pas.
 - **Full Art.** L'éditeur, lui, décrit les ultra rares comme des cartes « entièrement illustrées et texturées ».
-- **Alt Art, ALT.** L'éditeur écrit « illustrations alternatives » à propos des illustrations rares et des illustrations spéciales rares. Une annonce « ALT » ne dit pas laquelle des deux : demande le numéro de la carte.
+- **Alt Art, ALT.** L'éditeur écrit « illustrations alternatives » à propos des illustrations rares et des illustrations spéciales rares. Une annonce « ALT » ne dit pas laquelle des deux : demande le numéro de la carte. Certaines cartes ont même leur surnom, comme « Moonbreon » : le nom officiel et le numéro de chacune sont dans [les surnoms de cartes Pokémon](/2026/surnoms-cartes-pokemon-moonbreon-bubble-mew-treekachu/).
 
 ## Les raretés changent d'une série à l'autre
 

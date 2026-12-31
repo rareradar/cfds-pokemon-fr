@@ -71,7 +71,7 @@ Pour la seconde couche, prends une sleeve standard annoncée en polypropylène :
 
 ## Le piège du mot « outer »
 
-Ne cherche pas une « outer » pour la deuxième couche. Chez Dragon Shield, le mot désigne un autre produit : les [Matte Outer Sleeves](https://www.dragonshield.com/products/clear-matte-outer-sleeves) se glissent par-dessus une carte déjà rangée dans une sleeve standard. Pour une double sleeve, il te faut une sleeve intérieure et une sleeve standard. Lis la fiche avant de commander.
+Ne cherche pas une « outer » pour la deuxième couche. Chez Dragon Shield, le mot désigne un autre produit : les [Matte Outer Sleeves](https://www.dragonshield.com/products/clear-matte-outer-sleeves) se glissent par-dessus une carte déjà rangée dans une sleeve standard. Pour une double sleeve, il te faut une sleeve intérieure et une sleeve standard. Lis la fiche avant de commander. Les dimensions, marque par marque, sont dans [les tailles de sleeves Pokémon](/2026/tailles-sleeves-pokemon-standard-japonaise-perfect-fit/).
 
 ## Et le top-loader ?
 

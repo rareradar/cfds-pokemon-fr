@@ -171,7 +171,7 @@ Une carte japonaise et sa version française ne portent donc pas le même numér
 
 ## La suite : ce qui est annoncé
 
-Une seule extension est annoncée : **Méga-Évolution – Poings Fluides**, le **samedi 6 février 2027**, avec plus de 110 cartes. Ses cartes portent le code **FLO**.
+Une seule extension est annoncée : **Méga-Évolution – Poings Fluides**, le **samedi 6 février 2027**, avec plus de 110 cartes. Ses cartes portent le code **FLO**. Les autres dates connues de l'année sont dans [le calendrier Pokémon TCG 2027](/2026/calendrier-pokemon-tcg-2027-confirme/).
 
 Le numéro ME07 n'apparaît dans aucun texte de l'éditeur. On le trouve, comme pour les six précédentes, dans le nom des fichiers image de pokemon.com/fr, et sur Poképédia.
 

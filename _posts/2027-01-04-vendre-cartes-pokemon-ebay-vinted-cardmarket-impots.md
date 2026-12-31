@@ -66,7 +66,7 @@ Le [guide du vendeur de Cardmarket](https://help.cardmarket.com/fr/SellerGuide) 
 
 Les lignes eBay et Vinted viennent de la [page des frais d'eBay](https://www.ebay.fr/help/selling/fees-credits-invoices/selling-fees?id=4822), mise à jour le 1ᵉʳ septembre 2026, et de la [liste des tarifs de Vinted](https://www.vinted.fr/pricelist). Les frais que Cardmarket prélève au vendeur ne sont pas repris ici, parce que sa page des tarifs n'a pas pu être relue le jour du relevé : ils se consultent sur le site.
 
-Au-delà des frais, les trois sites ne vendent pas de la même façon. Cardmarket range chaque offre sur la fiche d'une carte précise, avec la langue et l'état comme attributs, et demande des commentaires en anglais parce que le site se présente comme un marché international. eBay propose deux formats, l'enchère et le prix fixe, et laisse consulter ses ventes terminées, ce qui aide à fixer un prix de départ.
+Au-delà des frais, les trois sites ne vendent pas de la même façon. Cardmarket range chaque offre sur la fiche d'une carte précise, avec la langue et l'état comme attributs, et demande des commentaires en anglais parce que le site se présente comme un marché international. eBay propose deux formats, l'enchère et le prix fixe, et laisse consulter ses ventes terminées, ce qui aide à fixer un prix de départ. L'acheteur y est couvert par la [Garantie client eBay](/2026/garantie-client-ebay-carte-pokemon/) : les cas qu'elle prévoit disent aussi au vendeur ce qu'une annonce doit montrer.
 
 ## Expédier sans abîmer
 

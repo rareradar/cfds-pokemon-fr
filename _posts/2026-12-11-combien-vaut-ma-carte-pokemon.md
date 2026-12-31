@@ -140,7 +140,7 @@ Une seule vente ne fait pas une cote. Il en faut plusieurs, récentes et proches
 | {% assign g4 = site.posts | where: "slug", "glossaire-pokemon-vocabulaire-collectionneur" | first %}{% if g4 %}[Cardmarket]({{ g4.url | relative_url }}#cardmarket){% else %}Cardmarket{% endif %} | La fiche de la carte : offres en cours triées par prix, langue et état | La première offre de la liste est un prix affiché, pas une vente |
 | eBay | Les [ventes terminées](https://www.ebay.fr/sch/i.html?_nkw=carte+pokemon&LH_Sold=1&LH_Complete=1) : remplacer « carte pokemon » par le nom et le numéro | Vérifier l'état, la langue, et compter les frais de port |
 
-Sur eBay, le chemin officiel passe par la recherche approfondie : saisir les mots-clés, cocher « Ventes terminées », lancer la recherche. L'aide d'eBay conseille de comparer avec des objets similaires et de raisonner sur le total payé par l'acheteur, livraison comprise. Une annonce terminée n'est pas toujours une annonce vendue : ne retenir que les objets marqués comme vendus.
+Sur eBay, le chemin officiel passe par la recherche approfondie : saisir les mots-clés, cocher « Ventes terminées », lancer la recherche. L'aide d'eBay conseille de comparer avec des objets similaires et de raisonner sur le total payé par l'acheteur, livraison comprise. Une annonce terminée n'est pas toujours une annonce vendue : ne retenir que les objets marqués comme vendus. Pour acheter la carte sur place, mieux vaut connaître avant [ce que couvre la Garantie client eBay](/2026/garantie-client-ebay-carte-pokemon/).
 
 Sur Cardmarket, la langue et l'état sont des attributs de chaque offre. Filtrer d'abord, lire ensuite. Le site sert ici de repère de cote, rien de plus.
 

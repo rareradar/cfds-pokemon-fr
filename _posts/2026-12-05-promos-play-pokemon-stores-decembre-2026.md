@@ -89,6 +89,8 @@ L'éditeur renvoie vers son [Localisateur d'évènements](https://events.pokemon
 
 Un point à retenir avant de se déplacer : les cartes ne sont disponibles que dans **certains** magasins. L'annonce ne donne pas de liste et conseille de contacter son magasin.
 
+À partir du 1ᵉʳ janvier 2027, les magasins participants distribuent aussi d'autres cartes au logo Play! Pokémon : celles des [Packs Récompense Série 10](/2026/packs-recompense-play-pokemon-serie-10/).
+
 ## Les autres récompenses de la série
 
 Le reste de l'annonce concerne les gagnants des Coupes de Ligue. Pour le JCC, un tapis de jeu reprend les illustrations principales de [Règne Delta](/2026/me06-regne-delta-cartes-storm-emeralda/), à raison d'un tapis par catégorie d'âge. Pour le jeu vidéo et Pokémon GO, la récompense est une figurine sur pied en acrylique.

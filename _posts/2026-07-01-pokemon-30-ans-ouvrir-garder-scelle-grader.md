@@ -75,7 +75,7 @@ Le prix atteint par un ancien coffret anniversaire ne prouve rien pour celui-ci 
 
 Trois points méritent un coup d'œil avant de mettre une boîte de côté :
 
-- **Le film est-il intact ?** Philibert vendait l'UPC Soirée « descellée », avec un film incisé pour décourager la revente, d'après sa [fiche produit](https://www.philibertnet.com/fr/pokemon/184748-pokemon-30-ans-coffret-ultra-premium-noctali-descelle-196214155398.html) lue le 2 décembre. Le contenu est le même, mais la boîte n'est plus scellée.
+- **Le film est-il intact ?** Philibert vendait l'UPC Soirée « descellée », avec un film incisé pour décourager la revente, d'après sa fiche produit lue le 2 décembre et retirée depuis. Le contenu est le même, mais la boîte n'est plus scellée.
 - **Le prix payé dépasse-t-il le prix conseillé ?** Une boîte achetée plus cher devra monter d'autant avant de rapporter quoi que ce soit.
 - **Où va-t-elle dormir ?** Ni grenier ni sous-sol, à cause de l'humidité et de la chaleur. Les repères sont dans [conserver ses cartes]({% post_url 2026-05-21-conserver-cartes-pokemon-long-terme-humidite-lumiere-tempera %}).
 
