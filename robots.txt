@@ -22,18 +22,26 @@ User-agent: YandexBot
 Allow: /
 
 # ───────────────────────────────────────────────────────
+# Robots de recherche des assistants : autorisés
+# Ils servent à trouver et citer les pages, avec un lien.
+# ───────────────────────────────────────────────────────
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# ───────────────────────────────────────────────────────
 # Scrapers IA training : bloqués
 # Justification : éviter la dilution du contenu éditorial dans
 # des modèles tiers sans contrepartie. Citation OK via index moteurs.
 # ───────────────────────────────────────────────────────
 
 User-agent: GPTBot
-Disallow: /
-
-User-agent: ChatGPT-User
-Disallow: /
-
-User-agent: OAI-SearchBot
 Disallow: /
 
 User-agent: ClaudeBot
@@ -49,9 +57,6 @@ User-agent: Google-Extended
 Disallow: /
 
 User-agent: CCBot
-Disallow: /
-
-User-agent: PerplexityBot
 Disallow: /
 
 User-agent: Bytespider
