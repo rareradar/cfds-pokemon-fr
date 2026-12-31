@@ -123,7 +123,7 @@ Le {% assign g1 = site.posts | where: "slug", "glossaire-pokemon-vocabulaire-col
   <figcaption class="illustration__caption"><strong>Le boîtier CGC</strong> · étiquette en haut, note à droite, numéro de certificat à vérifier en ligne · visuel de CGC Cards</figcaption>
 </figure>
 
-Pour une carte destinée à la revente, une question passe avant les autres : dans quel boîtier se vendent les exemplaires déjà gradés de cette carte ? Les [ventes terminées sur eBay](https://www.ebay.fr/sch/i.html?_nkw=carte+pokemon+psa+10&LH_Sold=1&LH_Complete=1&campid=5339154295&toolid=10001&customid=grading-psa-europe) le montrent, en remplaçant « carte pokemon » par le nom et le numéro de la carte. Le {% assign g2 = site.posts | where: "slug", "glossaire-pokemon-vocabulaire-collectionneur" | first %}{% if g2 %}[pop report]({{ g2.url | relative_url }}#pop-report){% else %}pop report{% endif %} de chaque société dit combien d'exemplaires elle a déjà notés, note par note.
+Pour une carte destinée à la revente, une question passe avant les autres : dans quel boîtier se vendent les exemplaires déjà gradés de cette carte ? Les [ventes terminées sur eBay](https://www.ebay.fr/sch/i.html?_nkw=carte+pokemon+psa+10&LH_Sold=1&LH_Complete=1&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339154295&toolid=10001&customid=grading-psa-europe) le montrent, en remplaçant « carte pokemon » par le nom et le numéro de la carte. Le {% assign g2 = site.posts | where: "slug", "glossaire-pokemon-vocabulaire-collectionneur" | first %}{% if g2 %}[pop report]({{ g2.url | relative_url }}#pop-report){% else %}pop report{% endif %} de chaque société dit combien d'exemplaires elle a déjà notés, note par note.
 
 ## Quelle carte mérite l'envoi
 

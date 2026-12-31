@@ -282,7 +282,7 @@ sitemap: false
         <p class="pl-ebay__desc">Lien partenaire&nbsp;: on touche une commission si tu achètes, sans surcoût pour toi.</p>
       </div>
       <a class="pl-ebay__btn"
-         href="https://www.ebay.fr/sch/i.html?_nkw=pokemon+tcg&amp;campid=5339154295&amp;customid=pokelatic-hub-singles"
+         href="https://www.ebay.fr/sch/i.html?_nkw=pokemon+tcg&amp;mkevt=1&amp;mkcid=1&amp;mkrid=709-53476-19255-0&amp;campid=5339154295&amp;toolid=10001&amp;customid=pokelatic-hub-singles"
          target="_blank" rel="noopener noreferrer nofollow sponsored"
          aria-label="Lien sponsorisé vers eBay France pour cartes Pokémon à l'unité">
         <span aria-hidden="true">🛒</span> Chercher sur eBay →

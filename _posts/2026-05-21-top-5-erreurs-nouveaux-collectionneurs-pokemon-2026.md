@@ -120,7 +120,7 @@ Les deux, mais sépare-les mentalement. Budget annuel "plaisir" (boosters ouvert
 
 Grade seulement les cartes de valeur en parfait état, ou celles qui comptent pour toi. Les frais se paient carte par carte et les grilles changent souvent : vérifie celle du service le jour de l'envoi, et compare-la à l'écart réel entre la cote brute et la cote gradée.
 
-Pour tester sans casser le budget, [eBay (lien partenaire)](https://www.ebay.fr/sch/i.html?_nkw=carte+pokemon+lot+occasion&campid=5339154295&toolid=10001&customid=erreurs) permet de consulter l'historique d'évaluations du vendeur avant d'acheter un lot d'occasion.
+Pour tester sans casser le budget, [eBay (lien partenaire)](https://www.ebay.fr/sch/i.html?_nkw=carte+pokemon+lot+occasion&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339154295&toolid=10001&customid=erreurs) permet de consulter l'historique d'évaluations du vendeur avant d'acheter un lot d'occasion.
 
 ## Pour finir
 

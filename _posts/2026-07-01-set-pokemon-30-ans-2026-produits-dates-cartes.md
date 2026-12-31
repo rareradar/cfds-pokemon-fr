@@ -269,7 +269,7 @@ pokemon.com n'annonce aucun tirage au sort : s'il y en a un, il relève de l'ens
 
 pokemon.com ne publie aucun prix. Le calendrier Pokécardex indique **55,99 €** pour l'ETB, **35,99 €** pour le Lot de boosters et **229,99 €** pour chaque UPC.
 
-[**Voir le scellé 30ᵉ Anniversaire sur eBay** (lien affilié)](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30th+celebration&campid=5339154295&customid=rr-set30-produits)
+[**Voir le scellé 30ᵉ Anniversaire sur eBay** (lien affilié)](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30th+celebration&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339154295&toolid=10001&customid=rr-set30-produits)
 
 **Accessoires de protection** : la méthode est dans [la double sleeve, pas à pas](/2026/pourquoi-utiliser-2-sleeves-pokemon-pour-cartes-rare-mega-ex/), et le choix du porte-carte dans [top-loader, semi-rigide, étui magnétique](/2026/accessoires-collection-pokemon-porte-cles-porte-cartes-figur/).
 

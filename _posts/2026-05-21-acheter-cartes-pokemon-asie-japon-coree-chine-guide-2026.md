@@ -83,7 +83,7 @@ L'ancienne franchise de droits de douane sous 150 € a donc disparu : depuis le
 
 **La TVA.** Si le vendeur ou la plateforme est inscrit au guichet IOSS, tu la paies à la commande. Sinon, le transporteur te la réclame à la livraison, avec ses frais de dossier. Ces frais ne sont pas reversés à la douane et peuvent arriver par facture après la livraison. Si tu refuses de payer, le colis peut ne pas t'être remis.
 
-**Le lieu d'expédition compte, pas l'adresse du site.** D'après la douane, ces frais s'appliquent dès que la marchandise est encore hors de l'UE au moment où tu l'achètes. Elle conseille de vérifier le pays d'expédition. La règle vaut aussi pour un vendeur japonais ou coréen sur eBay, que tu cherches des [boosters japonais](https://www.ebay.fr/sch/i.html?_nkw=booster+pokemon+japonais+unopened&campid=5339154295&toolid=10001&customid=asie) ou des [boosters coréens](https://www.ebay.fr/sch/i.html?_nkw=booster+pokemon+coreen+lot&campid=5339154295&toolid=10001&customid=asie) (liens partenaires).
+**Le lieu d'expédition compte, pas l'adresse du site.** D'après la douane, ces frais s'appliquent dès que la marchandise est encore hors de l'UE au moment où tu l'achètes. Elle conseille de vérifier le pays d'expédition. La règle vaut aussi pour un vendeur japonais ou coréen sur eBay, que tu cherches des [boosters japonais](https://www.ebay.fr/sch/i.html?_nkw=booster+pokemon+japonais+unopened&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339154295&toolid=10001&customid=asie) ou des [boosters coréens](https://www.ebay.fr/sch/i.html?_nkw=booster+pokemon+coreen+lot&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339154295&toolid=10001&customid=asie) (liens partenaires).
 
 ## Trois pièges signalés par les administrations
 

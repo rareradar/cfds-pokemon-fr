@@ -41,11 +41,11 @@ Les boosters se vendent surtout dans des coffrets, et le prix de chacun dépend 
 
 | Produit | Boosters | Prix conseillé | Prix par booster |
 |---|---|---|---|
-| [Lot de boosters](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30+ans+lot+boosters+scelle&campid=5339154295&toolid=10001&customid=set30-decision) | 6 | 35,99 € | 6,00 € |
-| [Coffret Dresseur d'élite (ETB)](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30+ans+coffret+dresseur+elite+scelle&campid=5339154295&toolid=10001&customid=set30-decision) | 9 | 55,99 € | 6,22 € |
-| [Collection Premium Métamorph](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30+ans+collection+premium+metamorph&campid=5339154295&toolid=10001&customid=set30-decision) | 8 | 49,99 € | 6,25 € |
-| [Collection avec figurine](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30+ans+collection+figurine&campid=5339154295&toolid=10001&customid=set30-decision) (Mew ou Mewtwo) | 5 | 37,99 € | 7,60 € |
-| [Collection Ultra-Premium (UPC)](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30+ans+ultra+premium&campid=5339154295&toolid=10001&customid=set30-decision) | 29, plus 1 booster Collection Classique | 229,99 € | 7,93 € |
+| [Lot de boosters](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30+ans+lot+boosters+scelle&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339154295&toolid=10001&customid=set30-decision) | 6 | 35,99 € | 6,00 € |
+| [Coffret Dresseur d'élite (ETB)](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30+ans+coffret+dresseur+elite+scelle&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339154295&toolid=10001&customid=set30-decision) | 9 | 55,99 € | 6,22 € |
+| [Collection Premium Métamorph](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30+ans+collection+premium+metamorph&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339154295&toolid=10001&customid=set30-decision) | 8 | 49,99 € | 6,25 € |
+| [Collection avec figurine](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30+ans+collection+figurine&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339154295&toolid=10001&customid=set30-decision) (Mew ou Mewtwo) | 5 | 37,99 € | 7,60 € |
+| [Collection Ultra-Premium (UPC)](https://www.ebay.fr/sch/i.html?_nkw=pokemon+30+ans+ultra+premium&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339154295&toolid=10001&customid=set30-decision) | 29, plus 1 booster Collection Classique | 229,99 € | 7,93 € |
 
 La dernière colonne attribue tout le prix aux boosters, alors que chaque boîte contient aussi autre chose : cartes promo, protège-cartes, figurine ou tapis de jeu. Pour l'UPC, le booster Collection Classique et ses trois cartes ne sont pas comptés. Les noms de produits mènent à une recherche eBay (liens partenaires), où les vendeurs fixent leur prix librement : au-dessus du prix conseillé, le calcul se dégrade vite.
 

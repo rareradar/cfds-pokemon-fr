@@ -141,7 +141,7 @@ L'encadré est mot pour mot celui des Méga-ex de la première extension Méga-�
 
 Si l'aperçu des produits ou un livret mis à jour précise le Z avant le 6 février 2027, cette page sera corrigée. Les quatre cartes sont détaillées dans [l'article Poings Fluides](/2026/poings-fluides-cartes/), leurs versions japonaises dans [Hadou Seeker](/2026/hadou-seeker-cartes/), et la place de l'extension dans la série dans [l'ordre des extensions Méga-Évolution](/2026/extensions-mega-evolution-ordre-equivalent-japonais/).
 
-Les Méga-ex se trouvent en version [double rare](/2026/glossaire-pokemon-vocabulaire-collectionneur/#double-rare) dans les boosters, et à l'unité chez les vendeurs : [Méga-ex françaises sur eBay](https://www.ebay.fr/sch/i.html?_nkw=carte+pokemon+mega+ex+fr&campid=5339154295&toolid=10001&customid=mega-ex-regle) (lien partenaire).
+Les Méga-ex se trouvent en version [double rare](/2026/glossaire-pokemon-vocabulaire-collectionneur/#double-rare) dans les boosters, et à l'unité chez les vendeurs : [Méga-ex françaises sur eBay](https://www.ebay.fr/sch/i.html?_nkw=carte+pokemon+mega+ex+fr&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339154295&toolid=10001&customid=mega-ex-regle) (lien partenaire).
 
 ## FAQ
 

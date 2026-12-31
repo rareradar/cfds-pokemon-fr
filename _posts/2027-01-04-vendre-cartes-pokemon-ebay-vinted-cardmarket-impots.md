@@ -60,7 +60,7 @@ Le [guide du vendeur de Cardmarket](https://help.cardmarket.com/fr/SellerGuide) 
 
 | Plateforme | Ce que paie le vendeur particulier | Ce qu'il faut savoir en plus |
 |---|---|---|
-| [eBay](https://www.ebay.fr/sch/i.html?_nkw=carte+pokemon&LH_Sold=1&LH_Complete=1&campid=5339154295&toolid=10001&customid=vendre-cartes-pokemon) (lien partenaire) | Pas de frais de transaction pour un particulier établi dans l'Espace économique européen, et 150 annonces gratuites par mois (0,35 € par annonce au-delà) | Les options de mise en vente sont payantes, et des frais s'appliquent si l'acheteur se fait livrer hors de la zone euro et de la Suède |
+| [eBay](https://www.ebay.fr/sch/i.html?_nkw=carte+pokemon&LH_Sold=1&LH_Complete=1&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339154295&toolid=10001&customid=vendre-cartes-pokemon) (lien partenaire) | Pas de frais de transaction pour un particulier établi dans l'Espace économique européen, et 150 annonces gratuites par mois (0,35 € par annonce au-delà) | Les options de mise en vente sont payantes, et des frais s'appliquent si l'acheteur se fait livrer hors de la zone euro et de la Suède |
 | Vinted | Aucuns frais de mise en ligne ni de vente | C'est l'acheteur qui paie les « frais Vinted », « généralement de 5 % + 0,70 € » d'après la liste des tarifs |
 | [Cardmarket]({{ glo.url | relative_url }}#cardmarket) | Non repris ici : la page des tarifs de Cardmarket n'a pas pu être relue le jour du relevé | Les frais de port ne sont pas choisis par le vendeur : le site les calcule selon le pays, le poids et les dimensions |
 

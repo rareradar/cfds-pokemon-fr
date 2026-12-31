@@ -131,7 +131,7 @@ Le changement d'avis suit une autre règle que la non-conformité. D'après la [
 
 ## Avant le prochain achat
 
-Trois informations décident de la suite, et elles se lisent avant de payer : la date de livraison estimée, qui fait courir les 30 jours, les conditions de retour du vendeur, et le mode d'envoi, puisque sans suivi c'est la date estimée qui sert de repère. Elles valent pour n'importe quelle annonce de [cartes Pokémon sur eBay (lien partenaire)](https://www.ebay.fr/sch/i.html?_nkw=carte+pokemon&campid=5339154295&toolid=10001&customid=garantie-ebay).{% assign pv = site.posts | where: "slug", "combien-vaut-ma-carte-pokemon" | first %}{% if pv %} Pour situer le prix demandé avant de payer, la méthode est dans [combien vaut ma carte Pokémon]({{ pv.url | relative_url }}).{% endif %}
+Trois informations décident de la suite, et elles se lisent avant de payer : la date de livraison estimée, qui fait courir les 30 jours, les conditions de retour du vendeur, et le mode d'envoi, puisque sans suivi c'est la date estimée qui sert de repère. Elles valent pour n'importe quelle annonce de [cartes Pokémon sur eBay (lien partenaire)](https://www.ebay.fr/sch/i.html?_nkw=carte+pokemon&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339154295&toolid=10001&customid=garantie-ebay).{% assign pv = site.posts | where: "slug", "combien-vaut-ma-carte-pokemon" | first %}{% if pv %} Pour situer le prix demandé avant de payer, la méthode est dans [combien vaut ma carte Pokémon]({{ pv.url | relative_url }}).{% endif %}
 
 ## FAQ
 

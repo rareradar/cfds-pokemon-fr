@@ -8,7 +8,7 @@
     <div class="gear">
     {%- for pick in site.data.gear.picks %}
       {%- assign custom = pick.customid | default: "gear-home" %}
-      <a class="gear-item" href="https://www.ebay.fr/sch/i.html?_nkw={{ pick.ebay_q }}&amp;campid=5339154295&amp;toolid=10001&amp;customid={{ custom }}" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="gear-item" href="https://www.ebay.fr/sch/i.html?_nkw={{ pick.ebay_q }}&amp;mkevt=1&amp;mkcid=1&amp;mkrid=709-53476-19255-0&amp;campid=5339154295&amp;toolid=10001&amp;customid={{ custom }}" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <h3 class="gear-item__name">{{ pick.title }}</h3>
         <p class="gear-item__verdict">{{ pick.verdict }}</p>
         <span class="gear-item__lien">Voir les offres sur eBay (lien partenaire)</span>
