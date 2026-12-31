@@ -1,12 +1,12 @@
 ---
 layout: post
-title: "Top 5 erreurs des nouveaux collectionneurs Pokémon en 2026"
+title: "Top 5 erreurs des nouveaux collectionneurs Pokémon"
 slug: top-5-erreurs-nouveaux-collectionneurs-pokemon-2026
 sujet: acheter
 date: 2026-11-14 07:30:00 +0100
 n: 9
 author: RareRadar
-description: "Cinq pièges classiques chez les débutants Pokémon TCG en 2026 : booster vs display, sleeve, scellé vs ouvert, hypes, AliExpress. Coût réel et action concrète."
+description: "Cinq pièges classiques chez les débutants Pokémon TCG : booster vs display, sleeve, scellé vs ouvert, hypes, AliExpress. Coût réel et action concrète."
 dek: "Cinq pièges de débutant : booster à l'unité, stockage à nu, ouverture systématique, hypes éparpillées, AliExpress."
 tags: [pokemon, debutant, collection, erreurs, mega]
 rarity: commun
@@ -85,7 +85,7 @@ Un piège courant : les « mystery boxes » à bas prix promettant une carte hol
 
 **Correctif** en trois règles : (1) Cardmarket pour les singles, jamais AliExpress. (2) Pour les displays et boosters scellés : les enseignes de la [liste officielle des points de vente](https://tcg.pokemon.com/fr-fr/where-to-buy/), les boutiques spécialisées (Playin, ex-Magic Bazar ; Philibert) ou les vendeurs professionnels de Cardmarket. (3) Méfie-toi des prix très en dessous du prix conseillé : sur une display, ce n'est pas une affaire, c'est un signal d'alerte (contrefaçon ou display refilmée).
 
-## Le starter pack du collectionneur sérieux 2026
+## Le starter pack du collectionneur sérieux
 
 Deux budgets à séparer : la **protection** (indispensable, quelques dizaines d'euros) et le **patrimoine** (une display scellée, optionnelle).
 
@@ -108,7 +108,7 @@ Avec le kit protection : 360 cartes en classeur, 50 cartes rares sous sleeve et 
 
 ## FAQ
 
-### Quel set choisir en 2026 pour démarrer ?
+### Quel set choisir pour démarrer ?
 
 Vise une extension récente de la série **Méga-Évolution**, encore distribuée au prix conseillé, plutôt qu'une extension Épée et Bouclier ou Écarlate et Violet qui n'est plus réimprimée. Les extensions plus anciennes et recherchées, comme **Évolution Céleste**, jouent un rôle de valeur d'archive : ce ne sont pas des extensions à ouvrir pour démarrer.
 

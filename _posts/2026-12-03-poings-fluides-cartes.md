@@ -108,6 +108,10 @@ La sortie tombe un samedi, et le communiqué précise que les extensions suivant
 
 ## Les Avant-premières et leur boîtier
 
+{% assign ap = site.posts | where: "slug", "avant-premieres-poings-fluides-boitier-strategies-combats" | first %}{% if ap %}
+À partir du 23 janvier, les Play! Pokémon Stores participants vendent le **Boîtier Stratégies et Combats** et organisent des combats avec son contenu : quatre boosters Poings Fluides et un deck de 40 cartes, dont une promo parmi Tortank, Mackogneur, Hexadron et Persian. Le boîtier sera aussi vendu à la sortie de l'extension. Le jeu de chaque promo, le format et le choix entre janvier et février sont dans [l'article sur les Avant-premières]({{ ap.url | relative_url }}).
+{% else %}
+
 Le 28 décembre, [pokemon.com/fr](https://www.pokemon.com/fr/actualites/participez-a-un-evenement-davant-premiere-pour-lextension-mega-evolution-poings-fluides-du-jcc-pokemon) a détaillé les Avant-premières. À partir du 23 janvier, les Play! Pokémon Stores participants vendent le **Boîtier Stratégies et Combats** et organisent des combats avec son contenu. Pour savoir lesquels participent près de chez soi, l'éditeur renvoie à son localisateur d'évènements.
 
 Les parties se jouent avec un deck de 40 cartes et 4 cartes Récompense, contre 60 et 6 d'habitude. Chaque boîtier contient quatre boosters Poings Fluides et un deck de 40 cartes prêt à jouer, où se trouve l'une de ces quatre cartes promo brillantes :
@@ -159,9 +163,9 @@ Les parties se jouent avec un deck de 40 cartes et 4 cartes Récompense, contre 
   </figcaption>
 </figure>
 
-{% assign ap = site.posts | where: "slug", "avant-premieres-poings-fluides-boitier-strategies-combats" | first %}{% if ap %}Le format, le jeu de chaque promo et le choix entre janvier et février sont détaillés dans [l'article sur les Avant-premières]({{ ap.url | relative_url }}).{% endif %}
-
 L'annonce ne dit pas si la promo est visible avant l'achat, et elle ne donne pas de prix. Ceux qui ne vont pas en Avant-première pourront acheter le boîtier à la sortie de l'extension.
+
+{% endif %}
 
 ## Les chiffres du set
 
